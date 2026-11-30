@@ -4,7 +4,7 @@
 
 A self-updating engine that tracks tech roles and internships for 2026 graduates so you don't have to. Instead of refreshing a dozen career pages by hand, it reads company hiring feeds directly and keeps one live list, newest roles on top, refreshed automatically throughout the day.
 
-**35 open roles · 4 new this week · 5,930 companies tracked · updated Nov 30, 2026 at 01:48 UTC**
+**37 open roles · 6 new this week · 5,930 companies tracked · updated Nov 30, 2026 at 10:57 UTC**
 
 **⭐Star this repo⭐** to save it and get updates when new roles are added.
 
@@ -13,11 +13,13 @@ A self-updating engine that tracks tech roles and internships for 2026 graduates
 **🔔 New roles in your inbox:** [subscribe by email](https://smeerdev.github.io/Job-finder-agent/#subscribe) - one email a day, only when new internships actually appeared, one-click unsubscribe. (Prefer RSS-to-email? [Feedrabbit works too](https://feedrabbit.com/subscriptions/new?url=https%3A%2F%2Fraw.githubusercontent.com%2FSmeerdev%2FJob-finder-agent%2Fmain%2Fdocs%2Ffeed.xml).)
 ---
 
-## 2026 Graduates (International)  (35 open)
+## 2026 Graduates (International)  (37 open)
 
 | Company | Role | Category | Pay & Specs | Location | Posted | Apply |
 |---|---|---|---|---|---|---|
-| Honeywell | Intern Bachelors Software Eng ~ 🆕 | Software | B.Tech/BS | Bengaluru, Karnataka, India | Nov 29, 2026 | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/161703) |
+| Honeywell | Intern Bachelors AI ~ 🆕 | Data & ML/AI | — | Bengaluru, Karnataka, India | Nov 30, 2026 | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/161771) |
+| Honeywell | Intern Bachelors Software Eng ~ 🆕 | Software | B.Tech/BS | Bengaluru, Karnataka, India | Nov 30, 2026 | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/161770) |
+| JPMorganChase | Data Scientist Associate - Payments Data & Analytics ~ 🆕 | Data & ML/AI | — | Mumbai, Maharashtra, India | Nov 30, 2026 | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/210790720) |
 | Rubrik | Software Engineer (UI) - Winter Intern ~ | Software | — | Bangalore | Nov 26, 2026 | [Apply](https://www.rubrik.com/company/careers/departments/job.8413157?gh_jid=8413157) |
 | Aera Technology | Associate Developer Support Engineer ~ | Software | 2+ Yrs<br>B.Tech/BS | Pune, India | Nov 25, 2026 | [Apply](https://jobs.lever.co/aeratechnology/df1fa5a4-db11-4bd1-95a7-79c08b3109d2) |
 | Federal Home Loan Bank of Indianapolis | Data Platform Engineer Intern ~ | Data & ML/AI | — | Indianapolis | Nov 24, 2026 | [Apply](https://fhlbi.wd1.myworkdayjobs.com/FHLBI_Careers/job/Indianapolis/Data-Platform-Engineer-Intern_R646) |
@@ -53,7 +55,7 @@ A self-updating engine that tracks tech roles and internships for 2026 graduates
 | PagarBook | Full Stack Development Intern ~ | Software | — | Bangalore | — | [Apply](https://www.instahyre.com/job-439220-full-stack-development-intern-internship-at-pagarbook-bangalore/) |
 | Oneture Technologies | AI / ML Intern ~ | Data & ML/AI | — | Mumbai | — | [Apply](https://www.instahyre.com/job-390123-ai-ml-intern-at-oneture-technologies-mumbai/) |
 
-_~ = the title doesn't state a year; bucketed here from its posting date (32 of 35)._
+_~ = the title doesn't state a year; bucketed here from its posting date (34 of 37)._
 
 ## What this is
 
@@ -135,6 +137,7 @@ _48 companies on the [full radar](https://smeerdev.github.io/Job-finder-agent/#r
 
 | Company | Role | Cycle | Closed |
 |---|---|---|---|
+| Honeywell | Intern Bachelors Software Eng | 2026 Graduates | 2026-11-30 |
 | Honeywell | Intern Bachelors Embedded Eng | 2026 Graduates | 2026-11-29 |
 | Certa | Frontend Engineer - Internship | 2026 Graduates | 2026-11-28 |
 | CommerceIQ | Data Scientist - Intern | 2026 Graduates | 2026-11-27 |
@@ -162,7 +165,6 @@ _48 companies on the [full radar](https://smeerdev.github.io/Job-finder-agent/#r
 | JPMorganChase | Securities Services - Data & AI Centre of Excellence - Vice President/Associate | 2026 Graduates | 2026-11-17 |
 | Honeywell | Intern Bachelors Software Eng | 2026 Graduates | 2026-11-17 |
 | Clera | Physical AI Data Collection Associate | 2026 Graduates | 2026-11-17 |
-| JPMorganChase | Commercial & Investment Bank - Payments Data Scientist Associate | 2026 Graduates | 2026-11-16 |
 
 </details>
 
@@ -181,7 +183,7 @@ Internships posted per week, from each role's real published date - redrawn auto
 
 A small Python engine reads public company hiring feeds directly, keeps the roles that match the scope above, de-duplicates across sources, records each role's published date once (so it never shifts), and regenerates this page through GitHub Actions. It polls every company concurrently (async) with retry/backoff and per-host rate limits. The full source is in this repo.
 
-_Engine (last run): 5,930 companies across 24 ATS platforms · 94% fetch success · completed in 203.7s · median detection latency 715 min · real posted dates on 77% of open roles._
+_Engine (last run): 5,930 companies across 24 ATS platforms · 97% fetch success · completed in 132.1s · median detection latency 709 min · real posted dates on 78% of open roles._
 
 ## Platforms Scraped
 
