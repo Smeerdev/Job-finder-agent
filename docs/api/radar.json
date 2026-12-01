@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T00:00:56Z",
+ "generated_at": "2026-12-01T13:47:45Z",
  "cycle": "2026 Graduates",
  "source": "https://github.com/Smeerdev/Job-finder-agent",
  "companies": [
@@ -15,6 +15,20 @@
    "days_until": -20,
    "status": "open",
    "url": "https://jobs.ashbyhq.com/shield/24de5a65-86ce-4269-ad26-0a3e85b42eec",
+   "note": ""
+  },
+  {
+   "company": "Parexel",
+   "last_cycle_posted": "",
+   "posted_on": "2026-12-01",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-12-01",
+   "days_until": 0,
+   "status": "open",
+   "url": "https://wd1.myworkdaysite.com/recruiting/parexel/Parexel_External_Careers/job/India---Hyderabad/Intern-Clinical-Data-Engineer_R0000048315-2",
    "note": ""
   },
   {
@@ -676,5 +690,5 @@
    "note": ""
   }
  ],
- "count": 48
+ "count": 49
 }

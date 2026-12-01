@@ -1,8 +1,44 @@
 {
- "generated_at": "2026-12-01T00:00:56Z",
+ "generated_at": "2026-12-01T13:47:45Z",
  "source": "https://github.com/Smeerdev/Job-finder-agent",
- "count": 38,
+ "count": 37,
  "jobs": [
+  {
+   "id": "oracle:ibqbjb.fa.ocs.oraclecloud.com:163224",
+   "company": "Honeywell",
+   "title": "Intern Bachelors Software Eng",
+   "season": "2026 Graduates",
+   "season_inferred": true,
+   "category": "Software",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/163224",
+   "posted_at": "2026-12-01",
+   "first_seen_at": "2026-12-01T13:47:45Z",
+   "salary": null,
+   "skills": [
+    "Python",
+    "Java",
+    "C++"
+   ],
+   "source": "oracle"
+  },
+  {
+   "id": "workday:parexel:/job/India---Hyderabad/Intern-Clinical-Data-Engineer_R0000048315-2",
+   "company": "Parexel",
+   "title": "Intern Clinical Data Engineer",
+   "season": "2026 Graduates",
+   "season_inferred": false,
+   "category": "Data & ML/AI",
+   "location": "India - Hyderabad",
+   "url": "https://wd1.myworkdaysite.com/recruiting/parexel/Parexel_External_Careers/job/India---Hyderabad/Intern-Clinical-Data-Engineer_R0000048315-2",
+   "posted_at": "2026-12-01T00:00:00Z",
+   "first_seen_at": "2026-12-01T13:47:45Z",
+   "salary": null,
+   "skills": [
+    "GCP"
+   ],
+   "source": "workday"
+  },
   {
    "id": "oracle:ebxr.fa.us2.oraclecloud.com:215153",
    "company": "DTCC",
@@ -23,61 +59,6 @@
     "GCP",
     "Azure",
     "Git",
-    "Tableau"
-   ],
-   "source": "oracle"
-  },
-  {
-   "id": "oracle:ibqbjb.fa.ocs.oraclecloud.com:161770",
-   "company": "Honeywell",
-   "title": "Intern Bachelors Software Eng",
-   "season": "2026 Graduates",
-   "season_inferred": true,
-   "category": "Software",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/161770",
-   "posted_at": "2026-11-30",
-   "first_seen_at": "2026-11-30T10:57:19Z",
-   "salary": null,
-   "skills": [
-    "Python",
-    "Java",
-    "C++"
-   ],
-   "source": "oracle"
-  },
-  {
-   "id": "oracle:ibqbjb.fa.ocs.oraclecloud.com:161771",
-   "company": "Honeywell",
-   "title": "Intern Bachelors AI",
-   "season": "2026 Graduates",
-   "season_inferred": true,
-   "category": "Data & ML/AI",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/161771",
-   "posted_at": "2026-11-30",
-   "first_seen_at": "2026-11-30T10:57:19Z",
-   "salary": null,
-   "skills": [],
-   "source": "oracle"
-  },
-  {
-   "id": "oracle:jpmc.fa.oraclecloud.com:210790720",
-   "company": "JPMorganChase",
-   "title": "Data Scientist Associate - Payments Data & Analytics",
-   "season": "2026 Graduates",
-   "season_inferred": true,
-   "category": "Data & ML/AI",
-   "location": "Mumbai, Maharashtra, India",
-   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/210790720",
-   "posted_at": "2026-11-30",
-   "first_seen_at": "2026-11-30T10:57:19Z",
-   "salary": null,
-   "skills": [
-    "SQL",
-    "LLMs",
-    "AWS",
-    "Spark",
     "Tableau"
    ],
    "source": "oracle"
