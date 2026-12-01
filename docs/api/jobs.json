@@ -1,21 +1,30 @@
 {
- "generated_at": "2026-11-30T10:57:19Z",
+ "generated_at": "2026-12-01T00:00:56Z",
  "source": "https://github.com/Smeerdev/Job-finder-agent",
- "count": 37,
+ "count": 38,
  "jobs": [
   {
-   "id": "oracle:ibqbjb.fa.ocs.oraclecloud.com:161771",
-   "company": "Honeywell",
-   "title": "Intern Bachelors AI",
+   "id": "oracle:ebxr.fa.us2.oraclecloud.com:215153",
+   "company": "DTCC",
+   "title": "Snowflake Developer Associate",
    "season": "2026 Graduates",
    "season_inferred": true,
-   "category": "Data & ML/AI",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/161771",
+   "category": "Software",
+   "location": "Hyderabad, India",
+   "url": "https://ebxr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/215153",
    "posted_at": "2026-11-30",
-   "first_seen_at": "2026-11-30T10:57:19Z",
+   "first_seen_at": "2026-12-01T00:00:56Z",
    "salary": null,
-   "skills": [],
+   "skills": [
+    "Python",
+    "Java",
+    "SQL",
+    "AWS",
+    "GCP",
+    "Azure",
+    "Git",
+    "Tableau"
+   ],
    "source": "oracle"
   },
   {
@@ -35,6 +44,21 @@
     "Java",
     "C++"
    ],
+   "source": "oracle"
+  },
+  {
+   "id": "oracle:ibqbjb.fa.ocs.oraclecloud.com:161771",
+   "company": "Honeywell",
+   "title": "Intern Bachelors AI",
+   "season": "2026 Graduates",
+   "season_inferred": true,
+   "category": "Data & ML/AI",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/161771",
+   "posted_at": "2026-11-30",
+   "first_seen_at": "2026-11-30T10:57:19Z",
+   "salary": null,
+   "skills": [],
    "source": "oracle"
   },
   {
