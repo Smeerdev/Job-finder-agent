@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T13:47:45Z",
+ "generated_at": "2026-12-02T12:16:56Z",
  "cycle": "2026 Graduates",
  "source": "https://github.com/Smeerdev/Job-finder-agent",
  "companies": [
@@ -12,23 +12,9 @@
    "confidence": "verified",
    "source": "engine",
    "expected": "2026-11-11",
-   "days_until": -20,
+   "days_until": -21,
    "status": "open",
    "url": "https://jobs.ashbyhq.com/shield/24de5a65-86ce-4269-ad26-0a3e85b42eec",
-   "note": ""
-  },
-  {
-   "company": "Parexel",
-   "last_cycle_posted": "",
-   "posted_on": "2026-12-01",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "2026-12-01",
-   "days_until": 0,
-   "status": "open",
-   "url": "https://wd1.myworkdaysite.com/recruiting/parexel/Parexel_External_Careers/job/India---Hyderabad/Intern-Clinical-Data-Engineer_R0000048315-2",
    "note": ""
   },
   {
@@ -628,7 +614,7 @@
    "confidence": "verified",
    "source": "engine",
    "expected": "2026-07-31",
-   "days_until": -123,
+   "days_until": -124,
    "status": "dropped",
    "url": "",
    "note": ""
@@ -642,7 +628,7 @@
    "confidence": "verified",
    "source": "engine",
    "expected": "2026-08-10",
-   "days_until": -113,
+   "days_until": -114,
    "status": "dropped",
    "url": "",
    "note": ""
@@ -656,7 +642,7 @@
    "confidence": "verified",
    "source": "engine",
    "expected": "2026-08-27",
-   "days_until": -96,
+   "days_until": -97,
    "status": "dropped",
    "url": "",
    "note": ""
@@ -670,7 +656,7 @@
    "confidence": "verified",
    "source": "engine",
    "expected": "2026-09-23",
-   "days_until": -69,
+   "days_until": -70,
    "status": "dropped",
    "url": "",
    "note": ""
@@ -684,7 +670,21 @@
    "confidence": "verified",
    "source": "engine",
    "expected": "2026-10-05",
-   "days_until": -57,
+   "days_until": -58,
+   "status": "dropped",
+   "url": "",
+   "note": ""
+  },
+  {
+   "company": "Parexel",
+   "last_cycle_posted": "",
+   "posted_on": "2026-12-01",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-12-01",
+   "days_until": -1,
    "status": "dropped",
    "url": "",
    "note": ""

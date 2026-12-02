@@ -1,15 +1,15 @@
 {
- "generated_at": "2026-12-01T13:47:45Z",
- "duration_seconds": 307.3,
- "companies_total": 5930,
+ "generated_at": "2026-12-02T12:16:56Z",
+ "duration_seconds": 379.3,
+ "companies_total": 5949,
  "companies_by_source": {
-  "greenhouse": 1272,
+  "greenhouse": 1276,
   "lever": 490,
-  "smartrecruiters": 855,
-  "workable": 254,
-  "ashby": 929,
+  "smartrecruiters": 856,
+  "workable": 255,
+  "ashby": 935,
   "recruitee": 13,
-  "workday": 1691,
+  "workday": 1698,
   "rippling": 197,
   "oracle": 154,
   "amazon": 1,
@@ -28,49 +28,51 @@
   "unstop": 5,
   "wellfound": 1
  },
- "quarantined": 1715,
- "fetched_ok": 3876,
- "fetch_errors": 339,
+ "quarantined": 1563,
+ "fetched_ok": 3978,
+ "fetch_errors": 408,
  "errors_by_source": {
+  "workday": 307,
+  "lever": 6,
+  "greenhouse": 17,
+  "ashby": 17,
+  "workable": 59,
   "recruitee": 1,
-  "workday": 273,
-  "lever": 9,
-  "ashby": 3,
-  "greenhouse": 6,
-  "workable": 47
+  "oracle": 1
  },
- "fetch_success_rate": 0.92,
- "roles_matched": 11,
- "roles_cycle_inferred": 10,
- "dropped_no_year_in_title": 663,
- "dropped_offcycle_by_text": 462,
+ "fetch_success_rate": 0.907,
+ "roles_matched": 12,
+ "roles_cycle_inferred": 12,
+ "dropped_no_year_in_title": 659,
+ "dropped_offcycle_by_text": 475,
  "roles_by_source": {
   "lever": 2,
-  "oracle": 3,
+  "oracle": 4,
+  "smartrecruiters": 1,
   "ashby": 1,
-  "workday": 4,
-  "greenhouse": 1
+  "greenhouse": 1,
+  "workday": 3
  },
  "roles_by_cycle": {
-  "2026 Graduates": 11
+  "2026 Graduates": 12
  },
  "roles_by_region": {
-  "India": 7,
-  "Remote": 4
+  "India": 9,
+  "Remote": 3
  },
- "posted_date_coverage": 0.784,
+ "posted_date_coverage": 0.789,
  "enriched_this_run": 2,
  "enrichment_detail_fetches": 2,
- "purged_this_run": 2,
+ "purged_this_run": 0,
  "new_this_run": 2,
- "open_total": 37,
+ "open_total": 38,
  "detection_latency": {
   "median_minutes": 714.7,
-  "sample_size": 189,
+  "sample_size": 191,
   "window_days": 7
  },
  "posting_lifetime": {
-  "median_days": 4,
-  "sample_size": 169
+  "median_days": 4.5,
+  "sample_size": 170
  }
 }
