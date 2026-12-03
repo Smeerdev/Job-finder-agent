@@ -4,7 +4,7 @@
 
 A self-updating engine that tracks tech roles and internships for 2026 graduates so you don't have to. Instead of refreshing a dozen career pages by hand, it reads company hiring feeds directly and keeps one live list, newest roles on top, refreshed automatically throughout the day.
 
-**38 open roles · 5 new this week · 5,949 companies tracked · updated Dec 02, 2026 at 12:16 UTC**
+**39 open roles · 5 new this week · 5,965 companies tracked · updated Dec 03, 2026 at 15:38 UTC**
 
 **⭐Star this repo⭐** to save it and get updates when new roles are added.
 
@@ -13,20 +13,20 @@ A self-updating engine that tracks tech roles and internships for 2026 graduates
 **🔔 New roles in your inbox:** [subscribe by email](https://smeerdev.github.io/Job-finder-agent/#subscribe) - one email a day, only when new internships actually appeared, one-click unsubscribe. (Prefer RSS-to-email? [Feedrabbit works too](https://feedrabbit.com/subscriptions/new?url=https%3A%2F%2Fraw.githubusercontent.com%2FSmeerdev%2FJob-finder-agent%2Fmain%2Fdocs%2Ffeed.xml).)
 ---
 
-## 2026 Graduates (International)  (38 open)
+## 2026 Graduates (International)  (39 open)
 
 | Company | Role | Category | Pay & Specs | Location | Posted | Apply |
 |---|---|---|---|---|---|---|
-| Informa Group | Software Engineer - Intern ~ 🆕 | Software | B.Tech/BS | Bengaluru, Karnataka, India | Dec 02, 2026 | [Apply](https://jobs.smartrecruiters.com/InformaGroupPlc/744000164780926) |
-| Honeywell | Intern Bachelors Software Eng ~ 🆕 | Software | B.Tech/BS | Bengaluru, Karnataka, India | Dec 01, 2026 | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/163224) |
+| Nextech Systems | Associate Software Support Representative (Remote - US) ~ 🆕 | Software | B.Tech/BS | Remote | Dec 02, 2026 | [Apply](https://jobs.lever.co/nextech/18313fab-9a03-404c-b865-db91b4c55fbc) |
 | agilon health | Associate Software Engineer ~ 🆕 | Software | 2+ Yrs | India_Bangalore | Nov 30, 2026 | [Apply](https://agilonhealth.wd1.myworkdayjobs.com/External/job/India_Bangalore/Associate-Software-Engineer_R003701-1) |
-| DTCC | Snowflake Developer Associate ~ 🆕 | Software | B.Tech/BS | Hyderabad, India | Nov 30, 2026 | [Apply](https://ebxr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/215153) |
+| DTCC | Snowflake Developer Associate ~ | Software | B.Tech/BS | Hyderabad, India | Nov 30, 2026 | [Apply](https://ebxr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/215153) |
 | Rubrik | Software Engineer (UI) - Winter Intern ~ | Software | — | Bangalore | Nov 26, 2026 | [Apply](https://www.rubrik.com/company/careers/departments/job.8413157?gh_jid=8413157) |
 | Aera Technology | Associate Developer Support Engineer ~ | Software | 2+ Yrs<br>B.Tech/BS | Pune, India | Nov 25, 2026 | [Apply](https://jobs.lever.co/aeratechnology/df1fa5a4-db11-4bd1-95a7-79c08b3109d2) |
 | Federal Home Loan Bank of Indianapolis | Data Platform Engineer Intern ~ | Data & ML/AI | — | Indianapolis | Nov 24, 2026 | [Apply](https://fhlbi.wd1.myworkdayjobs.com/FHLBI_Careers/job/Indianapolis/Data-Platform-Engineer-Intern_R646) |
 | Jefferies | Associate - Cloud Engineer - Infra Platform Engineering ~ | Software | — | Pune, India | Nov 19, 2026 | [Apply](https://hdid.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/5115) |
 | Welo Global | Associate Software Localization Engineer ~ | Software | — | Gurgaon, India | Nov 18, 2026 | [Apply](https://jobs.lever.co/weloglobal/0316fd7c-6dcd-455a-8f6c-cc2fb986be95) |
 | Lean TECHniques | Software Intern - Hybrid ~ | Software | B.Tech/BS | Hybrid | Nov 17, 2026 | [Apply](https://jobs.ashbyhq.com/leantechniques/c89ba377-fab3-4246-a0cf-9d954cf4c862) |
+| Bask Health | AI Engineering Intern ~ 🆕 | Data & ML/AI | — | Brazil (Remote) | Nov 12, 2026 | [Apply](https://apply.workable.com/bask-health-1/j/F0E122E877/) |
 | Shield AI | Engineer II, Software - Autonomy Capabilities - New Grad - 6131 | Software | 2+ Yrs<br>B.Tech/BS | Remote | Nov 11, 2026 | [Apply](https://jobs.ashbyhq.com/shield/24de5a65-86ce-4269-ad26-0a3e85b42eec) |
 | Shield AI | Engineer II, Software - Perception (SD/DC/Bos) - New Grad - 6139 | Software | 2+ Yrs<br>B.Tech/BS | Remote | Nov 11, 2026 | [Apply](https://jobs.ashbyhq.com/shield/2aa92f37-7e2f-4c12-9f2c-1316e1a743a7) |
 | Shield AI | Engineer I, Software - Autonomy Capabilities - New Grad - 6129 | Software | B.Tech/BS | Remote | Nov 11, 2026 | [Apply](https://jobs.ashbyhq.com/shield/955d48ad-9380-4621-91f4-51f3f093ac10) |
@@ -47,6 +47,7 @@ A self-updating engine that tracks tech roles and internships for 2026 graduates
 | ReliaQuest | Associate Software Engineer ~ | Software | 0-1 Yr | Pune India Office | Jul 15, 2026 | [Apply](https://reliaquest.wd5.myworkdayjobs.com/ReliaQuest_Careers/job/Pune-India-Office/Associate-Software-Engineer_R15032) |
 | Oaktree Capital Management | Associate - Workday reporting developer ~ | Software | B.Tech/BS | Hyderabad | Jun 30, 2026 | [Apply](https://oaktree.wd1.myworkdayjobs.com/oaktree/job/Hyderabad/Associate---Workday-reporting-developer_2026-337) |
 | Valeo | Intern - AI ~ | Data & ML/AI | — | Chennai | Aug 06, 2025 | [Apply](https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Chennai/Intern---AI_REQ2025061319) |
+| Zavo | Backend Intern ~ 🆕 | Software | — | Bangalore | — | [Apply](https://www.instahyre.com/job-514477-backend-intern-internship-at-zavo-bangalore/) |
 | SSTPath | Angular Developer - Intern ~ | Software | — | Bangalore,Hyderabad | — | [Apply](https://www.instahyre.com/job-447008-angular-developer-intern-internship-at-sstpath-bangalore-hyderabad/) |
 | AlgoUniversity | Teaching & Software Engineering Intern ~ | Software | — | Bangalore | — | [Apply](https://www.instahyre.com/job-444755-teaching-software-engineering-intern-internship-at-algouniversity-2-bangalore/) |
 | Pradrix | AI / ML Engineer - Intern ~ | Data & ML/AI | — | Work From Home | — | [Apply](https://www.instahyre.com/job-445445-ai-ml-engineer-intern-internship-at-pradrix-work-from-home/) |
@@ -56,7 +57,7 @@ A self-updating engine that tracks tech roles and internships for 2026 graduates
 | PagarBook | Full Stack Development Intern ~ | Software | — | Bangalore | — | [Apply](https://www.instahyre.com/job-439220-full-stack-development-intern-internship-at-pagarbook-bangalore/) |
 | Oneture Technologies | AI / ML Intern ~ | Data & ML/AI | — | Mumbai | — | [Apply](https://www.instahyre.com/job-390123-ai-ml-intern-at-oneture-technologies-mumbai/) |
 
-_~ = the title doesn't state a year; bucketed here from its posting date (35 of 38)._
+_~ = the title doesn't state a year; bucketed here from its posting date (36 of 39)._
 
 ## What this is
 
@@ -138,6 +139,8 @@ _49 companies on the [full radar](https://smeerdev.github.io/Job-finder-agent/#r
 
 | Company | Role | Cycle | Closed |
 |---|---|---|---|
+| Honeywell | Intern Bachelors Software Eng | 2026 Graduates | 2026-12-03 |
+| Informa Group | Software Engineer - Intern | 2026 Graduates | 2026-12-03 |
 | Ancestry | Machine Learning Engineer, Co-op | 2026 Graduates | 2026-12-02 |
 | Parexel | Intern Clinical Data Engineer | 2026 Graduates | 2026-12-02 |
 | Honeywell | Intern Bachelors Software Eng | 2026 Graduates | 2026-12-01 |
@@ -162,8 +165,6 @@ _49 companies on the [full radar](https://smeerdev.github.io/Job-finder-agent/#r
 | Honeywell | Intern Bachelors Software Eng | 2026 Graduates | 2026-11-20 |
 | Quora | Full Stack Software Engineer, New Grad - Quora (Remote) | 2026 Graduates | 2026-11-20 |
 | Honeywell | Intern Bachelors Software Eng | 2026 Graduates | 2026-11-19 |
-| Honeywell | Intern Masters AI | 2026 Graduates | 2026-11-19 |
-| Honeywell | Intern Bachelors Software Eng | 2026 Graduates | 2026-11-18 |
 
 </details>
 
@@ -182,7 +183,7 @@ Internships posted per week, from each role's real published date - redrawn auto
 
 A small Python engine reads public company hiring feeds directly, keeps the roles that match the scope above, de-duplicates across sources, records each role's published date once (so it never shifts), and regenerates this page through GitHub Actions. It polls every company concurrently (async) with retry/backoff and per-host rate limits. The full source is in this repo.
 
-_Engine (last run): 5,949 companies across 24 ATS platforms · 90% fetch success · completed in 379.3s · median detection latency 715 min · real posted dates on 78% of open roles._
+_Engine (last run): 5,965 companies across 24 ATS platforms · 89% fetch success · completed in 337.7s · median detection latency 715 min · real posted dates on 76% of open roles._
 
 ## Platforms Scraped
 

@@ -1,50 +1,22 @@
 {
- "generated_at": "2026-12-02T12:16:56Z",
+ "generated_at": "2026-12-03T15:38:04Z",
  "source": "https://github.com/Smeerdev/Job-finder-agent",
- "count": 38,
+ "count": 39,
  "jobs": [
   {
-   "id": "smartrecruiters:InformaGroupPlc:744000164780926",
-   "company": "Informa Group",
-   "title": "Software Engineer - Intern",
+   "id": "lever:nextech:18313fab-9a03-404c-b865-db91b4c55fbc",
+   "company": "Nextech Systems",
+   "title": "Associate Software Support Representative (Remote - US)",
    "season": "2026 Graduates",
    "season_inferred": true,
    "category": "Software",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://jobs.smartrecruiters.com/InformaGroupPlc/744000164780926",
-   "posted_at": "2026-12-02T12:04:54.192Z",
-   "first_seen_at": "2026-12-02T12:16:56Z",
+   "location": "Remote",
+   "url": "https://jobs.lever.co/nextech/18313fab-9a03-404c-b865-db91b4c55fbc",
+   "posted_at": "2026-12-02T21:20:29Z",
+   "first_seen_at": "2026-12-03T15:38:04Z",
    "salary": null,
-   "skills": [
-    "Python",
-    "Java",
-    "JavaScript",
-    "SQL",
-    "Pandas",
-    "React",
-    "Angular",
-    "Django"
-   ],
-   "source": "smartrecruiters"
-  },
-  {
-   "id": "oracle:ibqbjb.fa.ocs.oraclecloud.com:163224",
-   "company": "Honeywell",
-   "title": "Intern Bachelors Software Eng",
-   "season": "2026 Graduates",
-   "season_inferred": true,
-   "category": "Software",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/163224",
-   "posted_at": "2026-12-01",
-   "first_seen_at": "2026-12-01T13:47:45Z",
-   "salary": null,
-   "skills": [
-    "Python",
-    "Java",
-    "C++"
-   ],
-   "source": "oracle"
+   "skills": [],
+   "source": "lever"
   },
   {
    "id": "workday:agilonhealth:/job/India_Bangalore/Associate-Software-Engineer_R003701-1",
@@ -210,6 +182,30 @@
    "salary": null,
    "skills": [],
    "source": "ashby"
+  },
+  {
+   "id": "workable:bask-health-1:F0E122E877",
+   "company": "Bask Health",
+   "title": "AI Engineering Intern",
+   "season": "2026 Graduates",
+   "season_inferred": true,
+   "category": "Data & ML/AI",
+   "location": "Brazil (Remote)",
+   "url": "https://apply.workable.com/bask-health-1/j/F0E122E877/",
+   "posted_at": "2026-11-12T00:00:00.000Z",
+   "first_seen_at": "2026-12-03T15:38:04Z",
+   "salary": null,
+   "skills": [
+    "Python",
+    "TypeScript",
+    "JavaScript",
+    "SQL",
+    "LLMs",
+    "React",
+    "Node.js",
+    "AWS"
+   ],
+   "source": "workable"
   },
   {
    "id": "ashby:f7d8749a-72d6-407c-bf98-292ea630c73a:24de5a65-86ce-4269-ad26-0a3e85b42eec",
@@ -582,6 +578,21 @@
    "salary": null,
    "skills": [],
    "source": "workday"
+  },
+  {
+   "id": "instahyre:zavo:514477",
+   "company": "Zavo",
+   "title": "Backend Intern",
+   "season": "2026 Graduates",
+   "season_inferred": true,
+   "category": "Software",
+   "location": "Bangalore",
+   "url": "https://www.instahyre.com/job-514477-backend-intern-internship-at-zavo-bangalore/",
+   "posted_at": null,
+   "first_seen_at": "2026-12-03T15:38:04Z",
+   "salary": null,
+   "skills": [],
+   "source": "instahyre"
   },
   {
    "id": "instahyre:sstpath:447008",
