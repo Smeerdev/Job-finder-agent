@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-04T08:58:54Z",
-  "duration_seconds": 505.6,
-  "companies_total": 5965,
+  "generated_at": "2026-12-04T17:44:44Z",
+  "duration_seconds": 333.6,
+  "companies_total": 5974,
   "companies_by_source": {
-    "greenhouse": 1279,
-    "lever": 491,
+    "greenhouse": 1280,
+    "lever": 493,
     "smartrecruiters": 856,
-    "workable": 257,
-    "ashby": 939,
+    "workable": 259,
+    "ashby": 941,
     "recruitee": 13,
-    "workday": 1703,
+    "workday": 1704,
     "rippling": 198,
-    "oracle": 154,
+    "oracle": 155,
     "amazon": 1,
     "breezy": 20,
     "bloomberg": 1,
@@ -28,59 +28,49 @@
     "unstop": 5,
     "wellfound": 1
   },
-  "quarantined": 648,
-  "fetched_ok": 4027,
-  "fetch_errors": 1290,
+  "quarantined": 1619,
+  "fetched_ok": 3880,
+  "fetch_errors": 475,
   "errors_by_source": {
-    "greenhouse": 81,
-    "workday": 1019,
-    "lever": 63,
-    "rippling": 6,
-    "ashby": 64,
-    "bloomberg": 1,
-    "bytedance": 1,
-    "google": 1,
-    "workable": 20,
-    "indeed": 9,
-    "linkedin": 12,
-    "naukri": 10,
     "recruitee": 1,
-    "uber": 1,
-    "wellfound": 1
+    "workday": 408,
+    "greenhouse": 8,
+    "lever": 9,
+    "ashby": 3,
+    "workable": 46
   },
-  "fetch_success_rate": 0.757,
-  "roles_matched": 12,
-  "roles_cycle_inferred": 12,
-  "dropped_no_year_in_title": 664,
-  "dropped_offcycle_by_text": 462,
+  "fetch_success_rate": 0.891,
+  "roles_matched": 6,
+  "roles_cycle_inferred": 6,
+  "dropped_no_year_in_title": 661,
+  "dropped_offcycle_by_text": 433,
   "roles_by_source": {
-    "lever": 3,
+    "lever": 2,
     "workable": 1,
     "oracle": 1,
     "ashby": 1,
-    "workday": 5,
     "greenhouse": 1
   },
   "roles_by_cycle": {
-    "2026 Graduates": 12
+    "2026 Graduates": 6
   },
   "roles_by_region": {
-    "India": 7,
-    "Remote": 5
+    "India": 4,
+    "Remote": 2
   },
-  "posted_date_coverage": 0.763,
+  "posted_date_coverage": 0.757,
   "enriched_this_run": 0,
   "enrichment_detail_fetches": 0,
   "purged_this_run": 0,
-  "new_this_run": 1,
-  "open_total": 38,
+  "new_this_run": 0,
+  "open_total": 37,
   "detection_latency": {
     "median_minutes": 714.7,
     "sample_size": 193,
     "window_days": 7
   },
   "posting_lifetime": {
-    "median_days": 4.0,
-    "sample_size": 174
+    "median_days": 4,
+    "sample_size": 175
   }
 }
