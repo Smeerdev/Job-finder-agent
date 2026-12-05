@@ -1,7 +1,7 @@
 {
   "ashby:abaka": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-05T17:47:39Z",
+    "consecutive_failures": 2,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.ashbyhq.com/posting-api/job-board/abaka?includeCompensation=true'\nFor more information check: https://developer.mozilla.org/en-US/doc"
   },
   "ashby:aditude": {
@@ -415,8 +415,8 @@
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.ashbyhq.com/posting-api/job-board/the?includeCompensation=true'\nFor more information check: https://developer.mozilla.org/en-US/docs/"
   },
   "ashby:the-robotics-company": {
-    "consecutive_failures": 4,
-    "last_attempt_at": "2026-12-05T08:45:34Z",
+    "consecutive_failures": 5,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.ashbyhq.com/posting-api/job-board/the-robotics-company?includeCompensation=true'\nFor more information check: https://developer.mozill"
   },
   "ashby:tilderesearch": {
@@ -1694,6 +1694,16 @@
     "last_attempt_at": "2026-12-05T17:47:39Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://apply.workable.com/api/v3/accounts/focusrite/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/"
   },
+  "workable:healthcorpsorg": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://apply.workable.com/api/v3/accounts/healthcorpsorg/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/"
+  },
+  "workable:helical": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://apply.workable.com/api/v3/accounts/helical/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/St"
+  },
   "workable:hirehawk": {
     "consecutive_failures": 3,
     "last_attempt_at": "2026-12-05T17:47:39Z",
@@ -2360,8 +2370,8 @@
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://apply.workable.com/api/v3/accounts/ubds/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Statu"
   },
   "workable:utilisave-llc-1": {
-    "consecutive_failures": 4,
-    "last_attempt_at": "2026-12-05T08:45:34Z",
+    "consecutive_failures": 5,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://apply.workable.com/api/v3/accounts/utilisave-llc-1/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web"
   },
   "workable:validus-risk-management": {
@@ -2520,8 +2530,8 @@
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://abglobal.wd1.myworkdayjobs.com/wday/cxs/abglobal/alliancebernsteincareers/jobs'\nFor more information check: https://developer.moz"
   },
   "workday:abinbev": {
-    "consecutive_failures": 2,
-    "last_attempt_at": "2026-12-05T17:47:39Z",
+    "consecutive_failures": 3,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://abinbev.wd1.myworkdayjobs.com/wday/cxs/abinbev/USA/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web"
   },
   "workday:abrdn": {
@@ -2530,8 +2540,8 @@
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://abrdn.wd3.myworkdayjobs.com/wday/cxs/abrdn/abrdn/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/H"
   },
   "workday:academy": {
-    "consecutive_failures": 2,
-    "last_attempt_at": "2026-12-05T17:47:39Z",
+    "consecutive_failures": 3,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://academy.wd1.myworkdayjobs.com/wday/cxs/academy/careers/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs"
   },
   "workday:accenture": {
@@ -2553,6 +2563,11 @@
     "consecutive_failures": 11,
     "last_attempt_at": "2026-12-04T08:58:54Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://ace.wd5.myworkdayjobs.com/wday/cxs/ace/careers/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTT"
+  },
+  "workday:acehardware": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://acehardware.wd1.myworkdayjobs.com/wday/cxs/acehardware/External/jobs'\nFor more information check: https://developer.mozilla.org/e"
   },
   "workday:acg": {
     "consecutive_failures": 11,
@@ -2595,9 +2610,9 @@
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://adient.wd3.myworkdayjobs.com/wday/cxs/adient/External/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/"
   },
   "workday:adobe": {
-    "consecutive_failures": 4,
-    "last_attempt_at": "2026-12-05T08:45:34Z",
-    "last_error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    "consecutive_failures": 5,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs'\nFor more information check: https://developer.mozilla.org/e"
   },
   "workday:adtran": {
     "consecutive_failures": 3,
@@ -2618,6 +2633,11 @@
     "consecutive_failures": 41,
     "last_attempt_at": "2026-12-04T08:58:54Z",
     "last_error": "HTTPStatusError: Client error '422 Unprocessable Entity' for url 'https://aegion.wd501.myworkdayjobs.com/wday/cxs/aegion/Aegion_Careers/jobs'\nFor more information check: https://developer.mozilla.org/"
+  },
+  "workday:aegistherapies": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://aegistherapies.wd1.myworkdayjobs.com/wday/cxs/aegistherapies/aegiscareers/jobs'\nFor more information check: https://developer.moz"
   },
   "workday:aep": {
     "consecutive_failures": 11,
@@ -2699,6 +2719,11 @@
     "last_attempt_at": "2026-12-03T15:38:04Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://alcon.wd5.myworkdayjobs.com/wday/cxs/alcon/careers_alcon/jobs'\nFor more information check: https://developer.mozilla.org/en-US/do"
   },
+  "workday:alegeus": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://alegeus.wd1.myworkdayjobs.com/wday/cxs/alegeus/Alegeus_External_Careers/jobs'\nFor more information check: https://developer.mozil"
+  },
   "workday:alfa": {
     "consecutive_failures": 11,
     "last_attempt_at": "2026-12-04T08:58:54Z",
@@ -2729,14 +2754,19 @@
     "last_attempt_at": "2026-12-04T08:58:54Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://allegromicro.wd5.myworkdayjobs.com/wday/cxs/allegromicro/allegrocareers/jobs'\nFor more information check: https://developer.mozil"
   },
+  "workday:alliance": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://alliance.wd3.myworkdayjobs.com/wday/cxs/alliance/nissanjobs/jobs'\nFor more information check: https://developer.mozilla.org/en-US"
+  },
   "workday:alliancedata": {
     "consecutive_failures": 5,
     "last_attempt_at": "2026-12-05T08:45:34Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://alliancedata.wd5.myworkdayjobs.com/wday/cxs/alliancedata/breadfinancial_us/jobs'\nFor more information check: https://developer.mo"
   },
   "workday:alliantenergy": {
-    "consecutive_failures": 2,
-    "last_attempt_at": "2026-12-05T17:47:39Z",
+    "consecutive_failures": 3,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://alliantenergy.wd1.myworkdayjobs.com/wday/cxs/alliantenergy/alliant/jobs'\nFor more information check: https://developer.mozilla.or"
   },
   "workday:allina": {
@@ -2748,6 +2778,11 @@
     "consecutive_failures": 10,
     "last_attempt_at": "2026-12-05T17:47:39Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://allisontransmission.wd1.myworkdayjobs.com/wday/cxs/allisontransmission/ATI-External/jobs'\nFor more information check: https://dev"
+  },
+  "workday:allstate": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://allstate.wd5.myworkdayjobs.com/wday/cxs/allstate/sourcing_event/jobs'\nFor more information check: https://developer.mozilla.org/e"
   },
   "workday:alsglobal": {
     "consecutive_failures": 9,
@@ -2839,11 +2874,6 @@
     "last_attempt_at": "2026-12-04T08:58:54Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://amesconstruction.wd12.myworkdayjobs.com/wday/cxs/amesconstruction/ames/jobs'\nFor more information check: https://developer.mozill"
   },
-  "workday:amfam": {
-    "consecutive_failures": 2,
-    "last_attempt_at": "2026-12-05T17:47:39Z",
-    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://amfam.wd1.myworkdayjobs.com/wday/cxs/amfam/AmFamGroupInternCareers/jobs'\nFor more information check: https://developer.mozilla.or"
-  },
   "workday:amgen": {
     "consecutive_failures": 7,
     "last_attempt_at": "2026-12-03T15:38:04Z",
@@ -2879,6 +2909,11 @@
     "last_attempt_at": "2026-12-05T17:47:39Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://andersonsinc.wd1.myworkdayjobs.com/wday/cxs/andersonsinc/TheAndersonsCareers/jobs'\nFor more information check: https://developer."
   },
+  "workday:ankura": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://ankura.wd5.myworkdayjobs.com/wday/cxs/ankura/ankura/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/We"
+  },
   "workday:anokacounty": {
     "consecutive_failures": 11,
     "last_attempt_at": "2026-12-04T08:58:54Z",
@@ -2893,16 +2928,6 @@
     "consecutive_failures": 11,
     "last_attempt_at": "2026-12-04T08:58:54Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://aoins.wd5.myworkdayjobs.com/wday/cxs/aoins/AutoOwners/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/"
-  },
-  "workday:apacheip": {
-    "consecutive_failures": 2,
-    "last_attempt_at": "2026-12-05T17:47:39Z",
-    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://apacheip.wd1.myworkdayjobs.com/wday/cxs/apacheip/apache_careers/jobs'\nFor more information check: https://developer.mozilla.org/e"
-  },
-  "workday:applebank": {
-    "consecutive_failures": 4,
-    "last_attempt_at": "2026-12-05T08:45:34Z",
-    "last_error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
   },
   "workday:applied": {
     "consecutive_failures": 5,
@@ -2920,8 +2945,8 @@
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://aptiv.wd5.myworkdayjobs.com/wday/cxs/aptiv/aptiv_careers/jobs'\nFor more information check: https://developer.mozilla.org/en-US/do"
   },
   "workday:aramsco": {
-    "consecutive_failures": 4,
-    "last_attempt_at": "2026-12-05T08:45:34Z",
+    "consecutive_failures": 5,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://aramsco.wd1.myworkdayjobs.com/wday/cxs/aramsco/aramscocareers/jobs'\nFor more information check: https://developer.mozilla.org/en-"
   },
   "workday:arbella": {
@@ -2944,6 +2969,11 @@
     "last_attempt_at": "2026-12-05T17:47:39Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://archwellessentials.wd1.myworkdayjobs.com/wday/cxs/archwellessentials/modercareers/jobs'\nFor more information check: https://devel"
   },
+  "workday:arcticwolf": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://arcticwolf.wd1.myworkdayjobs.com/wday/cxs/arcticwolf/External/jobs'\nFor more information check: https://developer.mozilla.org/en-"
+  },
   "workday:ardian": {
     "consecutive_failures": 11,
     "last_attempt_at": "2026-12-05T17:47:39Z",
@@ -2958,6 +2988,11 @@
     "consecutive_failures": 5,
     "last_attempt_at": "2026-12-05T17:47:39Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://argonne.wd1.myworkdayjobs.com/wday/cxs/argonne/EDU_PUB/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs"
+  },
+  "workday:arienscompany": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://arienscompany.wd5.myworkdayjobs.com/wday/cxs/arienscompany/external/jobs'\nFor more information check: https://developer.mozilla.o"
   },
   "workday:aristocrat": {
     "consecutive_failures": 11,
@@ -3074,6 +3109,11 @@
     "last_attempt_at": "2026-12-04T08:58:54Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://asuep.wd5.myworkdayjobs.com/wday/cxs/asuep/ASUEP/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/H"
   },
+  "workday:asurion": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://asurion.wd5.myworkdayjobs.com/wday/cxs/asurion/asurioncareers_us/jobs'\nFor more information check: https://developer.mozilla.org/"
+  },
   "workday:atcllc": {
     "consecutive_failures": 11,
     "last_attempt_at": "2026-12-05T17:47:39Z",
@@ -3093,6 +3133,11 @@
     "consecutive_failures": 11,
     "last_attempt_at": "2026-12-04T08:58:54Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://atriumhospitality.wd5.myworkdayjobs.com/wday/cxs/atriumhospitality/atriumhospitality/jobs'\nFor more information check: https://de"
+  },
+  "workday:att": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://att.wd1.myworkdayjobs.com/wday/cxs/att/ATTCollegeSpecialInvite/jobs'\nFor more information check: https://developer.mozilla.org/en"
   },
   "workday:auroragov": {
     "consecutive_failures": 11,
@@ -3128,6 +3173,11 @@
     "consecutive_failures": 11,
     "last_attempt_at": "2026-12-05T17:47:39Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://autostore.wd3.myworkdayjobs.com/wday/cxs/autostore/autostore/jobs'\nFor more information check: https://developer.mozilla.org/en-U"
+  },
+  "workday:avaap": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://avaap.wd501.myworkdayjobs.com/wday/cxs/avaap/AvaapCareers/jobs'\nFor more information check: https://developer.mozilla.org/en-US/d"
   },
   "workday:availity": {
     "consecutive_failures": 11,
@@ -3194,6 +3244,11 @@
     "last_attempt_at": "2026-12-04T08:58:54Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://axis.wd3.myworkdayjobs.com/wday/cxs/axis/external_career_site/jobs'\nFor more information check: https://developer.mozilla.org/en-"
   },
+  "workday:axiscapital": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://axiscapital.wd1.myworkdayjobs.com/wday/cxs/axiscapital/axiscareers/jobs'\nFor more information check: https://developer.mozilla.or"
+  },
   "workday:axos": {
     "consecutive_failures": 11,
     "last_attempt_at": "2026-12-04T08:58:54Z",
@@ -3225,8 +3280,8 @@
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://baincapital.wd1.myworkdayjobs.com/wday/cxs/baincapital/External_Public/jobs'\nFor more information check: https://developer.mozill"
   },
   "workday:baird": {
-    "consecutive_failures": 4,
-    "last_attempt_at": "2026-12-05T08:45:34Z",
+    "consecutive_failures": 5,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://baird.wd1.myworkdayjobs.com/wday/cxs/baird/careers/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web"
   },
   "workday:bakerhughes": {
@@ -3245,8 +3300,8 @@
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://baldwin.wd1.myworkdayjobs.com/wday/cxs/baldwin/MSI/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web"
   },
   "workday:baltimorecity": {
-    "consecutive_failures": 4,
-    "last_attempt_at": "2026-12-05T08:45:34Z",
+    "consecutive_failures": 5,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://baltimorecity.wd1.myworkdayjobs.com/wday/cxs/baltimorecity/External/jobs'\nFor more information check: https://developer.mozilla.o"
   },
   "workday:bankatfirst": {
@@ -3335,8 +3390,8 @@
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://bcbsla.wd1.myworkdayjobs.com/wday/cxs/bcbsla/external/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/"
   },
   "workday:bcbsma": {
-    "consecutive_failures": 2,
-    "last_attempt_at": "2026-12-05T17:47:39Z",
+    "consecutive_failures": 3,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://bcbsma.wd5.myworkdayjobs.com/wday/cxs/bcbsma/bcbsma/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/We"
   },
   "workday:bcbsmn": {
@@ -3373,6 +3428,11 @@
     "consecutive_failures": 11,
     "last_attempt_at": "2026-12-04T08:58:54Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://bdx.wd1.myworkdayjobs.com/wday/cxs/bdx/EXTERNAL_CAREER_SITE_USA/jobs'\nFor more information check: https://developer.mozilla.org/e"
+  },
+  "workday:becu": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://becu.wd1.myworkdayjobs.com/wday/cxs/becu/External/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/"
   },
   "workday:beigene": {
     "consecutive_failures": 11,
@@ -3544,6 +3604,16 @@
     "last_attempt_at": "2026-12-03T15:38:04Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://bracco.wd103.myworkdayjobs.com/wday/cxs/bracco/braccocareers/jobs'\nFor more information check: https://developer.mozilla.org/en-U"
   },
+  "workday:brambles": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://brambles.wd5.myworkdayjobs.com/wday/cxs/brambles/Brambles_Careers/jobs'\nFor more information check: https://developer.mozilla.org"
+  },
+  "workday:braunintertec": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://braunintertec.wd5.myworkdayjobs.com/wday/cxs/braunintertec/brauninterteccareers/jobs'\nFor more information check: https://develop"
+  },
   "workday:brenntag": {
     "consecutive_failures": 11,
     "last_attempt_at": "2026-12-04T08:58:54Z",
@@ -3628,6 +3698,11 @@
     "consecutive_failures": 9,
     "last_attempt_at": "2026-12-03T15:38:04Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://burlington.wd5.myworkdayjobs.com/wday/cxs/burlington/BurlingtonCareers/jobs'\nFor more information check: https://developer.mozill"
+  },
+  "workday:busey": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://busey.wd503.myworkdayjobs.com/wday/cxs/busey/busey/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web"
   },
   "workday:bydeluxe": {
     "consecutive_failures": 11,
@@ -3855,8 +3930,8 @@
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://centerstone.wd5.myworkdayjobs.com/wday/cxs/centerstone/centerstonecareers/jobs'\nFor more information check: https://developer.moz"
   },
   "workday:centier": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-05T17:47:39Z",
+    "consecutive_failures": 2,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://centier.wd501.myworkdayjobs.com/wday/cxs/centier/centierbankcareers/jobs'\nFor more information check: https://developer.mozilla.o"
   },
   "workday:centific": {
@@ -3865,9 +3940,9 @@
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://centific.wd1.myworkdayjobs.com/wday/cxs/centific/Centific_Global/jobs'\nFor more information check: https://developer.mozilla.org/"
   },
   "workday:centrica": {
-    "consecutive_failures": 4,
-    "last_attempt_at": "2026-12-05T08:45:34Z",
-    "last_error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    "consecutive_failures": 5,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://centrica.wd3.myworkdayjobs.com/wday/cxs/centrica/Centrica/jobs'\nFor more information check: https://developer.mozilla.org/en-US/d"
   },
   "workday:cerence": {
     "consecutive_failures": 8,
@@ -3900,9 +3975,9 @@
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://championx.wd1.myworkdayjobs.com/wday/cxs/championx/championx_external/jobs'\nFor more information check: https://developer.mozilla"
   },
   "workday:chartermfg": {
-    "consecutive_failures": 4,
-    "last_attempt_at": "2026-12-05T08:45:34Z",
-    "last_error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    "consecutive_failures": 5,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://chartermfg.wd5.myworkdayjobs.com/wday/cxs/chartermfg/Charter_Careers/jobs'\nFor more information check: https://developer.mozilla."
   },
   "workday:chathamfinancial": {
     "consecutive_failures": 4,
@@ -3930,8 +4005,8 @@
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://chess.wd1.myworkdayjobs.com/wday/cxs/chess/CNMJOBS/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web"
   },
   "workday:chevron": {
-    "consecutive_failures": 4,
-    "last_attempt_at": "2026-12-05T08:45:34Z",
+    "consecutive_failures": 5,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://chevron.wd5.myworkdayjobs.com/wday/cxs/chevron/University/jobs'\nFor more information check: https://developer.mozilla.org/en-US/d"
   },
   "workday:chg": {
@@ -4014,10 +4089,20 @@
     "last_attempt_at": "2026-12-03T15:38:04Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/cisco_careers/jobs'\nFor more information check: https://developer.mozilla.org/en-US/do"
   },
+  "workday:cisecurity": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://cisecurity.wd1.myworkdayjobs.com/wday/cxs/cisecurity/CIS_External_Career_Site/jobs'\nFor more information check: https://developer"
+  },
   "workday:citi": {
     "consecutive_failures": 11,
     "last_attempt_at": "2026-12-04T08:58:54Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://citi.wd5.myworkdayjobs.com/wday/cxs/citi/2/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/St"
+  },
+  "workday:cityofvancouver": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://cityofvancouver.wd5.myworkdayjobs.com/wday/cxs/cityofvancouver/COV/jobs'\nFor more information check: https://developer.mozilla.or"
   },
   "workday:cityutilities": {
     "consecutive_failures": 7,
@@ -4110,9 +4195,9 @@
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://cogeco.wd3.myworkdayjobs.com/wday/cxs/cogeco/Cogeco_Careers/jobs'\nFor more information check: https://developer.mozilla.org/en-US"
   },
   "workday:cognex": {
-    "consecutive_failures": 4,
-    "last_attempt_at": "2026-12-05T08:45:34Z",
-    "last_error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    "consecutive_failures": 5,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://cognex.wd1.myworkdayjobs.com/wday/cxs/cognex/External_Career_Site/jobs'\nFor more information check: https://developer.mozilla.org"
   },
   "workday:cohesity": {
     "consecutive_failures": 11,
@@ -4169,10 +4254,20 @@
     "last_attempt_at": "2026-12-04T08:58:54Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://commercebank.wd1.myworkdayjobs.com/wday/cxs/commercebank/CommerceJobs/jobs'\nFor more information check: https://developer.mozilla"
   },
+  "workday:compass": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://compass.wd501.myworkdayjobs.com/wday/cxs/compass/radian_external_career_site/jobs'\nFor more information check: https://developer."
+  },
   "workday:compassion": {
     "consecutive_failures": 11,
     "last_attempt_at": "2026-12-04T08:58:54Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://compassion.wd5.myworkdayjobs.com/wday/cxs/compassion/CompassionCareersPrivateLink/jobs'\nFor more information check: https://devel"
+  },
+  "workday:comscore": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://comscore.wd5.myworkdayjobs.com/wday/cxs/comscore/External/jobs'\nFor more information check: https://developer.mozilla.org/en-US/d"
   },
   "workday:conagrabrands": {
     "consecutive_failures": 11,
@@ -4189,9 +4284,14 @@
     "last_attempt_at": "2026-12-05T00:34:20Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://conehealth.wd12.myworkdayjobs.com/wday/cxs/conehealth/cone_health-careers/jobs'\nFor more information check: https://developer.moz"
   },
+  "workday:connect": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://connect.wd1.myworkdayjobs.com/wday/cxs/connect/ztsystemscareers/jobs'\nFor more information check: https://developer.mozilla.org/e"
+  },
   "workday:conning": {
-    "consecutive_failures": 2,
-    "last_attempt_at": "2026-12-05T17:47:39Z",
+    "consecutive_failures": 3,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://conning.wd503.myworkdayjobs.com/wday/cxs/conning/conningcareers/jobs'\nFor more information check: https://developer.mozilla.org/e"
   },
   "workday:conocophillips": {
@@ -4269,11 +4369,6 @@
     "last_attempt_at": "2026-12-04T08:58:54Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://coxhealth.wd5.myworkdayjobs.com/wday/cxs/coxhealth/CoxHealth_External/jobs'\nFor more information check: https://developer.mozilla"
   },
-  "workday:cpsi": {
-    "consecutive_failures": 2,
-    "last_attempt_at": "2026-12-05T17:47:39Z",
-    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://cpsi.wd1.myworkdayjobs.com/wday/cxs/cpsi/CPSI/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP"
-  },
   "workday:cranecompany": {
     "consecutive_failures": 11,
     "last_attempt_at": "2026-12-04T08:58:54Z",
@@ -4285,9 +4380,9 @@
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://creationtech.wd1.myworkdayjobs.com/wday/cxs/creationtech/Creation/jobs'\nFor more information check: https://developer.mozilla.org"
   },
   "workday:creditacceptance": {
-    "consecutive_failures": 4,
-    "last_attempt_at": "2026-12-05T08:45:34Z",
-    "last_error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    "consecutive_failures": 5,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://creditacceptance.wd5.myworkdayjobs.com/wday/cxs/creditacceptance/Credit_Acceptance/jobs'\nFor more information check: https://deve"
   },
   "workday:crescentenergyco": {
     "consecutive_failures": 8,
@@ -4530,8 +4625,8 @@
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://dimensional.wd5.myworkdayjobs.com/wday/cxs/dimensional/dfa_careers/jobs'\nFor more information check: https://developer.mozilla.or"
   },
   "workday:directsupply": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-05T17:47:39Z",
+    "consecutive_failures": 2,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://directsupply.wd501.myworkdayjobs.com/wday/cxs/directsupply/direct-supply-careers/jobs'\nFor more information check: https://develo"
   },
   "workday:directv": {
@@ -4669,6 +4764,11 @@
     "last_attempt_at": "2026-12-03T15:38:04Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://ecolab.wd1.myworkdayjobs.com/wday/cxs/ecolab/ecolab_external/jobs'\nFor more information check: https://developer.mozilla.org/en-U"
   },
+  "workday:econicpartners": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://econicpartners.wd501.myworkdayjobs.com/wday/cxs/econicpartners/econicpartnerscareers/jobs'\nFor more information check: https://de"
+  },
   "workday:edftrading": {
     "consecutive_failures": 7,
     "last_attempt_at": "2026-12-03T15:38:04Z",
@@ -4785,13 +4885,13 @@
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://eosenergystorage.wd1.myworkdayjobs.com/wday/cxs/eosenergystorage/eos/jobs'\nFor more information check: https://developer.mozilla."
   },
   "workday:epicorsoftware": {
-    "consecutive_failures": 4,
-    "last_attempt_at": "2026-12-05T08:45:34Z",
+    "consecutive_failures": 5,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://epicorsoftware.wd5.myworkdayjobs.com/wday/cxs/epicorsoftware/epicorjobs/jobs'\nFor more information check: https://developer.mozil"
   },
   "workday:epiqsystems": {
-    "consecutive_failures": 4,
-    "last_attempt_at": "2026-12-05T08:45:34Z",
+    "consecutive_failures": 5,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://epiqsystems.wd503.myworkdayjobs.com/wday/cxs/epiqsystems/Epiq_Careers/jobs'\nFor more information check: https://developer.mozilla"
   },
   "workday:equifax": {
@@ -4885,8 +4985,8 @@
     "last_error": "HTTPStatusError: Client error '422 Unprocessable Entity' for url 'https://evrazna.wd5.myworkdayjobs.com/wday/cxs/evrazna/EVRAZ/jobs'\nFor more information check: https://developer.mozilla.org/en-US/doc"
   },
   "workday:exactsciences": {
-    "consecutive_failures": 2,
-    "last_attempt_at": "2026-12-05T17:47:39Z",
+    "consecutive_failures": 3,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://exactsciences.wd1.myworkdayjobs.com/wday/cxs/exactsciences/Exact_Sciences/jobs'\nFor more information check: https://developer.moz"
   },
   "workday:exclusivenetworks": {
@@ -4950,14 +5050,19 @@
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://fccfac.wd3.myworkdayjobs.com/wday/cxs/fccfac/careers-carrieres/jobs'\nFor more information check: https://developer.mozilla.org/en"
   },
   "workday:fei": {
-    "consecutive_failures": 4,
-    "last_attempt_at": "2026-12-05T08:45:34Z",
+    "consecutive_failures": 5,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://fei.wd5.myworkdayjobs.com/wday/cxs/fei/External/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HT"
   },
   "workday:fenwick": {
     "consecutive_failures": 11,
     "last_attempt_at": "2026-12-05T17:47:39Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://fenwick.wd1.myworkdayjobs.com/wday/cxs/fenwick/Fenwick_External_Careers/jobs'\nFor more information check: https://developer.mozil"
+  },
+  "workday:ferguson": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://ferguson.wd1.myworkdayjobs.com/wday/cxs/ferguson/Ferguson_Experienced/jobs'\nFor more information check: https://developer.mozilla"
   },
   "workday:fermilab": {
     "consecutive_failures": 11,
@@ -4980,9 +5085,9 @@
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://ffive.wd5.myworkdayjobs.com/wday/cxs/ffive/f5jobs/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/"
   },
   "workday:fgcu": {
-    "consecutive_failures": 4,
-    "last_attempt_at": "2026-12-05T08:45:34Z",
-    "last_error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    "consecutive_failures": 5,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://fgcu.wd5.myworkdayjobs.com/wday/cxs/fgcu/eaglejobs/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web"
   },
   "workday:fhlb": {
     "consecutive_failures": 4,
@@ -5055,8 +5160,8 @@
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://firstam.wd1.myworkdayjobs.com/wday/cxs/firstam/firstamericancareers/jobs'\nFor more information check: https://developer.mozilla.o"
   },
   "workday:firstpremier": {
-    "consecutive_failures": 4,
-    "last_attempt_at": "2026-12-05T08:45:34Z",
+    "consecutive_failures": 5,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://firstpremier.wd503.myworkdayjobs.com/wday/cxs/firstpremier/PREMIER_Careers/jobs'\nFor more information check: https://developer.mo"
   },
   "workday:firstquality": {
@@ -5090,9 +5195,9 @@
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://fivebelow.wd1.myworkdayjobs.com/wday/cxs/fivebelow/fivebelowcareers/jobs'\nFor more information check: https://developer.mozilla.o"
   },
   "workday:flexerasoftware": {
-    "consecutive_failures": 4,
-    "last_attempt_at": "2026-12-05T08:45:34Z",
-    "last_error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    "consecutive_failures": 5,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://flexerasoftware.wd1.myworkdayjobs.com/wday/cxs/flexerasoftware/FlexeraSoftware/jobs'\nFor more information check: https://develope"
   },
   "workday:flextronics": {
     "consecutive_failures": 11,
@@ -5128,6 +5233,11 @@
     "consecutive_failures": 8,
     "last_attempt_at": "2026-12-05T17:47:39Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://fmr.wd1.myworkdayjobs.com/wday/cxs/fmr/targeted/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HT"
+  },
+  "workday:fnbcorp": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://fnbcorp.wd501.myworkdayjobs.com/wday/cxs/fnbcorp/FNBCORP/jobs'\nFor more information check: https://developer.mozilla.org/en-US/do"
   },
   "workday:fnz": {
     "consecutive_failures": 11,
@@ -5180,8 +5290,8 @@
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://fragomen.wd1.myworkdayjobs.com/wday/cxs/fragomen/FragomenCareers/jobs'\nFor more information check: https://developer.mozilla.org/"
   },
   "workday:franklintempleton": {
-    "consecutive_failures": 4,
-    "last_attempt_at": "2026-12-05T08:45:34Z",
+    "consecutive_failures": 5,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://franklintempleton.wd5.myworkdayjobs.com/wday/cxs/franklintempleton/invitation-only/jobs'\nFor more information check: https://deve"
   },
   "workday:freddiemac": {
@@ -5235,9 +5345,9 @@
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://fullsteam.wd1.myworkdayjobs.com/wday/cxs/fullsteam/external/jobs'\nFor more information check: https://developer.mozilla.org/en-US"
   },
   "workday:gables": {
-    "consecutive_failures": 4,
-    "last_attempt_at": "2026-12-05T08:45:34Z",
-    "last_error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    "consecutive_failures": 5,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://gables.wd5.myworkdayjobs.com/wday/cxs/gables/Gables_Careers/jobs'\nFor more information check: https://developer.mozilla.org/en-US"
   },
   "workday:gafsgi": {
     "consecutive_failures": 11,
@@ -5330,8 +5440,8 @@
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://gensler.wd1.myworkdayjobs.com/wday/cxs/gensler/genslercareers/jobs'\nFor more information check: https://developer.mozilla.org/en-"
   },
   "workday:gentex": {
-    "consecutive_failures": 4,
-    "last_attempt_at": "2026-12-05T08:45:34Z",
+    "consecutive_failures": 5,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://gentex.wd5.myworkdayjobs.com/wday/cxs/gentex/Gentex/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/We"
   },
   "workday:georgetown": {
@@ -5360,9 +5470,19 @@
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://gi.wd1.myworkdayjobs.com/wday/cxs/gi/Global_Infrastructure/jobs'\nFor more information check: https://developer.mozilla.org/en-US/"
   },
   "workday:gia": {
-    "consecutive_failures": 4,
-    "last_attempt_at": "2026-12-05T08:45:34Z",
+    "consecutive_failures": 5,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://gia.wd1.myworkdayjobs.com/wday/cxs/gia/GIA/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/St"
+  },
+  "workday:gilead": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://gilead.wd1.myworkdayjobs.com/wday/cxs/gilead/gileadcareers/jobs'\nFor more information check: https://developer.mozilla.org/en-US/"
+  },
+  "workday:gladstone": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://gladstone.wd503.myworkdayjobs.com/wday/cxs/gladstone/careers/jobs'\nFor more information check: https://developer.mozilla.org/en-U"
   },
   "workday:glencorecorp": {
     "consecutive_failures": 3,
@@ -5428,6 +5548,16 @@
     "consecutive_failures": 5,
     "last_attempt_at": "2026-12-05T17:47:39Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://goodwinprocter.wd5.myworkdayjobs.com/wday/cxs/goodwinprocter/External_Careers/jobs'\nFor more information check: https://developer"
+  },
+  "workday:goosehead": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://goosehead.wd503.myworkdayjobs.com/wday/cxs/goosehead/Careers/jobs'\nFor more information check: https://developer.mozilla.org/en-U"
+  },
+  "workday:gorbel": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://gorbel.wd501.myworkdayjobs.com/wday/cxs/gorbel/gorbelcareers/jobs'\nFor more information check: https://developer.mozilla.org/en-U"
   },
   "workday:goto": {
     "consecutive_failures": 8,
@@ -5609,6 +5739,11 @@
     "last_attempt_at": "2026-12-04T08:58:54Z",
     "last_error": "KeyError: 'wd'"
   },
+  "workday:hcmportal": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://hcmportal.wd5.myworkdayjobs.com/wday/cxs/hcmportal/Search/jobs'\nFor more information check: https://developer.mozilla.org/en-US/d"
+  },
   "workday:hcpss": {
     "consecutive_failures": 8,
     "last_attempt_at": "2026-12-04T17:44:44Z",
@@ -5630,8 +5765,8 @@
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://healthcare.wd1.myworkdayjobs.com/wday/cxs/healthcare/search/jobs'\nFor more information check: https://developer.mozilla.org/en-US"
   },
   "workday:healthfirst": {
-    "consecutive_failures": 4,
-    "last_attempt_at": "2026-12-05T08:45:34Z",
+    "consecutive_failures": 5,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://healthfirst.wd1.myworkdayjobs.com/wday/cxs/healthfirst/healthfirst/jobs'\nFor more information check: https://developer.mozilla.or"
   },
   "workday:healthplanone": {
@@ -5658,6 +5793,16 @@
     "consecutive_failures": 11,
     "last_attempt_at": "2026-12-04T08:58:54Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://heinz.wd1.myworkdayjobs.com/wday/cxs/heinz/KraftHeinz_Careers_UR/jobs'\nFor more information check: https://developer.mozilla.org/"
+  },
+  "workday:helenoftroy": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://helenoftroy.wd503.myworkdayjobs.com/wday/cxs/helenoftroy/Main_HoT/jobs'\nFor more information check: https://developer.mozilla.org"
+  },
+  "workday:hendrick": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://hendrick.wd5.myworkdayjobs.com/wday/cxs/hendrick/HMSCareers/jobs'\nFor more information check: https://developer.mozilla.org/en-US"
   },
   "workday:henryschein": {
     "consecutive_failures": 11,
@@ -5829,6 +5974,11 @@
     "last_attempt_at": "2026-12-04T08:58:54Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://iatinsurancegroup.wd1.myworkdayjobs.com/wday/cxs/iatinsurancegroup/iat/jobs'\nFor more information check: https://developer.mozill"
   },
+  "workday:ibc": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://ibc.wd5.myworkdayjobs.com/wday/cxs/ibc/ibc_careers/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web"
+  },
   "workday:iberdrola": {
     "consecutive_failures": 11,
     "last_attempt_at": "2026-12-05T17:47:39Z",
@@ -5870,13 +6020,13 @@
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://iff.wd5.myworkdayjobs.com/wday/cxs/iff/IFF_Careers/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web"
   },
   "workday:igsenergy": {
-    "consecutive_failures": 4,
-    "last_attempt_at": "2026-12-05T08:45:34Z",
-    "last_error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    "consecutive_failures": 5,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://igsenergy.wd1.myworkdayjobs.com/wday/cxs/igsenergy/IGS/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs"
   },
   "workday:iheartmedia": {
-    "consecutive_failures": 4,
-    "last_attempt_at": "2026-12-05T08:45:34Z",
+    "consecutive_failures": 5,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://iheartmedia.wd5.myworkdayjobs.com/wday/cxs/iheartmedia/External_iHM/jobs'\nFor more information check: https://developer.mozilla.o"
   },
   "workday:ijm": {
@@ -5920,8 +6070,8 @@
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://imf.wd5.myworkdayjobs.com/wday/cxs/imf/IMF/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/St"
   },
   "workday:impactadvisors": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-05T17:47:39Z",
+    "consecutive_failures": 2,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://impactadvisors.wd501.myworkdayjobs.com/wday/cxs/impactadvisors/impactadvisors/jobs'\nFor more information check: https://developer"
   },
   "workday:incora": {
@@ -5968,6 +6118,11 @@
     "consecutive_failures": 5,
     "last_attempt_at": "2026-12-05T00:34:20Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://insperity.wd12.myworkdayjobs.com/wday/cxs/insperity/NSP/jobs'\nFor more information check: https://developer.mozilla.org/en-US/doc"
+  },
+  "workday:inspirebrands": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://inspirebrands.wd5.myworkdayjobs.com/wday/cxs/inspirebrands/InspireCareers/jobs'\nFor more information check: https://developer.moz"
   },
   "workday:insulet": {
     "consecutive_failures": 11,
@@ -6024,15 +6179,20 @@
     "last_attempt_at": "2026-12-03T15:38:04Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://interdigital.wd5.myworkdayjobs.com/wday/cxs/interdigital/InterDigital_Intern/jobs'\nFor more information check: https://developer."
   },
+  "workday:interface": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://interface.wd1.myworkdayjobs.com/wday/cxs/interface/interface/jobs'\nFor more information check: https://developer.mozilla.org/en-U"
+  },
   "workday:interpublic": {
     "consecutive_failures": 5,
     "last_attempt_at": "2026-12-05T08:45:34Z",
     "last_error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
   },
   "workday:interstate": {
-    "consecutive_failures": 4,
-    "last_attempt_at": "2026-12-05T08:45:34Z",
-    "last_error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    "consecutive_failures": 5,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://interstate.wd1.myworkdayjobs.com/wday/cxs/interstate/interstatebatteries-careers/jobs'\nFor more information check: https://develo"
   },
   "workday:intuitive": {
     "consecutive_failures": 9,
@@ -6040,9 +6200,9 @@
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://intuitive.wd1.myworkdayjobs.com/wday/cxs/intuitive/irtc_careers/jobs'\nFor more information check: https://developer.mozilla.org/e"
   },
   "workday:invenergyllc": {
-    "consecutive_failures": 4,
-    "last_attempt_at": "2026-12-05T08:45:34Z",
-    "last_error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    "consecutive_failures": 5,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://invenergyllc.wd1.myworkdayjobs.com/wday/cxs/invenergyllc/invenergycareers/jobs'\nFor more information check: https://developer.moz"
   },
   "workday:invesco": {
     "consecutive_failures": 11,
@@ -6074,10 +6234,20 @@
     "last_attempt_at": "2026-12-04T08:58:54Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://ironmountain.wd5.myworkdayjobs.com/wday/cxs/ironmountain/iron-mountain-jobs/jobs'\nFor more information check: https://developer.m"
   },
+  "workday:irsc": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://irsc.wd5.myworkdayjobs.com/wday/cxs/irsc/external/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/"
+  },
   "workday:irvingoil": {
     "consecutive_failures": 11,
     "last_attempt_at": "2026-12-05T17:47:39Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://irvingoil.wd3.myworkdayjobs.com/wday/cxs/irvingoil/iolcareers_allotherpositions/jobs'\nFor more information check: https://develop"
+  },
+  "workday:issgovernance": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://issgovernance.wd1.myworkdayjobs.com/wday/cxs/issgovernance/isscareers/jobs'\nFor more information check: https://developer.mozilla"
   },
   "workday:isu": {
     "consecutive_failures": 11,
@@ -6103,6 +6273,11 @@
     "consecutive_failures": 8,
     "last_attempt_at": "2026-12-03T15:38:04Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://jabil.wd5.myworkdayjobs.com/wday/cxs/jabil/Jabil_Careers/jobs'\nFor more information check: https://developer.mozilla.org/en-US/do"
+  },
+  "workday:jackson": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://jackson.wd1.myworkdayjobs.com/wday/cxs/jackson/Jackson_Careers/jobs'\nFor more information check: https://developer.mozilla.org/en"
   },
   "workday:jadeglobal": {
     "consecutive_failures": 11,
@@ -6140,14 +6315,19 @@
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://jd.wd103.myworkdayjobs.com/wday/cxs/jd/Campus_Career_Site/jobs'\nFor more information check: https://developer.mozilla.org/en-US/d"
   },
   "workday:jda": {
-    "consecutive_failures": 4,
-    "last_attempt_at": "2026-12-05T08:45:34Z",
-    "last_error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    "consecutive_failures": 5,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://jda.wd5.myworkdayjobs.com/wday/cxs/jda/JDA_Careers/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web"
   },
   "workday:jdgroupnam": {
     "consecutive_failures": 5,
     "last_attempt_at": "2026-12-05T00:34:20Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://jdgroupnam.wd1.myworkdayjobs.com/wday/cxs/jdgroupnam/JDFL_Corporate_Careers/jobs'\nFor more information check: https://developer.m"
+  },
+  "workday:jdpa": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://jdpa.wd501.myworkdayjobs.com/wday/cxs/jdpa/JDPower/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web"
   },
   "workday:jefferson": {
     "consecutive_failures": 11,
@@ -6179,6 +6359,16 @@
     "last_attempt_at": "2026-12-04T17:44:44Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://jm.wd103.myworkdayjobs.com/wday/cxs/jm/External/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HT"
   },
+  "workday:jmfamily": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://jmfamily.wd1.myworkdayjobs.com/wday/cxs/jmfamily/jmfamily_external/jobs'\nFor more information check: https://developer.mozilla.or"
+  },
+  "workday:johngore": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://johngore.wd1.myworkdayjobs.com/wday/cxs/johngore/Careers/jobs'\nFor more information check: https://developer.mozilla.org/en-US/do"
+  },
   "workday:johnsonbrothers": {
     "consecutive_failures": 11,
     "last_attempt_at": "2026-12-04T08:58:54Z",
@@ -6198,11 +6388,6 @@
     "consecutive_failures": 41,
     "last_attempt_at": "2026-12-04T08:58:54Z",
     "last_error": "KeyError: 'wd'"
-  },
-  "workday:jsx": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-05T17:47:39Z",
-    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://jsx.wd503.myworkdayjobs.com/wday/cxs/jsx/JSX_Careers/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/W"
   },
   "workday:juliusbaer": {
     "consecutive_failures": 11,
@@ -6235,8 +6420,8 @@
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://kar.wd1.myworkdayjobs.com/wday/cxs/kar/OPENLANE_Careers/jobs'\nFor more information check: https://developer.mozilla.org/en-US/doc"
   },
   "workday:kauai": {
-    "consecutive_failures": 4,
-    "last_attempt_at": "2026-12-05T08:45:34Z",
+    "consecutive_failures": 5,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://kauai.wd1.myworkdayjobs.com/wday/cxs/kauai/Kauai_External_Career_Site/jobs'\nFor more information check: https://developer.mozilla"
   },
   "workday:kbi": {
@@ -6278,6 +6463,11 @@
     "consecutive_failures": 11,
     "last_attempt_at": "2026-12-04T08:58:54Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://kenvue.wd5.myworkdayjobs.com/wday/cxs/kenvue/kenvue/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/We"
+  },
+  "workday:keybank": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://keybank.wd5.myworkdayjobs.com/wday/cxs/keybank/External_Career_Site/jobs'\nFor more information check: https://developer.mozilla.o"
   },
   "workday:kiongroup": {
     "consecutive_failures": 11,
@@ -6323,6 +6513,11 @@
     "consecutive_failures": 11,
     "last_attempt_at": "2026-12-05T17:47:39Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://kone.wd3.myworkdayjobs.com/wday/cxs/kone/careers/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/H"
+  },
+  "workday:koppers": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://koppers.wd5.myworkdayjobs.com/wday/cxs/koppers/Koppers/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs"
   },
   "workday:ksb": {
     "consecutive_failures": 11,
@@ -6380,8 +6575,8 @@
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://lazboy.wd1.myworkdayjobs.com/wday/cxs/lazboy/lzbcareers/jobs'\nFor more information check: https://developer.mozilla.org/en-US/doc"
   },
   "workday:lbg": {
-    "consecutive_failures": 4,
-    "last_attempt_at": "2026-12-05T08:45:34Z",
+    "consecutive_failures": 5,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://lbg.wd3.myworkdayjobs.com/wday/cxs/lbg/LBG_Careers/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web"
   },
   "workday:learfield": {
@@ -6390,8 +6585,8 @@
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://learfield.wd5.myworkdayjobs.com/wday/cxs/learfield/Learfield/jobs'\nFor more information check: https://developer.mozilla.org/en-U"
   },
   "workday:legalshieldcorp": {
-    "consecutive_failures": 4,
-    "last_attempt_at": "2026-12-05T08:45:34Z",
+    "consecutive_failures": 5,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://legalshieldcorp.wd1.myworkdayjobs.com/wday/cxs/legalshieldcorp/lsc/jobs'\nFor more information check: https://developer.mozilla.or"
   },
   "workday:lego": {
@@ -6484,6 +6679,11 @@
     "last_attempt_at": "2026-12-05T00:34:20Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://livanova.wd5.myworkdayjobs.com/wday/cxs/livanova/search/jobs'\nFor more information check: https://developer.mozilla.org/en-US/doc"
   },
+  "workday:livenation": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://livenation.wd503.myworkdayjobs.com/wday/cxs/livenation/TMExternalSite/jobs'\nFor more information check: https://developer.mozilla"
+  },
   "workday:liveoakbancshares": {
     "consecutive_failures": 7,
     "last_attempt_at": "2026-12-03T15:38:04Z",
@@ -6520,9 +6720,9 @@
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://lnw.wd5.myworkdayjobs.com/wday/cxs/lnw/lightwonderexternalcareers/jobs'\nFor more information check: https://developer.mozilla.org"
   },
   "workday:logitech": {
-    "consecutive_failures": 4,
-    "last_attempt_at": "2026-12-05T08:45:34Z",
-    "last_error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    "consecutive_failures": 5,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://logitech.wd5.myworkdayjobs.com/wday/cxs/logitech/Logitech/jobs'\nFor more information check: https://developer.mozilla.org/en-US/d"
   },
   "workday:lonza": {
     "consecutive_failures": 11,
@@ -6540,8 +6740,8 @@
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://lplfinancial.wd1.myworkdayjobs.com/wday/cxs/lplfinancial/External/jobs'\nFor more information check: https://developer.mozilla.org"
   },
   "workday:lseg": {
-    "consecutive_failures": 4,
-    "last_attempt_at": "2026-12-05T08:45:34Z",
+    "consecutive_failures": 5,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://lseg.wd3.myworkdayjobs.com/wday/cxs/lseg/Graduate_Careers/jobs'\nFor more information check: https://developer.mozilla.org/en-US/d"
   },
   "workday:lsu": {
@@ -6564,6 +6764,11 @@
     "last_attempt_at": "2026-12-04T17:44:44Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://lumeris.wd1.myworkdayjobs.com/wday/cxs/lumeris/LC/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/"
   },
+  "workday:luriechildrens": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://luriechildrens.wd1.myworkdayjobs.com/wday/cxs/luriechildrens/externalportal/jobs'\nFor more information check: https://developer.m"
+  },
   "workday:lvvwd": {
     "consecutive_failures": 11,
     "last_attempt_at": "2026-12-04T08:58:54Z",
@@ -6575,8 +6780,8 @@
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://lyreco.wd3.myworkdayjobs.com/wday/cxs/lyreco/Lyreco_Careers/jobs'\nFor more information check: https://developer.mozilla.org/en-US"
   },
   "workday:lyten": {
-    "consecutive_failures": 2,
-    "last_attempt_at": "2026-12-05T17:47:39Z",
+    "consecutive_failures": 3,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://lyten.wd503.myworkdayjobs.com/wday/cxs/lyten/Lyten_External_Career_Site/jobs'\nFor more information check: https://developer.mozil"
   },
   "workday:lytx": {
@@ -6605,8 +6810,8 @@
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://magna.wd3.myworkdayjobs.com/wday/cxs/magna/Magna/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/H"
   },
   "workday:manh": {
-    "consecutive_failures": 2,
-    "last_attempt_at": "2026-12-05T17:47:39Z",
+    "consecutive_failures": 3,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://manh.wd5.myworkdayjobs.com/wday/cxs/manh/campus/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HT"
   },
   "workday:manulife": {
@@ -6729,9 +6934,14 @@
     "last_attempt_at": "2026-12-04T08:58:54Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://mechanicsbank.wd5.myworkdayjobs.com/wday/cxs/mechanicsbank/MechanicsBank/jobs'\nFor more information check: https://developer.mozi"
   },
+  "workday:medable": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://medable.wd503.myworkdayjobs.com/wday/cxs/medable/explore-career-opportunities/jobs'\nFor more information check: https://developer"
+  },
   "workday:medimpact": {
-    "consecutive_failures": 4,
-    "last_attempt_at": "2026-12-05T08:45:34Z",
+    "consecutive_failures": 5,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://medimpact.wd5.myworkdayjobs.com/wday/cxs/medimpact/medimpact/jobs'\nFor more information check: https://developer.mozilla.org/en-U"
   },
   "workday:medline": {
@@ -6768,6 +6978,11 @@
     "consecutive_failures": 10,
     "last_attempt_at": "2026-12-05T17:47:39Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://merceruniversity.wd1.myworkdayjobs.com/wday/cxs/merceruniversity/student/jobs'\nFor more information check: https://developer.mozi"
+  },
+  "workday:meredith": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://meredith.wd5.myworkdayjobs.com/wday/cxs/meredith/EXT/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/W"
   },
   "workday:methodisthealth": {
     "consecutive_failures": 11,
@@ -6835,8 +7050,8 @@
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://midlandsb.wd1.myworkdayjobs.com/wday/cxs/midlandsb/msbcareers/jobs'\nFor more information check: https://developer.mozilla.org/en-"
   },
   "workday:miele": {
-    "consecutive_failures": 2,
-    "last_attempt_at": "2026-12-05T17:47:39Z",
+    "consecutive_failures": 3,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://miele.wd3.myworkdayjobs.com/wday/cxs/miele/miele-jobs/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/"
   },
   "workday:mii": {
@@ -6904,6 +7119,11 @@
     "last_attempt_at": "2026-12-05T17:47:39Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://modernatx.wd1.myworkdayjobs.com/wday/cxs/modernatx/M_tx/jobs'\nFor more information check: https://developer.mozilla.org/en-US/doc"
   },
+  "workday:modmed": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://modmed.wd501.myworkdayjobs.com/wday/cxs/modmed/ModMed12/jobs'\nFor more information check: https://developer.mozilla.org/en-US/doc"
+  },
   "workday:mohegan": {
     "consecutive_failures": 11,
     "last_attempt_at": "2026-12-05T17:47:39Z",
@@ -6964,14 +7184,19 @@
     "last_attempt_at": "2026-12-05T17:47:39Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://motorolasolutions.wd5.myworkdayjobs.com/wday/cxs/motorolasolutions/Careers/jobs'\nFor more information check: https://developer.mo"
   },
+  "workday:movadogroup": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://movadogroup.wd1.myworkdayjobs.com/wday/cxs/movadogroup/careers/jobs'\nFor more information check: https://developer.mozilla.org/en"
+  },
   "workday:mpc": {
     "consecutive_failures": 9,
     "last_attempt_at": "2026-12-03T15:38:04Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://mpc.wd1.myworkdayjobs.com/wday/cxs/mpc/MPCCareers/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/"
   },
   "workday:mrisoftware": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-05T17:47:39Z",
+    "consecutive_failures": 2,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://mrisoftware.wd501.myworkdayjobs.com/wday/cxs/mrisoftware/External_CareerSite/jobs'\nFor more information check: https://developer."
   },
   "workday:ms": {
@@ -6988,6 +7213,11 @@
     "consecutive_failures": 11,
     "last_attempt_at": "2026-12-04T08:58:54Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://msiexpress.wd5.myworkdayjobs.com/wday/cxs/msiexpress/MSI_Express_External_Careers/jobs'\nFor more information check: https://devel"
+  },
+  "workday:msigna": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://msigna.wd5.myworkdayjobs.com/wday/cxs/msigna/gbl/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/H"
   },
   "workday:msudenver": {
     "consecutive_failures": 8,
@@ -7074,6 +7304,11 @@
     "last_attempt_at": "2026-12-05T17:47:39Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://nascar.wd1.myworkdayjobs.com/wday/cxs/nascar/NASCAR/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/We"
   },
+  "workday:nasdaq": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://nasdaq.wd1.myworkdayjobs.com/wday/cxs/nasdaq/Global_External_Site/jobs'\nFor more information check: https://developer.mozilla.org"
+  },
   "workday:nationalindemnity": {
     "consecutive_failures": 11,
     "last_attempt_at": "2026-12-04T08:58:54Z",
@@ -7144,6 +7379,11 @@
     "last_attempt_at": "2026-12-05T17:47:39Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://neighborlybrands.wd1.myworkdayjobs.com/wday/cxs/neighborlybrands/neighborly/jobs'\nFor more information check: https://developer.m"
   },
+  "workday:neiu": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://neiu.wd1.myworkdayjobs.com/wday/cxs/neiu/neiu/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP"
+  },
   "workday:nelnet": {
     "consecutive_failures": 11,
     "last_attempt_at": "2026-12-04T08:58:54Z",
@@ -7175,8 +7415,8 @@
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://newday.wd3.myworkdayjobs.com/wday/cxs/newday/NewDay/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/We"
   },
   "workday:newperkinelmer": {
-    "consecutive_failures": 2,
-    "last_attempt_at": "2026-12-05T17:47:39Z",
+    "consecutive_failures": 3,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://newperkinelmer.wd1.myworkdayjobs.com/wday/cxs/newperkinelmer/External/jobs'\nFor more information check: https://developer.mozilla"
   },
   "workday:newrez": {
@@ -7185,9 +7425,9 @@
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://newrez.wd1.myworkdayjobs.com/wday/cxs/newrez/NRZ/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/H"
   },
   "workday:newschool": {
-    "consecutive_failures": 4,
-    "last_attempt_at": "2026-12-05T08:45:34Z",
-    "last_error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    "consecutive_failures": 5,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://newschool.wd1.myworkdayjobs.com/wday/cxs/newschool/external/jobs'\nFor more information check: https://developer.mozilla.org/en-US"
   },
   "workday:nexstar": {
     "consecutive_failures": 11,
@@ -7209,6 +7449,11 @@
     "last_attempt_at": "2026-12-04T08:58:54Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://niagarawater.wd5.myworkdayjobs.com/wday/cxs/niagarawater/niagara/jobs'\nFor more information check: https://developer.mozilla.org/"
   },
+  "workday:nidec": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://nidec.wd1.myworkdayjobs.com/wday/cxs/nidec/nidec/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/H"
+  },
   "workday:nike": {
     "consecutive_failures": 4,
     "last_attempt_at": "2026-12-05T17:47:39Z",
@@ -7228,6 +7473,11 @@
     "consecutive_failures": 11,
     "last_attempt_at": "2026-12-04T08:58:54Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://njm.wd1.myworkdayjobs.com/wday/cxs/njm/njm/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/St"
+  },
+  "workday:nordic": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://nordic.wd1.myworkdayjobs.com/wday/cxs/nordic/Nordic/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/We"
   },
   "workday:nordstrom": {
     "consecutive_failures": 4,
@@ -7299,6 +7549,11 @@
     "last_attempt_at": "2026-12-04T08:58:54Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://ntrs.wd1.myworkdayjobs.com/wday/cxs/ntrs/northerntrust/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs"
   },
+  "workday:ntst": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://ntst.wd1.myworkdayjobs.com/wday/cxs/ntst/careers/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/H"
+  },
   "workday:nvent": {
     "consecutive_failures": 11,
     "last_attempt_at": "2026-12-04T08:58:54Z",
@@ -7329,10 +7584,20 @@
     "last_attempt_at": "2026-12-03T15:38:04Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://o9solutions.wd5.myworkdayjobs.com/wday/cxs/o9solutions/o9SolutionsExternal/jobs'\nFor more information check: https://developer.mo"
   },
+  "workday:oakgov": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://oakgov.wd5.myworkdayjobs.com/wday/cxs/oakgov/careers/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/W"
+  },
   "workday:oaktree": {
     "consecutive_failures": 11,
     "last_attempt_at": "2026-12-04T08:58:54Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://oaktree.wd1.myworkdayjobs.com/wday/cxs/oaktree/oaktree/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs"
+  },
+  "workday:oceanspray": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://oceanspray.wd5.myworkdayjobs.com/wday/cxs/oceanspray/OceanSprayJobs/jobs'\nFor more information check: https://developer.mozilla.o"
   },
   "workday:ochsner": {
     "consecutive_failures": 11,
@@ -7350,14 +7615,24 @@
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://odl.wd5.myworkdayjobs.com/wday/cxs/odl/odl/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/St"
   },
   "workday:oh": {
-    "consecutive_failures": 4,
-    "last_attempt_at": "2026-12-05T08:45:34Z",
+    "consecutive_failures": 5,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://oh.wd3.myworkdayjobs.com/wday/cxs/oh/OH/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Statu"
   },
   "workday:ohiohealth": {
     "consecutive_failures": 5,
     "last_attempt_at": "2026-12-05T00:34:20Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://ohiohealth.wd5.myworkdayjobs.com/wday/cxs/ohiohealth/ohiohealthjobs/jobs'\nFor more information check: https://developer.mozilla.o"
+  },
+  "workday:okgov": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://okgov.wd1.myworkdayjobs.com/wday/cxs/okgov/okgovjobs/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/W"
+  },
+  "workday:olatheks": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://olatheks.wd1.myworkdayjobs.com/wday/cxs/olatheks/olatheks/jobs'\nFor more information check: https://developer.mozilla.org/en-US/d"
   },
   "workday:oldrepublic": {
     "consecutive_failures": 11,
@@ -7445,14 +7720,9 @@
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://oreillyauto.wd1.myworkdayjobs.com/wday/cxs/oreillyauto/oreilly/jobs'\nFor more information check: https://developer.mozilla.org/en"
   },
   "workday:orionadvisor": {
-    "consecutive_failures": 4,
-    "last_attempt_at": "2026-12-05T08:45:34Z",
+    "consecutive_failures": 5,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://orionadvisor.wd1.myworkdayjobs.com/wday/cxs/orionadvisor/Orion_Careers/jobs'\nFor more information check: https://developer.mozill"
-  },
-  "workday:orthoclinical": {
-    "consecutive_failures": 4,
-    "last_attempt_at": "2026-12-05T08:45:34Z",
-    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://orthoclinical.wd1.myworkdayjobs.com/wday/cxs/orthoclinical/Search/jobs'\nFor more information check: https://developer.mozilla.org"
   },
   "workday:orthofix": {
     "consecutive_failures": 8,
@@ -7460,8 +7730,8 @@
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://orthofix.wd1.myworkdayjobs.com/wday/cxs/orthofix/external_careers/jobs'\nFor more information check: https://developer.mozilla.org"
   },
   "workday:osc": {
-    "consecutive_failures": 4,
-    "last_attempt_at": "2026-12-05T08:45:34Z",
+    "consecutive_failures": 5,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://osc.wd3.myworkdayjobs.com/wday/cxs/osc/OSCCareers/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/"
   },
   "workday:oshkoshcorporation": {
@@ -7564,6 +7834,11 @@
     "last_attempt_at": "2026-12-05T17:47:39Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://oxford.wd5.myworkdayjobs.com/wday/cxs/oxford/SouthernTide/jobs'\nFor more information check: https://developer.mozilla.org/en-US/d"
   },
+  "workday:oxy": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://oxy.wd5.myworkdayjobs.com/wday/cxs/oxy/Corporate/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/H"
+  },
   "workday:pacificlife": {
     "consecutive_failures": 11,
     "last_attempt_at": "2026-12-04T08:58:54Z",
@@ -7609,6 +7884,11 @@
     "last_attempt_at": "2026-12-04T08:58:54Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://patientfirst.wd5.myworkdayjobs.com/wday/cxs/patientfirst/patientfirst/jobs'\nFor more information check: https://developer.mozilla"
   },
+  "workday:pattersoncompanies": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://pattersoncompanies.wd501.myworkdayjobs.com/wday/cxs/pattersoncompanies/PDCO/jobs'\nFor more information check: https://developer.m"
+  },
   "workday:paypal": {
     "consecutive_failures": 5,
     "last_attempt_at": "2026-12-05T00:34:20Z",
@@ -7628,6 +7908,11 @@
     "consecutive_failures": 11,
     "last_attempt_at": "2026-12-04T08:58:54Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://pennant.wd1.myworkdayjobs.com/wday/cxs/pennant/PennantServicesCareerSite/jobs'\nFor more information check: https://developer.mozi"
+  },
+  "workday:pennmutual": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://pennmutual.wd1.myworkdayjobs.com/wday/cxs/pennmutual/_penn-careers/jobs'\nFor more information check: https://developer.mozilla.or"
   },
   "workday:pentair": {
     "consecutive_failures": 11,
@@ -7715,9 +8000,9 @@
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://pjtpartners.wd1.myworkdayjobs.com/wday/cxs/pjtpartners/Careers/jobs'\nFor more information check: https://developer.mozilla.org/en"
   },
   "workday:plains": {
-    "consecutive_failures": 4,
-    "last_attempt_at": "2026-12-05T08:45:34Z",
-    "last_error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    "consecutive_failures": 5,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://plains.wd1.myworkdayjobs.com/wday/cxs/plains/plains/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/We"
   },
   "workday:plantemoran": {
     "consecutive_failures": 11,
@@ -7760,19 +8045,24 @@
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://poet.wd1.myworkdayjobs.com/wday/cxs/poet/POET/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP"
   },
   "workday:point32health": {
-    "consecutive_failures": 4,
-    "last_attempt_at": "2026-12-05T08:45:34Z",
-    "last_error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    "consecutive_failures": 5,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://point32health.wd5.myworkdayjobs.com/wday/cxs/point32health/THP/jobs'\nFor more information check: https://developer.mozilla.org/en"
   },
   "workday:polaris": {
-    "consecutive_failures": 4,
-    "last_attempt_at": "2026-12-05T08:45:34Z",
-    "last_error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    "consecutive_failures": 5,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://polaris.wd5.myworkdayjobs.com/wday/cxs/polaris/PolarisJobs/jobs'\nFor more information check: https://developer.mozilla.org/en-US/"
   },
   "workday:powerdesigninc": {
     "consecutive_failures": 11,
     "last_attempt_at": "2026-12-04T08:58:54Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://powerdesigninc.wd5.myworkdayjobs.com/wday/cxs/powerdesigninc/PDI/jobs'\nFor more information check: https://developer.mozilla.org/"
+  },
+  "workday:ppg": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://ppg.wd5.myworkdayjobs.com/wday/cxs/ppg/PPG_CAREERS/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web"
   },
   "workday:pra": {
     "consecutive_failures": 11,
@@ -7909,6 +8199,11 @@
     "last_attempt_at": "2026-12-05T17:47:39Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://pwc.wd3.myworkdayjobs.com/wday/cxs/pwc/US_Entry_Level_Careers/jobs'\nFor more information check: https://developer.mozilla.org/en-"
   },
+  "workday:q2ebanking": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://q2ebanking.wd5.myworkdayjobs.com/wday/cxs/q2ebanking/Q2/jobs'\nFor more information check: https://developer.mozilla.org/en-US/doc"
+  },
   "workday:qbe": {
     "consecutive_failures": 3,
     "last_attempt_at": "2026-12-05T17:47:39Z",
@@ -7959,6 +8254,11 @@
     "last_attempt_at": "2026-12-05T17:47:39Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://rangersmlb.wd5.myworkdayjobs.com/wday/cxs/rangersmlb/Rangers/jobs'\nFor more information check: https://developer.mozilla.org/en-U"
   },
+  "workday:raymondjames": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://raymondjames.wd1.myworkdayjobs.com/wday/cxs/raymondjames/RaymondJamesCareers/jobs'\nFor more information check: https://developer."
+  },
   "workday:rb": {
     "consecutive_failures": 4,
     "last_attempt_at": "2026-12-05T17:47:39Z",
@@ -7968,6 +8268,11 @@
     "consecutive_failures": 11,
     "last_attempt_at": "2026-12-04T08:58:54Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://rbc.wd3.myworkdayjobs.com/wday/cxs/rbc/rbcglobal1/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/"
+  },
+  "workday:rbfcu": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://rbfcu.wd503.myworkdayjobs.com/wday/cxs/rbfcu/RegionalJobsSanAntonio/jobs'\nFor more information check: https://developer.mozilla.o"
   },
   "workday:rbi": {
     "consecutive_failures": 11,
@@ -8029,6 +8334,11 @@
     "last_attempt_at": "2026-12-04T08:58:54Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://relx.wd3.myworkdayjobs.com/wday/cxs/relx/RiskSolutions/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs"
   },
+  "workday:remitly": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://remitly.wd5.myworkdayjobs.com/wday/cxs/remitly/Remitly_Careers/jobs'\nFor more information check: https://developer.mozilla.org/en"
+  },
   "workday:renishaw": {
     "consecutive_failures": 11,
     "last_attempt_at": "2026-12-04T08:58:54Z",
@@ -8038,6 +8348,11 @@
     "consecutive_failures": 11,
     "last_attempt_at": "2026-12-04T08:58:54Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://repsol.wd3.myworkdayjobs.com/wday/cxs/repsol/Repsol/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/We"
+  },
+  "workday:republic": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://republic.wd5.myworkdayjobs.com/wday/cxs/republic/Republic/jobs'\nFor more information check: https://developer.mozilla.org/en-US/d"
   },
   "workday:resmed": {
     "consecutive_failures": 11,
@@ -8054,14 +8369,19 @@
     "last_attempt_at": "2026-12-04T17:44:44Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://restauranttechnologies.wd5.myworkdayjobs.com/wday/cxs/restauranttechnologies/RT/jobs'\nFor more information check: https://develop"
   },
+  "workday:resurgent": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://resurgent.wd1.myworkdayjobs.com/wday/cxs/resurgent/resurgent/jobs'\nFor more information check: https://developer.mozilla.org/en-U"
+  },
   "workday:revantage": {
-    "consecutive_failures": 2,
-    "last_attempt_at": "2026-12-05T17:47:39Z",
+    "consecutive_failures": 3,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://revantage.wd1.myworkdayjobs.com/wday/cxs/revantage/Revantage/jobs'\nFor more information check: https://developer.mozilla.org/en-U"
   },
   "workday:revelyst": {
-    "consecutive_failures": 2,
-    "last_attempt_at": "2026-12-05T17:47:39Z",
+    "consecutive_failures": 3,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://revelyst.wd1.myworkdayjobs.com/wday/cxs/revelyst/EXTERNAL_REVELYST/jobs'\nFor more information check: https://developer.mozilla.or"
   },
   "workday:revvity": {
@@ -8155,8 +8475,8 @@
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://rogersbh.wd1.myworkdayjobs.com/wday/cxs/rogersbh/rbhcareer/jobs'\nFor more information check: https://developer.mozilla.org/en-US/"
   },
   "workday:roguefitness": {
-    "consecutive_failures": 2,
-    "last_attempt_at": "2026-12-05T17:47:39Z",
+    "consecutive_failures": 3,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://roguefitness.wd1.myworkdayjobs.com/wday/cxs/roguefitness/RogueFitness_External_Careers/jobs'\nFor more information check: https://"
   },
   "workday:rollsroyce": {
@@ -8165,8 +8485,8 @@
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://rollsroyce.wd3.myworkdayjobs.com/wday/cxs/rollsroyce/Intern_Graduate/jobs'\nFor more information check: https://developer.mozilla."
   },
   "workday:roswellpark": {
-    "consecutive_failures": 4,
-    "last_attempt_at": "2026-12-05T08:45:34Z",
+    "consecutive_failures": 5,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://roswellpark.wd5.myworkdayjobs.com/wday/cxs/roswellpark/ExternalCareers/jobs'\nFor more information check: https://developer.mozill"
   },
   "workday:rrhs": {
@@ -8180,14 +8500,9 @@
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://rsm.wd1.myworkdayjobs.com/wday/cxs/rsm/RSMCareers/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/"
   },
   "workday:russell": {
-    "consecutive_failures": 4,
-    "last_attempt_at": "2026-12-05T08:45:34Z",
+    "consecutive_failures": 5,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://russell.wd5.myworkdayjobs.com/wday/cxs/russell/russellinvestments/jobs'\nFor more information check: https://developer.mozilla.org"
-  },
-  "workday:rxo": {
-    "consecutive_failures": 2,
-    "last_attempt_at": "2026-12-05T17:47:39Z",
-    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://rxo.wd501.myworkdayjobs.com/wday/cxs/rxo/rxojobs/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/H"
   },
   "workday:ryan": {
     "consecutive_failures": 8,
@@ -8215,14 +8530,14 @@
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://saabusa.wd1.myworkdayjobs.com/wday/cxs/saabusa/saab_careers/jobs'\nFor more information check: https://developer.mozilla.org/en-US"
   },
   "workday:sabre": {
-    "consecutive_failures": 2,
-    "last_attempt_at": "2026-12-05T17:47:39Z",
+    "consecutive_failures": 3,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://sabre.wd1.myworkdayjobs.com/wday/cxs/sabre/SabreJobs/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/W"
   },
   "workday:sailpoint": {
-    "consecutive_failures": 4,
-    "last_attempt_at": "2026-12-05T08:45:34Z",
-    "last_error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    "consecutive_failures": 5,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://sailpoint.wd1.myworkdayjobs.com/wday/cxs/sailpoint/SailPoint/jobs'\nFor more information check: https://developer.mozilla.org/en-U"
   },
   "workday:saintlukes": {
     "consecutive_failures": 5,
@@ -8359,6 +8674,11 @@
     "last_attempt_at": "2026-12-04T08:58:54Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://selinc.wd1.myworkdayjobs.com/wday/cxs/selinc/SEL/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/H"
   },
+  "workday:seminolehardrock": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://seminolehardrock.wd503.myworkdayjobs.com/wday/cxs/seminolehardrock/seminolehardrockcareers/jobs'\nFor more information check: http"
+  },
   "workday:semtech": {
     "consecutive_failures": 11,
     "last_attempt_at": "2026-12-04T08:58:54Z",
@@ -8419,11 +8739,6 @@
     "last_attempt_at": "2026-12-04T08:58:54Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://shipt.wd1.myworkdayjobs.com/wday/cxs/shipt/Shipt_External/jobs'\nFor more information check: https://developer.mozilla.org/en-US/d"
   },
-  "workday:sidley": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-05T17:47:39Z",
-    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://sidley.wd501.myworkdayjobs.com/wday/cxs/sidley/US/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/"
-  },
   "workday:sierraspace": {
     "consecutive_failures": 11,
     "last_attempt_at": "2026-12-04T08:58:54Z",
@@ -8450,8 +8765,8 @@
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://silgancontainers.wd1.myworkdayjobs.com/wday/cxs/silgancontainers/silgan/jobs'\nFor more information check: https://developer.mozil"
   },
   "workday:simmonsbank": {
-    "consecutive_failures": 2,
-    "last_attempt_at": "2026-12-05T17:47:39Z",
+    "consecutive_failures": 3,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://simmonsbank.wd5.myworkdayjobs.com/wday/cxs/simmonsbank/SimmonsCareers/jobs'\nFor more information check: https://developer.mozilla"
   },
   "workday:simon": {
@@ -8490,8 +8805,8 @@
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://slihrms.wd3.myworkdayjobs.com/wday/cxs/slihrms/careers/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs"
   },
   "workday:slrconsulting": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-05T17:47:39Z",
+    "consecutive_failures": 2,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://slrconsulting.wd103.myworkdayjobs.com/wday/cxs/slrconsulting/SLRCareers/jobs'\nFor more information check: https://developer.mozil"
   },
   "workday:slu": {
@@ -8510,13 +8825,18 @@
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://smithfieldfoods.wd1.myworkdayjobs.com/wday/cxs/smithfieldfoods/Careers/jobs'\nFor more information check: https://developer.mozill"
   },
   "workday:smithnephew": {
-    "consecutive_failures": 2,
-    "last_attempt_at": "2026-12-05T17:47:39Z",
+    "consecutive_failures": 3,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://smithnephew.wd5.myworkdayjobs.com/wday/cxs/smithnephew/External/jobs'\nFor more information check: https://developer.mozilla.org/e"
   },
+  "workday:smucker": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://smucker.wd5.myworkdayjobs.com/wday/cxs/smucker/US_External_Careers/jobs'\nFor more information check: https://developer.mozilla.or"
+  },
   "workday:snapfinance": {
-    "consecutive_failures": 4,
-    "last_attempt_at": "2026-12-05T08:45:34Z",
+    "consecutive_failures": 5,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://snapfinance.wd1.myworkdayjobs.com/wday/cxs/snapfinance/snap_external_careers/jobs'\nFor more information check: https://developer."
   },
   "workday:snc": {
@@ -8525,8 +8845,8 @@
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://snc.wd1.myworkdayjobs.com/wday/cxs/snc/snc_external_career_site/jobs'\nFor more information check: https://developer.mozilla.org/e"
   },
   "workday:snhu": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-05T17:47:39Z",
+    "consecutive_failures": 2,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://snhu.wd503.myworkdayjobs.com/wday/cxs/snhu/External_Career_Site/jobs'\nFor more information check: https://developer.mozilla.org/e"
   },
   "workday:snyk": {
@@ -8675,9 +8995,14 @@
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://stblaw.wd1.myworkdayjobs.com/wday/cxs/stblaw/careers/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/W"
   },
   "workday:sterlingmets": {
-    "consecutive_failures": 2,
-    "last_attempt_at": "2026-12-05T17:47:39Z",
+    "consecutive_failures": 3,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://sterlingmets.wd5.myworkdayjobs.com/wday/cxs/sterlingmets/Mets/jobs'\nFor more information check: https://developer.mozilla.org/en-"
+  },
+  "workday:stevens": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://stevens.wd5.myworkdayjobs.com/wday/cxs/stevens/External/jobs'\nFor more information check: https://developer.mozilla.org/en-US/doc"
   },
   "workday:stewart": {
     "consecutive_failures": 10,
@@ -8724,11 +9049,6 @@
     "last_attempt_at": "2026-12-05T17:47:39Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://sumitomopharma.wd5.myworkdayjobs.com/wday/cxs/sumitomopharma/smpa/jobs'\nFor more information check: https://developer.mozilla.org"
   },
-  "workday:suncor": {
-    "consecutive_failures": 4,
-    "last_attempt_at": "2026-12-05T08:45:34Z",
-    "last_error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
-  },
   "workday:sunlife": {
     "consecutive_failures": 8,
     "last_attempt_at": "2026-12-03T15:38:04Z",
@@ -8738,11 +9058,6 @@
     "consecutive_failures": 11,
     "last_attempt_at": "2026-12-04T08:58:54Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://swa.wd1.myworkdayjobs.com/wday/cxs/swa/external/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HT"
-  },
-  "workday:swbc": {
-    "consecutive_failures": 4,
-    "last_attempt_at": "2026-12-05T08:45:34Z",
-    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://swbc.wd1.myworkdayjobs.com/wday/cxs/swbc/swbccareers/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/W"
   },
   "workday:swift": {
     "consecutive_failures": 11,
@@ -8799,11 +9114,6 @@
     "last_attempt_at": "2026-12-04T08:58:54Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://target.wd5.myworkdayjobs.com/wday/cxs/target/targetcareers/jobs'\nFor more information check: https://developer.mozilla.org/en-US/"
   },
-  "workday:taxwell": {
-    "consecutive_failures": 4,
-    "last_attempt_at": "2026-12-05T08:45:34Z",
-    "last_error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
-  },
   "workday:taylor": {
     "consecutive_failures": 10,
     "last_attempt_at": "2026-12-04T08:58:54Z",
@@ -8828,6 +9138,11 @@
     "consecutive_failures": 11,
     "last_attempt_at": "2026-12-04T08:58:54Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://td.wd3.myworkdayjobs.com/wday/cxs/td/TD_Bank_Careers/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/W"
+  },
+  "workday:tdwilliamson": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://tdwilliamson.wd1.myworkdayjobs.com/wday/cxs/tdwilliamson/TDWCareers/jobs'\nFor more information check: https://developer.mozilla.o"
   },
   "workday:techmahindra": {
     "consecutive_failures": 41,
@@ -8899,14 +9214,9 @@
     "last_attempt_at": "2026-12-03T15:38:04Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://theirc.wd1.myworkdayjobs.com/wday/cxs/theirc/External_Careers/jobs'\nFor more information check: https://developer.mozilla.org/en-"
   },
-  "workday:thejacksonlaboratory": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-05T17:47:39Z",
-    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://thejacksonlaboratory.wd503.myworkdayjobs.com/wday/cxs/thejacksonlaboratory/External_JAX/jobs'\nFor more information check: https:/"
-  },
   "workday:thekineticgroup": {
-    "consecutive_failures": 4,
-    "last_attempt_at": "2026-12-05T08:45:34Z",
+    "consecutive_failures": 5,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://thekineticgroup.wd1.myworkdayjobs.com/wday/cxs/thekineticgroup/EXTERNAL_TKG/jobs'\nFor more information check: https://developer.m"
   },
   "workday:theocc": {
@@ -8940,9 +9250,14 @@
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://thomsonreuters.wd5.myworkdayjobs.com/wday/cxs/thomsonreuters/External_Career_Site/jobs'\nFor more information check: https://devel"
   },
   "workday:thoughtspot": {
-    "consecutive_failures": 4,
-    "last_attempt_at": "2026-12-05T08:45:34Z",
+    "consecutive_failures": 5,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://thoughtspot.wd5.myworkdayjobs.com/wday/cxs/thoughtspot/careers/jobs'\nFor more information check: https://developer.mozilla.org/en"
+  },
+  "workday:thrivent": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://thrivent.wd5.myworkdayjobs.com/wday/cxs/thrivent/external/jobs'\nFor more information check: https://developer.mozilla.org/en-US/d"
   },
   "workday:thyssenkruppmaterialsna": {
     "consecutive_failures": 10,
@@ -8953,6 +9268,11 @@
     "consecutive_failures": 4,
     "last_attempt_at": "2026-12-05T17:47:39Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://tiaa.wd1.myworkdayjobs.com/wday/cxs/tiaa/Search/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HT"
+  },
+  "workday:tibco": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://tibco.wd5.myworkdayjobs.com/wday/cxs/tibco/cloud_software_group/jobs'\nFor more information check: https://developer.mozilla.org/e"
   },
   "workday:tidalwaveautospa": {
     "consecutive_failures": 9,
@@ -9000,8 +9320,8 @@
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://topcon.wd1.myworkdayjobs.com/wday/cxs/topcon/TopconPositioningCareers/jobs'\nFor more information check: https://developer.mozilla"
   },
   "workday:toyota": {
-    "consecutive_failures": 4,
-    "last_attempt_at": "2026-12-05T08:45:34Z",
+    "consecutive_failures": 5,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://toyota.wd503.myworkdayjobs.com/wday/cxs/toyota/tmna/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/We"
   },
   "workday:tranetechnologies": {
@@ -9064,6 +9384,11 @@
     "last_attempt_at": "2026-12-04T08:58:54Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://trimedx.wd1.myworkdayjobs.com/wday/cxs/trimedx/TMX/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web"
   },
+  "workday:trinzic": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://trinzic.wd115.myworkdayjobs.com/wday/cxs/trinzic/Trinzic_Careers/jobs'\nFor more information check: https://developer.mozilla.org/"
+  },
   "workday:troweprice": {
     "consecutive_failures": 11,
     "last_attempt_at": "2026-12-04T08:58:54Z",
@@ -9098,11 +9423,6 @@
     "consecutive_failures": 11,
     "last_attempt_at": "2026-12-04T08:58:54Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://tsys.wd1.myworkdayjobs.com/wday/cxs/tsys/TSYS/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP"
-  },
-  "workday:tt": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-05T17:47:39Z",
-    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://tt.wd503.myworkdayjobs.com/wday/cxs/tt/thorntontomasetti/jobs'\nFor more information check: https://developer.mozilla.org/en-US/do"
   },
   "workday:ttc": {
     "consecutive_failures": 11,
@@ -9159,11 +9479,6 @@
     "last_attempt_at": "2026-12-04T08:58:54Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://uchicago.wd5.myworkdayjobs.com/wday/cxs/uchicago/External/jobs'\nFor more information check: https://developer.mozilla.org/en-US/d"
   },
-  "workday:ufpi": {
-    "consecutive_failures": 2,
-    "last_attempt_at": "2026-12-05T17:47:39Z",
-    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://ufpi.wd503.myworkdayjobs.com/wday/cxs/ufpi/ufpi/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HT"
-  },
   "workday:uhaul": {
     "consecutive_failures": 11,
     "last_attempt_at": "2026-12-04T08:58:54Z",
@@ -9188,11 +9503,6 @@
     "consecutive_failures": 4,
     "last_attempt_at": "2026-12-05T17:47:39Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://ulse.wd5.myworkdayjobs.com/wday/cxs/ulse/ulsecareers/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/W"
-  },
-  "workday:ultra": {
-    "consecutive_failures": 2,
-    "last_attempt_at": "2026-12-05T17:47:39Z",
-    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://ultra.wd3.myworkdayjobs.com/wday/cxs/ultra/ultra-careers/jobs'\nFor more information check: https://developer.mozilla.org/en-US/do"
   },
   "workday:umb": {
     "consecutive_failures": 11,
@@ -9340,19 +9650,14 @@
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://vanderlande.wd3.myworkdayjobs.com/wday/cxs/vanderlande/careers/jobs'\nFor more information check: https://developer.mozilla.org/en"
   },
   "workday:vanguard": {
-    "consecutive_failures": 4,
-    "last_attempt_at": "2026-12-05T08:45:34Z",
-    "last_error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    "consecutive_failures": 5,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://vanguard.wd5.myworkdayjobs.com/wday/cxs/vanguard/contractors_restricted/jobs'\nFor more information check: https://developer.mozil"
   },
   "workday:vantagedc": {
     "consecutive_failures": 11,
     "last_attempt_at": "2026-12-04T08:58:54Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://vantagedc.wd1.myworkdayjobs.com/wday/cxs/vantagedc/Vantage/jobs'\nFor more information check: https://developer.mozilla.org/en-US/"
-  },
-  "workday:vantiva": {
-    "consecutive_failures": 4,
-    "last_attempt_at": "2026-12-05T08:45:34Z",
-    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://vantiva.wd103.myworkdayjobs.com/wday/cxs/vantiva/vantiva/jobs'\nFor more information check: https://developer.mozilla.org/en-US/do"
   },
   "workday:vareximaging": {
     "consecutive_failures": 10,
@@ -9360,8 +9665,8 @@
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://vareximaging.wd103.myworkdayjobs.com/wday/cxs/vareximaging/External_Career_Site/jobs'\nFor more information check: https://develop"
   },
   "workday:varsitybrands": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-05T17:47:39Z",
+    "consecutive_failures": 2,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://varsitybrands.wd503.myworkdayjobs.com/wday/cxs/varsitybrands/externalcareersite/jobs'\nFor more information check: https://develop"
   },
   "workday:vca": {
@@ -9370,9 +9675,9 @@
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://vca.wd1.myworkdayjobs.com/wday/cxs/vca/antechcareers/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/W"
   },
   "workday:vcuhealth": {
-    "consecutive_failures": 4,
-    "last_attempt_at": "2026-12-05T08:45:34Z",
-    "last_error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    "consecutive_failures": 5,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://vcuhealth.wd1.myworkdayjobs.com/wday/cxs/vcuhealth/vcuhealth_careers/jobs'\nFor more information check: https://developer.mozilla."
   },
   "workday:velera": {
     "consecutive_failures": 7,
@@ -9388,6 +9693,11 @@
     "consecutive_failures": 9,
     "last_attempt_at": "2026-12-04T08:58:54Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://veoliauki.wd3.myworkdayjobs.com/wday/cxs/veoliauki/VESCareers/jobs'\nFor more information check: https://developer.mozilla.org/en-"
+  },
+  "workday:verabradley": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://verabradley.wd5.myworkdayjobs.com/wday/cxs/verabradley/vbcareers/jobs'\nFor more information check: https://developer.mozilla.org/"
   },
   "workday:veralto": {
     "consecutive_failures": 9,
@@ -9405,8 +9715,8 @@
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://verizon.wd12.myworkdayjobs.com/wday/cxs/verizon/verizon-careers/jobs'\nFor more information check: https://developer.mozilla.org/e"
   },
   "workday:vermeer": {
-    "consecutive_failures": 4,
-    "last_attempt_at": "2026-12-05T08:45:34Z",
+    "consecutive_failures": 5,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://vermeer.wd5.myworkdayjobs.com/wday/cxs/vermeer/externalcareersite/jobs'\nFor more information check: https://developer.mozilla.org"
   },
   "workday:vertexinc": {
@@ -9454,14 +9764,19 @@
     "last_attempt_at": "2026-12-04T08:58:54Z",
     "last_error": "HTTPStatusError: Client error '422 Unprocessable Entity' for url 'https://vhr-unither.wd5.myworkdayjobs.com/wday/cxs/vhr-unither/External/jobs'\nFor more information check: https://developer.mozilla.or"
   },
+  "workday:viatris": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://viatris.wd5.myworkdayjobs.com/wday/cxs/viatris/External/jobs'\nFor more information check: https://developer.mozilla.org/en-US/doc"
+  },
   "workday:viavisolutions": {
     "consecutive_failures": 5,
     "last_attempt_at": "2026-12-05T00:34:20Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://viavisolutions.wd1.myworkdayjobs.com/wday/cxs/viavisolutions/careers/jobs'\nFor more information check: https://developer.mozilla."
   },
   "workday:vibrant": {
-    "consecutive_failures": 4,
-    "last_attempt_at": "2026-12-05T08:45:34Z",
+    "consecutive_failures": 5,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://vibrant.wd5.myworkdayjobs.com/wday/cxs/vibrant/VEH_EXTERNAL_CAREER_SITE/jobs'\nFor more information check: https://developer.mozil"
   },
   "workday:virtua": {
@@ -9490,8 +9805,8 @@
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://volarisgroup.wd3.myworkdayjobs.com/wday/cxs/volarisgroup/AssetWorks/jobs'\nFor more information check: https://developer.mozilla.o"
   },
   "workday:vrtx": {
-    "consecutive_failures": 2,
-    "last_attempt_at": "2026-12-05T17:47:39Z",
+    "consecutive_failures": 3,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://vrtx.wd501.myworkdayjobs.com/wday/cxs/vrtx/vertex_careers/jobs'\nFor more information check: https://developer.mozilla.org/en-US/d"
   },
   "workday:vsg": {
@@ -9505,13 +9820,13 @@
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://vsp.wd1.myworkdayjobs.com/wday/cxs/vsp/vspvisioncareers/jobs'\nFor more information check: https://developer.mozilla.org/en-US/doc"
   },
   "workday:vst": {
-    "consecutive_failures": 4,
-    "last_attempt_at": "2026-12-05T08:45:34Z",
+    "consecutive_failures": 5,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://vst.wd5.myworkdayjobs.com/wday/cxs/vst/vistra_careers/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/"
   },
   "workday:vumc": {
-    "consecutive_failures": 2,
-    "last_attempt_at": "2026-12-05T17:47:39Z",
+    "consecutive_failures": 3,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://vumc.wd1.myworkdayjobs.com/wday/cxs/vumc/vumccareers/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/W"
   },
   "workday:vystarcu": {
@@ -9579,9 +9894,14 @@
     "last_attempt_at": "2026-12-05T17:47:39Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://wellsky.wd1.myworkdayjobs.com/wday/cxs/wellsky/WellSkyCareers/jobs'\nFor more information check: https://developer.mozilla.org/en-"
   },
-  "workday:werner": {
+  "workday:welocalize": {
     "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-05T17:47:39Z",
+    "last_attempt_at": "2026-12-05T23:46:08Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://welocalize.wd1.myworkdayjobs.com/wday/cxs/welocalize/welocalize/jobs'\nFor more information check: https://developer.mozilla.org/e"
+  },
+  "workday:werner": {
+    "consecutive_failures": 2,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://werner.wd501.myworkdayjobs.com/wday/cxs/werner/werner/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/"
   },
   "workday:westernunion": {
@@ -9689,6 +10009,11 @@
     "last_attempt_at": "2026-12-04T08:58:54Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://workday.wd5.myworkdayjobs.com/wday/cxs/workday/Workday_Early_Career/jobs'\nFor more information check: https://developer.mozilla.o"
   },
+  "workday:workiva": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://workiva.wd503.myworkdayjobs.com/wday/cxs/workiva/careers/jobs'\nFor more information check: https://developer.mozilla.org/en-US/do"
+  },
   "workday:worldpay": {
     "consecutive_failures": 6,
     "last_attempt_at": "2026-12-04T17:44:44Z",
@@ -9774,6 +10099,11 @@
     "last_attempt_at": "2026-12-04T08:58:54Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://zayo.wd1.myworkdayjobs.com/wday/cxs/zayo/zayo_careers/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/"
   },
+  "workday:zebra": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://zebra.wd501.myworkdayjobs.com/wday/cxs/zebra/Zebra_careers/jobs'\nFor more information check: https://developer.mozilla.org/en-US/"
+  },
   "workday:zeissgroup": {
     "consecutive_failures": 11,
     "last_attempt_at": "2026-12-04T08:58:54Z",
@@ -9789,10 +10119,20 @@
     "last_attempt_at": "2026-12-05T17:47:39Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://zendesk.wd1.myworkdayjobs.com/wday/cxs/zendesk/zendesk/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs"
   },
+  "workday:zepinc": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://zepinc.wd503.myworkdayjobs.com/wday/cxs/zepinc/zepinccareers/jobs'\nFor more information check: https://developer.mozilla.org/en-U"
+  },
   "workday:zillow": {
     "consecutive_failures": 11,
     "last_attempt_at": "2026-12-04T08:58:54Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://zillow.wd5.myworkdayjobs.com/wday/cxs/zillow/Zillow_Group_External/jobs'\nFor more information check: https://developer.mozilla.or"
+  },
+  "workday:zoetis": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-05T23:46:08Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://zoetis.wd5.myworkdayjobs.com/wday/cxs/zoetis/zoetis/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/We"
   },
   "workday:zoll": {
     "consecutive_failures": 11,
