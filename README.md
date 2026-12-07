@@ -4,7 +4,7 @@
 
 A self-updating engine that tracks tech roles and internships for 2026 graduates so you don't have to. Instead of refreshing a dozen career pages by hand, it reads company hiring feeds directly and keeps one live list, newest roles on top, refreshed automatically throughout the day.
 
-**36 open roles · 4 new this week · 5,985 companies tracked · updated Dec 07, 2026 at 03:58 UTC**
+**36 open roles · 5 new this week · 5,985 companies tracked · updated Dec 07, 2026 at 14:54 UTC**
 
 **⭐Star this repo⭐** to save it and get updates when new roles are added.
 
@@ -17,6 +17,7 @@ A self-updating engine that tracks tech roles and internships for 2026 graduates
 
 | Company | Role | Category | Pay & Specs | Location | Posted | Apply |
 |---|---|---|---|---|---|---|
+| Citco | Associate Data Analyst ~ 🆕 | Data & ML/AI | B.Tech/BS | Telangana, India | Dec 07, 2026 | [Apply](https://fa-euxc-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21625) |
 | Marsh | Intern - AI Research and Development Analyst ~ | Data & ML/AI | — | Gurugram - DLF Building | Dec 04, 2026 | [Apply](https://mmc.wd1.myworkdayjobs.com/mmc/job/Gurugram---DLF-Building/Intern---AI-Research-and-Development-Analyst_R_371543) |
 | agilon health | Associate Software Engineer ~ | Software | 2+ Yrs | India_Bangalore | Nov 30, 2026 | [Apply](https://agilonhealth.wd1.myworkdayjobs.com/External/job/India_Bangalore/Associate-Software-Engineer_R003701-1) |
 | Rubrik | Software Engineer (UI) - Winter Intern ~ | Software | — | Bangalore | Nov 26, 2026 | [Apply](https://www.rubrik.com/company/careers/departments/job.8413157?gh_jid=8413157) |
@@ -36,7 +37,6 @@ A self-updating engine that tracks tech roles and internships for 2026 graduates
 | Oaktree Capital Management | Associate - Data Engineer - Data Warehouse Solutions ~ | Data & ML/AI | B.Tech/BS | Hyderabad | Nov 09, 2026 | [Apply](https://oaktree.wd1.myworkdayjobs.com/oaktree/job/Hyderabad/Senior-Associate---Data-Engineer---Data-Warehouse-Solutions_2026-522) |
 | Revvity | Intern - Software Developer ~ | Software | — | Mumbai | Nov 05, 2026 | [Apply](https://revvity.wd103.myworkdayjobs.com/External/job/Mumbai/Intern---Software-Developer_JR-045916) |
 | BlackRock | Product Specialist / Platform Engineer, Atlassian Confluence Cloud, Tech & Ops, Associate ~ | Software | B.Tech/BS | Bengaluru, India | Nov 04, 2026 | [Apply](https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/Bengaluru-India/Product-Specialist---Platform-Engineer--Atlassian-Confluence-Cloud--Tech---Ops--Associate_R267068-1) |
-| GE Aerospace | Artificial Intelligence Intern ~ | Data & ML/AI | B.Tech/BS | Remote | Nov 03, 2026 | [Apply](https://geaerospace.wd5.myworkdayjobs.com/ge_externalsite/job/Remote/Artificial-Intelligence-Intern_R5042291-1) |
 | The Hartford | IND Associate Software Engineer -  Red Team Engineer ~ | Software | B.Tech/BS | India GCC-Puppalaguda Village | Oct 23, 2026 | [Apply](https://thehartford.wd5.myworkdayjobs.com/Careers_External/job/India-GCC-Puppalaguda-Village/IND-Associate-Software-Engineer----Red-Team-Engineer_R2627341) |
 | Ancestry | Data Science - AI Document Understanding, Co-op ~ | Data & ML/AI | B.Tech/BS | Remote | Sep 16, 2026 | [Apply](https://ancestry.wd501.myworkdayjobs.com/Careers/job/Remote/Data-Science---AI-Document-Understanding--Co-op_R003449) |
 | Ancestry | AI Discovery Co-Op - Agentic Personalization ~ | Data & ML/AI | B.Tech/BS | Remote | Sep 03, 2026 | [Apply](https://ancestry.wd501.myworkdayjobs.com/Careers/job/Remote/Applied-AI-Science-Co-op---Embedding-models-and-Personalization_R003442) |
@@ -136,6 +136,7 @@ _49 companies on the [full radar](https://smeerdev.github.io/Job-finder-agent/#r
 
 | Company | Role | Cycle | Closed |
 |---|---|---|---|
+| GE Aerospace | Artificial Intelligence Intern | 2026 Graduates | 2026-12-07 |
 | Lean TECHniques | Software Intern - Hybrid | 2026 Graduates | 2026-12-05 |
 | Nextech Systems | Associate Software Support Representative (Remote - US) | 2026 Graduates | 2026-12-04 |
 | DTCC | Snowflake Developer Associate | 2026 Graduates | 2026-12-04 |
@@ -159,7 +160,6 @@ _49 companies on the [full radar](https://smeerdev.github.io/Job-finder-agent/#r
 | Alcon | Associate II, Software Engineering | 2026 Graduates | 2026-11-24 |
 | Marvell | Software Engineer Intern - Master's Degree | 2026 Graduates | 2026-11-24 |
 | Marvell | Software Validation Intern - Master's Degree | 2026 Graduates | 2026-11-24 |
-| Honeywell | Intern Masters Embedded Eng | 2026 Graduates | 2026-11-23 |
 
 </details>
 
@@ -178,7 +178,7 @@ Internships posted per week, from each role's real published date - redrawn auto
 
 A small Python engine reads public company hiring feeds directly, keeps the roles that match the scope above, de-duplicates across sources, records each role's published date once (so it never shifts), and regenerates this page through GitHub Actions. It polls every company concurrently (async) with retry/backoff and per-host rate limits. The full source is in this repo.
 
-_Engine (last run): 5,985 companies across 24 ATS platforms · 96% fetch success · completed in 77.9s · median detection latency 715 min · real posted dates on 75% of open roles._
+_Engine (last run): 5,985 companies across 24 ATS platforms · 79% fetch success · completed in 421.0s · median detection latency 715 min · real posted dates on 75% of open roles._
 
 ## Platforms Scraped
 

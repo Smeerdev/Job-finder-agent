@@ -1,8 +1,23 @@
 {
- "generated_at": "2026-12-07T03:58:59Z",
+ "generated_at": "2026-12-07T14:54:48Z",
  "source": "https://github.com/Smeerdev/Job-finder-agent",
  "count": 36,
  "jobs": [
+  {
+   "id": "oracle:fa-euxc-saasfaprod1.fa.ocs.oraclecloud.com:21625",
+   "company": "Citco",
+   "title": "Associate Data Analyst",
+   "season": "2026 Graduates",
+   "season_inferred": true,
+   "category": "Data & ML/AI",
+   "location": "Telangana, India",
+   "url": "https://fa-euxc-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21625",
+   "posted_at": "2026-12-07",
+   "first_seen_at": "2026-12-07T14:54:48Z",
+   "salary": null,
+   "skills": [],
+   "source": "oracle"
+  },
   {
    "id": "workday:mmc:/job/Gurugram---DLF-Building/Intern---AI-Research-and-Development-Analyst_R_371543",
    "company": "Marsh",
@@ -366,29 +381,6 @@
    "first_seen_at": "2026-11-04T16:53:48Z",
    "salary": null,
    "skills": [],
-   "source": "workday"
-  },
-  {
-   "id": "workday:geaerospace:/job/Remote/Artificial-Intelligence-Intern_R5042291-1",
-   "company": "GE Aerospace",
-   "title": "Artificial Intelligence Intern",
-   "season": "2026 Graduates",
-   "season_inferred": true,
-   "category": "Data & ML/AI",
-   "location": "Remote",
-   "url": "https://geaerospace.wd5.myworkdayjobs.com/ge_externalsite/job/Remote/Artificial-Intelligence-Intern_R5042291-1",
-   "posted_at": "2026-11-03T00:00:00Z",
-   "first_seen_at": "2026-11-03T15:50:27Z",
-   "salary": null,
-   "skills": [
-    "Python",
-    "C#",
-    "SQL",
-    "LLMs",
-    "Computer Vision",
-    "AWS",
-    "Azure"
-   ],
    "source": "workday"
   },
   {
