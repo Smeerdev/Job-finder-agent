@@ -1,15 +1,15 @@
 {
- "generated_at": "2026-12-07T14:54:48Z",
- "duration_seconds": 421.0,
- "companies_total": 5985,
+ "generated_at": "2026-12-08T04:02:21Z",
+ "duration_seconds": 334.1,
+ "companies_total": 5988,
  "companies_by_source": {
-  "greenhouse": 1284,
+  "greenhouse": 1285,
   "lever": 493,
   "smartrecruiters": 856,
-  "workable": 260,
+  "workable": 261,
   "ashby": 945,
   "recruitee": 13,
-  "workday": 1706,
+  "workday": 1707,
   "rippling": 198,
   "oracle": 155,
   "amazon": 1,
@@ -28,31 +28,22 @@
   "unstop": 5,
   "wellfound": 1
  },
- "quarantined": 838,
- "fetched_ok": 4110,
- "fetch_errors": 1037,
+ "quarantined": 1555,
+ "fetched_ok": 4145,
+ "fetch_errors": 288,
  "errors_by_source": {
-  "greenhouse": 80,
-  "workday": 777,
-  "lever": 63,
-  "rippling": 6,
-  "ashby": 60,
-  "bloomberg": 1,
-  "bytedance": 1,
-  "google": 1,
-  "workable": 14,
-  "indeed": 9,
-  "linkedin": 12,
-  "naukri": 10,
   "recruitee": 1,
-  "uber": 1,
-  "wellfound": 1
+  "workday": 209,
+  "greenhouse": 11,
+  "lever": 8,
+  "ashby": 3,
+  "workable": 56
  },
- "fetch_success_rate": 0.799,
+ "fetch_success_rate": 0.935,
  "roles_matched": 9,
  "roles_cycle_inferred": 9,
- "dropped_no_year_in_title": 675,
- "dropped_offcycle_by_text": 459,
+ "dropped_no_year_in_title": 669,
+ "dropped_offcycle_by_text": 448,
  "roles_by_source": {
   "lever": 2,
   "workable": 1,
@@ -64,22 +55,22 @@
   "2026 Graduates": 9
  },
  "roles_by_region": {
-  "India": 6,
-  "Remote": 3
+  "India": 7,
+  "Remote": 2
  },
- "posted_date_coverage": 0.75,
- "enriched_this_run": 1,
- "enrichment_detail_fetches": 1,
- "purged_this_run": 0,
- "new_this_run": 1,
- "open_total": 36,
+ "posted_date_coverage": 0.735,
+ "enriched_this_run": 0,
+ "enrichment_detail_fetches": 0,
+ "purged_this_run": 4,
+ "new_this_run": 0,
+ "open_total": 34,
  "detection_latency": {
   "median_minutes": 714.7,
-  "sample_size": 185,
+  "sample_size": 182,
   "window_days": 7
  },
  "posting_lifetime": {
   "median_days": 4,
-  "sample_size": 165
+  "sample_size": 163
  }
 }
