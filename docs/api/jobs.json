@@ -1,28 +1,53 @@
 {
- "generated_at": "2026-12-09T01:42:57Z",
+ "generated_at": "2026-12-09T14:09:05Z",
  "source": "https://github.com/Smeerdev/Job-finder-agent",
- "count": 36,
+ "count": 37,
  "jobs": [
   {
-   "id": "greenhouse:gitlab:8955474002",
-   "company": "GitLab",
-   "title": "Associate Backend Engineer",
+   "id": "lever:aeratechnology:82c617f3-333b-4e91-b45c-f7990a2a8530",
+   "company": "Aera Technology",
+   "title": "Associate Data Scientist – Modeling, Analytics & Pipelines",
+   "season": "2026 Graduates",
+   "season_inferred": true,
+   "category": "Data & ML/AI",
+   "location": "Pune, India",
+   "url": "https://jobs.lever.co/aeratechnology/82c617f3-333b-4e91-b45c-f7990a2a8530",
+   "posted_at": "2026-12-09T08:00:33Z",
+   "first_seen_at": "2026-12-09T14:09:05Z",
+   "salary": null,
+   "skills": [
+    "Python",
+    "SQL",
+    "PyTorch",
+    "TensorFlow",
+    "Pandas",
+    "AWS",
+    "GCP",
+    "Azure"
+   ],
+   "source": "lever"
+  },
+  {
+   "id": "lever:clovirtualfashion:bc3b8583-7d1b-45ec-a109-a93517da4fe4",
+   "company": "CLO Virtual Fashion",
+   "title": "Software Development Engineer – Intern",
    "season": "2026 Graduates",
    "season_inferred": true,
    "category": "Software",
-   "location": "Remote, United Kingdom",
-   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8955474002",
-   "posted_at": "2026-12-08T19:03:42-05:00",
-   "first_seen_at": "2026-12-09T01:42:57Z",
+   "location": "Bengaluru",
+   "url": "https://jobs.lever.co/clovirtualfashion/bc3b8583-7d1b-45ec-a109-a93517da4fe4",
+   "posted_at": "2026-12-09T10:38:37Z",
+   "first_seen_at": "2026-12-09T14:09:05Z",
    "salary": null,
    "skills": [
-    "Rust",
-    "Kubernetes",
-    "Docker",
-    "Git",
-    "PostgreSQL"
+    "Python",
+    "Java",
+    "TypeScript",
+    "JavaScript",
+    "LLMs",
+    "Git"
    ],
-   "source": "greenhouse"
+   "source": "lever"
   },
   {
    "id": "oracle:ebxr.fa.us2.oraclecloud.com:215340",
