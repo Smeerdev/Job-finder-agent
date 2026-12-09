@@ -4,7 +4,7 @@
 
 A self-updating engine that tracks tech roles and internships for 2026 graduates so you don't have to. Instead of refreshing a dozen career pages by hand, it reads company hiring feeds directly and keeps one live list, newest roles on top, refreshed automatically throughout the day.
 
-**35 open roles · 5 new this week · 5,988 companies tracked · updated Dec 08, 2026 at 15:13 UTC**
+**36 open roles · 6 new this week · 6,000 companies tracked · updated Dec 09, 2026 at 01:42 UTC**
 
 **⭐Star this repo⭐** to save it and get updates when new roles are added.
 
@@ -13,10 +13,11 @@ A self-updating engine that tracks tech roles and internships for 2026 graduates
 **🔔 New roles in your inbox:** [subscribe by email](https://smeerdev.github.io/Job-finder-agent/#subscribe) - one email a day, only when new internships actually appeared, one-click unsubscribe. (Prefer RSS-to-email? [Feedrabbit works too](https://feedrabbit.com/subscriptions/new?url=https%3A%2F%2Fraw.githubusercontent.com%2FSmeerdev%2FJob-finder-agent%2Fmain%2Fdocs%2Ffeed.xml).)
 ---
 
-## 2026 Graduates (International)  (35 open)
+## 2026 Graduates (International)  (36 open)
 
 | Company | Role | Category | Pay & Specs | Location | Posted | Apply |
 |---|---|---|---|---|---|---|
+| GitLab | Associate Backend Engineer ~ 🆕 | Software | B.Tech/BS | Remote, United Kingdom | Dec 08, 2026 | [Apply](https://job-boards.greenhouse.io/gitlab/jobs/8955474002) |
 | DTCC | Software Development Engineering in Test Associate ~ 🆕 | Software | 2+ Yrs<br>B.Tech/BS | Hyderabad, India | Dec 08, 2026 | [Apply](https://ebxr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/215340) |
 | Citco | Associate Data Analyst ~ 🆕 | Data & ML/AI | B.Tech/BS | Telangana, India | Dec 07, 2026 | [Apply](https://fa-euxc-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21625) |
 | agilon health | Associate Software Engineer ~ | Software | 2+ Yrs | India_Bangalore | Nov 30, 2026 | [Apply](https://agilonhealth.wd1.myworkdayjobs.com/External/job/India_Bangalore/Associate-Software-Engineer_R003701-1) |
@@ -53,7 +54,7 @@ A self-updating engine that tracks tech roles and internships for 2026 graduates
 | PagarBook | Full Stack Development Intern ~ | Software | — | Bangalore | — | [Apply](https://www.instahyre.com/job-439220-full-stack-development-intern-internship-at-pagarbook-bangalore/) |
 | Oneture Technologies | AI / ML Intern ~ | Data & ML/AI | — | Mumbai | — | [Apply](https://www.instahyre.com/job-390123-ai-ml-intern-at-oneture-technologies-mumbai/) |
 
-_~ = the title doesn't state a year; bucketed here from its posting date (32 of 35)._
+_~ = the title doesn't state a year; bucketed here from its posting date (33 of 36)._
 
 ## What this is
 
@@ -131,7 +132,7 @@ Stop refreshing career pages. Every date here is **real or verified** — no thi
 _49 companies on the [full radar](https://smeerdev.github.io/Job-finder-agent/#radar). **7** dated from our own live observations 🎯 (this grows every cycle). "~Aug" = hand-verified typical month, not a promise of the day; "rolling" = posts year-round; "waiting" = not seen in our tracked feeds yet, not a guarantee it isn't out somewhere else._
 
 <details>
-<summary><strong>Recently closed</strong> — 26 roles taken down in the last 14 days</summary>
+<summary><strong>Recently closed</strong> — 23 roles taken down in the last 14 days</summary>
 
 | Company | Role | Cycle | Closed |
 |---|---|---|---|
@@ -158,9 +159,6 @@ _49 companies on the [full radar](https://smeerdev.github.io/Job-finder-agent/#r
 | Eurofins | Associate Research Scientist - Large Molecule Bioanalysis | 2026 Graduates | 2026-11-27 |
 | Honeywell | Intern Bachelors Software Eng | 2026 Graduates | 2026-11-26 |
 | Stripe | Software Engineer, New Grad | 2026 Graduates | 2026-11-25 |
-| Alcon | Associate II, Software Engineering | 2026 Graduates | 2026-11-24 |
-| Marvell | Software Engineer Intern - Master's Degree | 2026 Graduates | 2026-11-24 |
-| Marvell | Software Validation Intern - Master's Degree | 2026 Graduates | 2026-11-24 |
 
 </details>
 
@@ -179,7 +177,7 @@ Internships posted per week, from each role's real published date - redrawn auto
 
 A small Python engine reads public company hiring feeds directly, keeps the roles that match the scope above, de-duplicates across sources, records each role's published date once (so it never shifts), and regenerates this page through GitHub Actions. It polls every company concurrently (async) with retry/backoff and per-host rate limits. The full source is in this repo.
 
-_Engine (last run): 5,988 companies across 24 ATS platforms · 94% fetch success · completed in 217.7s · median detection latency 715 min · real posted dates on 74% of open roles._
+_Engine (last run): 6,000 companies across 24 ATS platforms · 90% fetch success · completed in 388.5s · median detection latency 715 min · real posted dates on 75% of open roles._
 
 ## Platforms Scraped
 

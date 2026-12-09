@@ -1,8 +1,29 @@
 {
- "generated_at": "2026-12-08T15:13:05Z",
+ "generated_at": "2026-12-09T01:42:57Z",
  "source": "https://github.com/Smeerdev/Job-finder-agent",
- "count": 35,
+ "count": 36,
  "jobs": [
+  {
+   "id": "greenhouse:gitlab:8955474002",
+   "company": "GitLab",
+   "title": "Associate Backend Engineer",
+   "season": "2026 Graduates",
+   "season_inferred": true,
+   "category": "Software",
+   "location": "Remote, United Kingdom",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8955474002",
+   "posted_at": "2026-12-08T19:03:42-05:00",
+   "first_seen_at": "2026-12-09T01:42:57Z",
+   "salary": null,
+   "skills": [
+    "Rust",
+    "Kubernetes",
+    "Docker",
+    "Git",
+    "PostgreSQL"
+   ],
+   "source": "greenhouse"
+  },
   {
    "id": "oracle:ebxr.fa.us2.oraclecloud.com:215340",
    "company": "DTCC",
