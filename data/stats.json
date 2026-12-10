@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T05:31:14Z",
-  "duration_seconds": 349.4,
+  "generated_at": "2026-12-10T21:55:38Z",
+  "duration_seconds": 422.2,
   "companies_total": 6009,
   "companies_by_source": {
     "greenhouse": 1293,
@@ -28,50 +28,58 @@
     "unstop": 5,
     "wellfound": 1
   },
-  "quarantined": 1415,
-  "fetched_ok": 4058,
-  "fetch_errors": 536,
+  "quarantined": 772,
+  "fetched_ok": 4015,
+  "fetch_errors": 1222,
   "errors_by_source": {
-    "workday": 455,
-    "greenhouse": 13,
-    "rippling": 3,
-    "ashby": 16,
-    "workable": 43,
-    "recruitee": 2,
-    "lever": 4
+    "greenhouse": 80,
+    "workday": 958,
+    "lever": 64,
+    "ashby": 64,
+    "rippling": 7,
+    "bloomberg": 1,
+    "bytedance": 1,
+    "google": 1,
+    "indeed": 9,
+    "linkedin": 12,
+    "workable": 12,
+    "naukri": 10,
+    "recruitee": 1,
+    "uber": 1,
+    "wellfound": 1
   },
-  "fetch_success_rate": 0.883,
-  "roles_matched": 11,
-  "roles_cycle_inferred": 11,
-  "dropped_no_year_in_title": 665,
-  "dropped_offcycle_by_text": 449,
+  "fetch_success_rate": 0.767,
+  "roles_matched": 9,
+  "roles_cycle_inferred": 9,
+  "dropped_no_year_in_title": 658,
+  "dropped_offcycle_by_text": 441,
   "roles_by_source": {
     "lever": 4,
     "workable": 1,
-    "oracle": 3,
-    "greenhouse": 2,
-    "workday": 1
+    "oracle": 2,
+    "greenhouse": 1,
+    "instahyre": 1
   },
   "roles_by_cycle": {
-    "2026 Graduates": 11
+    "2026 Graduates": 9
   },
   "roles_by_region": {
-    "India": 8,
-    "Remote": 3
+    "India": 7,
+    "Remote": 2
   },
-  "posted_date_coverage": 0.763,
-  "enriched_this_run": 0,
-  "enrichment_detail_fetches": 0,
+  "posted_date_coverage": 0.73,
+  "enriched_this_run": 2,
+  "enrichment_detail_fetches": 1,
   "purged_this_run": 0,
-  "new_this_run": 0,
-  "open_total": 38,
+  "new_this_run": 2,
+  "open_total": 37,
   "detection_latency": {
     "median_minutes": 714.7,
-    "sample_size": 185,
+    "sample_size": 186,
     "window_days": 7
   },
   "posting_lifetime": {
-    "median_days": 4.0,
-    "sample_size": 162
+    "median_days": 4,
+    "sample_size": 165
   }
 }
