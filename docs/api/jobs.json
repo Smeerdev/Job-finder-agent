@@ -1,22 +1,28 @@
 {
- "generated_at": "2026-12-10T21:55:38Z",
+ "generated_at": "2026-12-11T11:25:20Z",
  "source": "https://github.com/Smeerdev/Job-finder-agent",
- "count": 37,
+ "count": 38,
  "jobs": [
   {
-   "id": "oracle:ibqbjb.fa.ocs.oraclecloud.com:163665",
-   "company": "Honeywell",
-   "title": "Intern Bachelors Embedded Eng",
+   "id": "ashby:bayesianhealth:4fc0701b-2fd3-4ee0-b39a-04c15e93b269",
+   "company": "Bayesian Health",
+   "title": "Data Science Intern",
    "season": "2026 Graduates",
    "season_inferred": true,
-   "category": "Software",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/163665",
-   "posted_at": "2026-12-10",
-   "first_seen_at": "2026-12-10T21:55:38Z",
-   "salary": null,
-   "skills": [],
-   "source": "oracle"
+   "category": "Data & ML/AI",
+   "location": "Remote",
+   "url": "https://jobs.ashbyhq.com/bayesianhealth/4fc0701b-2fd3-4ee0-b39a-04c15e93b269",
+   "posted_at": "2026-12-09T17:14:48.495+00:00",
+   "first_seen_at": "2026-12-11T11:25:20Z",
+   "salary": "$30/hr",
+   "skills": [
+    "Python",
+    "SQL",
+    "LLMs",
+    "AWS",
+    "Git"
+   ],
+   "source": "ashby"
   },
   {
    "id": "lever:aeratechnology:82c617f3-333b-4e91-b45c-f7990a2a8530",
@@ -63,6 +69,21 @@
     "Git"
    ],
    "source": "lever"
+  },
+  {
+   "id": "oracle:fa-euxc-saasfaprod1.fa.ocs.oraclecloud.com:21625",
+   "company": "Citco",
+   "title": "Associate Data Analyst",
+   "season": "2026 Graduates",
+   "season_inferred": true,
+   "category": "Data & ML/AI",
+   "location": "Telangana, India",
+   "url": "https://fa-euxc-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21625",
+   "posted_at": "2026-12-07",
+   "first_seen_at": "2026-12-07T14:54:48Z",
+   "salary": null,
+   "skills": [],
+   "source": "oracle"
   },
   {
    "id": "workday:agilonhealth:/job/India_Bangalore/Associate-Software-Engineer_R003701-1",
