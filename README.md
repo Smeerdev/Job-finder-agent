@@ -4,7 +4,7 @@
 
 A self-updating engine that tracks tech roles and internships for 2026 graduates so you don't have to. Instead of refreshing a dozen career pages by hand, it reads company hiring feeds directly and keeps one live list, newest roles on top, refreshed automatically throughout the day.
 
-**38 open roles · 5 new this week · 6,020 companies tracked · updated Dec 11, 2026 at 11:25 UTC**
+**38 open roles · 5 new this week · 6,028 companies tracked · updated Dec 12, 2026 at 05:04 UTC**
 
 **⭐Star this repo⭐** to save it and get updates when new roles are added.
 
@@ -17,10 +17,10 @@ A self-updating engine that tracks tech roles and internships for 2026 graduates
 
 | Company | Role | Category | Pay & Specs | Location | Posted | Apply |
 |---|---|---|---|---|---|---|
+| Ancestry | AI Discovery Co-Op - Agentic Personalization ~ 🆕 | Data & ML/AI | B.Tech/BS | Remote | Dec 11, 2026 | [Apply](https://ancestry.wd501.myworkdayjobs.com/Careers/job/Remote/AI-Discovery-Co-Op---Agentic-Personalization_R003511) |
 | Bayesian Health | Data Science Intern ~ 🆕 | Data & ML/AI | $30/hr<br>PhD | Remote | Dec 09, 2026 | [Apply](https://jobs.ashbyhq.com/bayesianhealth/4fc0701b-2fd3-4ee0-b39a-04c15e93b269) |
-| Aera Technology | Associate Data Scientist – Modeling, Analytics & Pipelines ~ 🆕 | Data & ML/AI | B.Tech/BS | Pune, India | Dec 09, 2026 | [Apply](https://jobs.lever.co/aeratechnology/82c617f3-333b-4e91-b45c-f7990a2a8530) |
-| CLO Virtual Fashion | Software Development Engineer – Intern ~ 🆕 | Software | B.Tech/BS | Bengaluru | Dec 09, 2026 | [Apply](https://jobs.lever.co/clovirtualfashion/bc3b8583-7d1b-45ec-a109-a93517da4fe4) |
-| Citco | Associate Data Analyst ~ | Data & ML/AI | B.Tech/BS | Telangana, India | Dec 07, 2026 | [Apply](https://fa-euxc-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21625) |
+| Aera Technology | Associate Data Scientist – Modeling, Analytics & Pipelines ~ | Data & ML/AI | B.Tech/BS | Pune, India | Dec 09, 2026 | [Apply](https://jobs.lever.co/aeratechnology/82c617f3-333b-4e91-b45c-f7990a2a8530) |
+| CLO Virtual Fashion | Software Development Engineer – Intern ~ | Software | B.Tech/BS | Bengaluru | Dec 09, 2026 | [Apply](https://jobs.lever.co/clovirtualfashion/bc3b8583-7d1b-45ec-a109-a93517da4fe4) |
 | agilon health | Associate Software Engineer ~ | Software | 2+ Yrs | India_Bangalore | Nov 30, 2026 | [Apply](https://agilonhealth.wd1.myworkdayjobs.com/External/job/India_Bangalore/Associate-Software-Engineer_R003701-1) |
 | Rubrik | Software Engineer (UI) - Winter Intern ~ | Software | — | Bangalore | Nov 26, 2026 | [Apply](https://www.rubrik.com/company/careers/departments/job.8413157?gh_jid=8413157) |
 | Aera Technology | Associate Developer Support Engineer ~ | Software | 2+ Yrs<br>B.Tech/BS | Pune, India | Nov 25, 2026 | [Apply](https://jobs.lever.co/aeratechnology/df1fa5a4-db11-4bd1-95a7-79c08b3109d2) |
@@ -134,10 +134,11 @@ Stop refreshing career pages. Every date here is **real or verified** — no thi
 _49 companies on the [full radar](https://smeerdev.github.io/Job-finder-agent/#radar). **7** dated from our own live observations 🎯 (this grows every cycle). "~Aug" = hand-verified typical month, not a promise of the day; "rolling" = posts year-round; "waiting" = not seen in our tracked feeds yet, not a guarantee it isn't out somewhere else._
 
 <details>
-<summary><strong>Recently closed</strong> — 22 roles taken down in the last 14 days</summary>
+<summary><strong>Recently closed</strong> — 21 roles taken down in the last 14 days</summary>
 
 | Company | Role | Cycle | Closed |
 |---|---|---|---|
+| Citco | Associate Data Analyst | 2026 Graduates | 2026-12-12 |
 | Honeywell | Intern Bachelors Embedded Eng | 2026 Graduates | 2026-12-11 |
 | GitLab | Associate Backend Engineer | 2026 Graduates | 2026-12-10 |
 | DTCC | Software Development Engineering in Test Associate | 2026 Graduates | 2026-12-10 |
@@ -158,8 +159,6 @@ _49 companies on the [full radar](https://smeerdev.github.io/Job-finder-agent/#r
 | Honeywell | Intern Bachelors Software Eng | 2026 Graduates | 2026-11-30 |
 | Honeywell | Intern Bachelors Embedded Eng | 2026 Graduates | 2026-11-29 |
 | Certa | Frontend Engineer - Internship | 2026 Graduates | 2026-11-28 |
-| CommerceIQ | Data Scientist - Intern | 2026 Graduates | 2026-11-27 |
-| JPMorganChase | Applied AI AM Associate | 2026 Graduates | 2026-11-27 |
 
 </details>
 
@@ -178,7 +177,7 @@ Internships posted per week, from each role's real published date - redrawn auto
 
 A small Python engine reads public company hiring feeds directly, keeps the roles that match the scope above, de-duplicates across sources, records each role's published date once (so it never shifts), and regenerates this page through GitHub Actions. It polls every company concurrently (async) with retry/backoff and per-host rate limits. The full source is in this repo.
 
-_Engine (last run): 6,020 companies across 24 ATS platforms · 91% fetch success · completed in 306.2s · median detection latency 716 min · real posted dates on 73% of open roles._
+_Engine (last run): 6,028 companies across 24 ATS platforms · 89% fetch success · completed in 395.3s · median detection latency 717 min · real posted dates on 73% of open roles._
 
 ## Platforms Scraped
 

@@ -1,8 +1,28 @@
 {
- "generated_at": "2026-12-11T11:25:20Z",
+ "generated_at": "2026-12-12T05:04:18Z",
  "source": "https://github.com/Smeerdev/Job-finder-agent",
  "count": 38,
  "jobs": [
+  {
+   "id": "workday:ancestry:/job/Remote/AI-Discovery-Co-Op---Agentic-Personalization_R003511",
+   "company": "Ancestry",
+   "title": "AI Discovery Co-Op - Agentic Personalization",
+   "season": "2026 Graduates",
+   "season_inferred": true,
+   "category": "Data & ML/AI",
+   "location": "Remote",
+   "url": "https://ancestry.wd501.myworkdayjobs.com/Careers/job/Remote/AI-Discovery-Co-Op---Agentic-Personalization_R003511",
+   "posted_at": "2026-12-11T00:00:00Z",
+   "first_seen_at": "2026-12-12T05:04:18Z",
+   "salary": null,
+   "skills": [
+    "Python",
+    "SQL",
+    "PyTorch",
+    "LLMs"
+   ],
+   "source": "workday"
+  },
   {
    "id": "ashby:bayesianhealth:4fc0701b-2fd3-4ee0-b39a-04c15e93b269",
    "company": "Bayesian Health",
@@ -69,21 +89,6 @@
     "Git"
    ],
    "source": "lever"
-  },
-  {
-   "id": "oracle:fa-euxc-saasfaprod1.fa.ocs.oraclecloud.com:21625",
-   "company": "Citco",
-   "title": "Associate Data Analyst",
-   "season": "2026 Graduates",
-   "season_inferred": true,
-   "category": "Data & ML/AI",
-   "location": "Telangana, India",
-   "url": "https://fa-euxc-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21625",
-   "posted_at": "2026-12-07",
-   "first_seen_at": "2026-12-07T14:54:48Z",
-   "salary": null,
-   "skills": [],
-   "source": "oracle"
   },
   {
    "id": "workday:agilonhealth:/job/India_Bangalore/Associate-Software-Engineer_R003701-1",
