@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T20:29:16Z",
-  "duration_seconds": 128.6,
+  "generated_at": "2026-12-13T09:04:00Z",
+  "duration_seconds": 333.2,
   "companies_total": 6028,
   "companies_by_source": {
     "greenhouse": 1296,
@@ -28,50 +28,51 @@
     "unstop": 5,
     "wellfound": 1
   },
-  "quarantined": 1752,
-  "fetched_ok": 4021,
-  "fetch_errors": 255,
+  "quarantined": 1526,
+  "fetched_ok": 4073,
+  "fetch_errors": 429,
   "errors_by_source": {
-    "lever": 2,
-    "workday": 243,
-    "ashby": 3,
-    "greenhouse": 2,
-    "rippling": 1,
-    "workable": 3,
+    "lever": 6,
+    "workday": 344,
+    "greenhouse": 11,
+    "rippling": 4,
+    "ashby": 16,
+    "workable": 45,
+    "recruitee": 2,
     "instahyre": 1
   },
-  "fetch_success_rate": 0.94,
-  "roles_matched": 8,
-  "roles_cycle_inferred": 8,
-  "dropped_no_year_in_title": 685,
-  "dropped_offcycle_by_text": 449,
+  "fetch_success_rate": 0.905,
+  "roles_matched": 11,
+  "roles_cycle_inferred": 11,
+  "dropped_no_year_in_title": 691,
+  "dropped_offcycle_by_text": 455,
   "roles_by_source": {
     "lever": 4,
-    "workable": 1,
+    "workday": 4,
     "ashby": 1,
     "oracle": 1,
     "greenhouse": 1
   },
   "roles_by_cycle": {
-    "2026 Graduates": 8
+    "2026 Graduates": 11
   },
   "roles_by_region": {
-    "India": 6,
-    "Remote": 2
+    "India": 8,
+    "Remote": 3
   },
   "posted_date_coverage": 0.73,
   "enriched_this_run": 0,
   "enrichment_detail_fetches": 0,
-  "purged_this_run": 6,
-  "new_this_run": 0,
+  "purged_this_run": 2,
+  "new_this_run": 1,
   "open_total": 37,
   "detection_latency": {
     "median_minutes": 717.3,
-    "sample_size": 178,
+    "sample_size": 176,
     "window_days": 7
   },
   "posting_lifetime": {
-    "median_days": 4,
-    "sample_size": 157
+    "median_days": 4.5,
+    "sample_size": 156
   }
 }
