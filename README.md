@@ -4,7 +4,7 @@
 
 A self-updating engine that tracks tech roles and internships for 2026 graduates so you don't have to. Instead of refreshing a dozen career pages by hand, it reads company hiring feeds directly and keeps one live list, newest roles on top, refreshed automatically throughout the day.
 
-**38 open roles · 7 new this week · 6,029 companies tracked · updated Dec 14, 2026 at 00:44 UTC**
+**38 open roles · 8 new this week · 6,029 companies tracked · updated Dec 14, 2026 at 15:20 UTC**
 
 **⭐Star this repo⭐** to save it and get updates when new roles are added.
 
@@ -18,10 +18,11 @@ A self-updating engine that tracks tech roles and internships for 2026 graduates
 | Company | Role | Category | Pay & Specs | Location | Posted | Apply |
 |---|---|---|---|---|---|---|
 | Global Payments | Associate Software Engineer ~ 🆕 | Software | B.Tech/BS | PUNE, , INDIA | Dec 12, 2026 | [Apply](https://tsys.wd1.myworkdayjobs.com/TSYS/job/PUNE--INDIA/Associate-Software-Engineer_R0075299) |
-| Ancestry | AI Discovery Co-Op - Agentic Personalization ~ 🆕 | Data & ML/AI | B.Tech/BS | Remote | Dec 11, 2026 | [Apply](https://ancestry.wd501.myworkdayjobs.com/Careers/job/Remote/AI-Discovery-Co-Op---Agentic-Personalization_R003511) |
+| Ancestry | AI Discovery Co-Op - Agentic Personalization ~ | Data & ML/AI | B.Tech/BS | Remote | Dec 11, 2026 | [Apply](https://ancestry.wd501.myworkdayjobs.com/Careers/job/Remote/AI-Discovery-Co-Op---Agentic-Personalization_R003511) |
 | Bayesian Health | Data Science Intern ~ | Data & ML/AI | $30/hr<br>PhD | Remote | Dec 09, 2026 | [Apply](https://jobs.ashbyhq.com/bayesianhealth/4fc0701b-2fd3-4ee0-b39a-04c15e93b269) |
 | Aera Technology | Associate Data Scientist – Modeling, Analytics & Pipelines ~ | Data & ML/AI | B.Tech/BS | Pune, India | Dec 09, 2026 | [Apply](https://jobs.lever.co/aeratechnology/82c617f3-333b-4e91-b45c-f7990a2a8530) |
 | CLO Virtual Fashion | Software Development Engineer – Intern ~ | Software | B.Tech/BS | Bengaluru | Dec 09, 2026 | [Apply](https://jobs.lever.co/clovirtualfashion/bc3b8583-7d1b-45ec-a109-a93517da4fe4) |
+| GitLab | Associate Backend Engineer ~ | Software | B.Tech/BS | Remote, United Kingdom | Dec 08, 2026 | [Apply](https://job-boards.greenhouse.io/gitlab/jobs/8955474002) |
 | Federal Home Loan Bank of Indianapolis | Analytics Engineer Intern ~ 🆕 | Data & ML/AI | — | Indianapolis | Dec 01, 2026 | [Apply](https://fhlbi.wd1.myworkdayjobs.com/FHLBI_Careers/job/Indianapolis/Analytics-Engineer-Intern_R645) |
 | Rubrik | Software Engineer (UI) - Winter Intern ~ | Software | — | Bangalore | Nov 26, 2026 | [Apply](https://www.rubrik.com/company/careers/departments/job.8413157?gh_jid=8413157) |
 | Aera Technology | Associate Developer Support Engineer ~ | Software | 2+ Yrs<br>B.Tech/BS | Pune, India | Nov 25, 2026 | [Apply](https://jobs.lever.co/aeratechnology/df1fa5a4-db11-4bd1-95a7-79c08b3109d2) |
@@ -32,7 +33,6 @@ A self-updating engine that tracks tech roles and internships for 2026 graduates
 | Shield AI | Engineer II, Software - Perception (SD/DC/Bos) - New Grad - 6139 | Software | 2+ Yrs<br>B.Tech/BS | Remote | Nov 11, 2026 | [Apply](https://jobs.ashbyhq.com/shield/2aa92f37-7e2f-4c12-9f2c-1316e1a743a7) |
 | Shield AI | Engineer I, Software - Autonomy Capabilities - New Grad - 6129 | Software | B.Tech/BS | Remote | Nov 11, 2026 | [Apply](https://jobs.ashbyhq.com/shield/955d48ad-9380-4621-91f4-51f3f093ac10) |
 | Assurant | AI & Data Science Intern ~ | Data & ML/AI | B.Tech/BS | Bengaluru | Nov 11, 2026 | [Apply](https://assurant.wd1.myworkdayjobs.com/External_Limited_Posting/job/Bengaluru/AI---Data-Science-Intern_R-116198) |
-| Synechron | Overnight Infrastructure Operations Associate – Azure, VMware & Grafana Monitoring ~ | Software | 2+ Yrs<br>B.Tech/BS | Hyderabad  Eco Park | Nov 11, 2026 | [Apply](https://synechron.wd1.myworkdayjobs.com/SynechronCareers/job/Hyderabad--Eco-Park/Overnight-Infrastructure-Operations-Associate---Azure--VMware---Grafana-Monitoring_JR1044825) |
 | Thales | Embedded Software Intern ~ | Software | B.Tech/BS | Bangalore | Nov 10, 2026 | [Apply](https://thales.wd3.myworkdayjobs.com/careers/job/Bangalore/Embedded-Software-Intern_R0347902) |
 | Thales | Software Intern ~ | Software | B.Tech/BS | Bangalore | Nov 10, 2026 | [Apply](https://thales.wd3.myworkdayjobs.com/careers/job/Bangalore/Software-Intern_R0347867) |
 | Oaktree Capital Management | Associate - Azure Fabric Developer ~ | Software | — | Hyderabad | Nov 10, 2026 | [Apply](https://oaktree.wd1.myworkdayjobs.com/oaktree/job/Hyderabad/Associate---Azure-Fabric-Developer_2026-524) |
@@ -134,15 +134,15 @@ Stop refreshing career pages. Every date here is **real or verified** — no thi
 _49 companies on the [full radar](https://smeerdev.github.io/Job-finder-agent/#radar). **7** dated from our own live observations 🎯 (this grows every cycle). "~Aug" = hand-verified typical month, not a promise of the day; "rolling" = posts year-round; "waiting" = not seen in our tracked feeds yet, not a guarantee it isn't out somewhere else._
 
 <details>
-<summary><strong>Recently closed</strong> — 21 roles taken down in the last 14 days</summary>
+<summary><strong>Recently closed</strong> — 20 roles taken down in the last 14 days</summary>
 
 | Company | Role | Cycle | Closed |
 |---|---|---|---|
+| Synechron | Overnight Infrastructure Operations Associate – Azure, VMware & Grafana Monitoring | 2026 Graduates | 2026-12-14 |
 | Bask Health | AI Engineering Intern | 2026 Graduates | 2026-12-13 |
 | agilon health | Associate Software Engineer | 2026 Graduates | 2026-12-12 |
 | Citco | Associate Data Analyst | 2026 Graduates | 2026-12-12 |
 | Honeywell | Intern Bachelors Embedded Eng | 2026 Graduates | 2026-12-11 |
-| GitLab | Associate Backend Engineer | 2026 Graduates | 2026-12-10 |
 | DTCC | Software Development Engineering in Test Associate | 2026 Graduates | 2026-12-10 |
 | Ancestry | AI Discovery Co-Op - Agentic Personalization | 2026 Graduates | 2026-12-08 |
 | Marsh | Intern - AI Research and Development Analyst | 2026 Graduates | 2026-12-08 |
@@ -158,7 +158,6 @@ _49 companies on the [full radar](https://smeerdev.github.io/Job-finder-agent/#r
 | Honeywell | Intern Bachelors Software Eng | 2026 Graduates | 2026-12-01 |
 | Honeywell | Intern Bachelors AI | 2026 Graduates | 2026-12-01 |
 | JPMorganChase | Data Scientist Associate - Payments Data & Analytics | 2026 Graduates | 2026-12-01 |
-| Honeywell | Intern Bachelors Software Eng | 2026 Graduates | 2026-11-30 |
 
 </details>
 
@@ -177,7 +176,7 @@ Internships posted per week, from each role's real published date - redrawn auto
 
 A small Python engine reads public company hiring feeds directly, keeps the roles that match the scope above, de-duplicates across sources, records each role's published date once (so it never shifts), and regenerates this page through GitHub Actions. It polls every company concurrently (async) with retry/backoff and per-host rate limits. The full source is in this repo.
 
-_Engine (last run): 6,029 companies across 24 ATS platforms · 79% fetch success · completed in 414.5s · median detection latency 749 min · real posted dates on 73% of open roles._
+_Engine (last run): 6,029 companies across 24 ATS platforms · 89% fetch success · completed in 605.6s · median detection latency 720 min · real posted dates on 73% of open roles._
 
 ## Platforms Scraped
 

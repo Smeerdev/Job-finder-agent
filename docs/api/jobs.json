@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T00:44:40Z",
+ "generated_at": "2026-12-14T15:20:40Z",
  "source": "https://github.com/Smeerdev/Job-finder-agent",
  "count": 38,
  "jobs": [
@@ -113,6 +113,27 @@
     "Git"
    ],
    "source": "lever"
+  },
+  {
+   "id": "greenhouse:gitlab:8955474002",
+   "company": "GitLab",
+   "title": "Associate Backend Engineer",
+   "season": "2026 Graduates",
+   "season_inferred": true,
+   "category": "Software",
+   "location": "Remote, United Kingdom",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8955474002",
+   "posted_at": "2026-12-08T19:03:42-05:00",
+   "first_seen_at": "2026-12-09T01:42:57Z",
+   "salary": null,
+   "skills": [
+    "Rust",
+    "Kubernetes",
+    "Docker",
+    "Git",
+    "PostgreSQL"
+   ],
+   "source": "greenhouse"
   },
   {
    "id": "workday:fhlbi:/job/Indianapolis/Analytics-Engineer-Intern_R645",
@@ -307,24 +328,6 @@
    "first_seen_at": "2026-11-11T18:24:20Z",
    "salary": null,
    "skills": [],
-   "source": "workday"
-  },
-  {
-   "id": "workday:synechron:/job/Hyderabad--Eco-Park/Overnight-Infrastructure-Operations-Associate---Azure--VMware---Grafana-Monitoring_JR1044825",
-   "company": "Synechron",
-   "title": "Overnight Infrastructure Operations Associate – Azure, VMware & Grafana Monitoring",
-   "season": "2026 Graduates",
-   "season_inferred": true,
-   "category": "Software",
-   "location": "Hyderabad  Eco Park",
-   "url": "https://synechron.wd1.myworkdayjobs.com/SynechronCareers/job/Hyderabad--Eco-Park/Overnight-Infrastructure-Operations-Associate---Azure--VMware---Grafana-Monitoring_JR1044825",
-   "posted_at": "2026-11-11T00:00:00Z",
-   "first_seen_at": "2026-11-11T10:16:55Z",
-   "salary": null,
-   "skills": [
-    "Azure",
-    "Linux"
-   ],
    "source": "workday"
   },
   {
