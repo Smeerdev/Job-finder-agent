@@ -4,7 +4,7 @@
 
 A self-updating engine that tracks tech roles and internships for 2026 graduates so you don't have to. Instead of refreshing a dozen career pages by hand, it reads company hiring feeds directly and keeps one live list, newest roles on top, refreshed automatically throughout the day.
 
-**38 open roles · 8 new this week · 6,029 companies tracked · updated Dec 14, 2026 at 15:20 UTC**
+**38 open roles · 8 new this week · 6,041 companies tracked · updated Dec 15, 2026 at 12:31 UTC**
 
 **⭐Star this repo⭐** to save it and get updates when new roles are added.
 
@@ -23,7 +23,7 @@ A self-updating engine that tracks tech roles and internships for 2026 graduates
 | Aera Technology | Associate Data Scientist – Modeling, Analytics & Pipelines ~ | Data & ML/AI | B.Tech/BS | Pune, India | Dec 09, 2026 | [Apply](https://jobs.lever.co/aeratechnology/82c617f3-333b-4e91-b45c-f7990a2a8530) |
 | CLO Virtual Fashion | Software Development Engineer – Intern ~ | Software | B.Tech/BS | Bengaluru | Dec 09, 2026 | [Apply](https://jobs.lever.co/clovirtualfashion/bc3b8583-7d1b-45ec-a109-a93517da4fe4) |
 | GitLab | Associate Backend Engineer ~ | Software | B.Tech/BS | Remote, United Kingdom | Dec 08, 2026 | [Apply](https://job-boards.greenhouse.io/gitlab/jobs/8955474002) |
-| Federal Home Loan Bank of Indianapolis | Analytics Engineer Intern ~ 🆕 | Data & ML/AI | — | Indianapolis | Dec 01, 2026 | [Apply](https://fhlbi.wd1.myworkdayjobs.com/FHLBI_Careers/job/Indianapolis/Analytics-Engineer-Intern_R645) |
+| Federal Home Loan Bank of Indianapolis | Analytics Engineer Intern ~ | Data & ML/AI | — | Indianapolis | Dec 01, 2026 | [Apply](https://fhlbi.wd1.myworkdayjobs.com/FHLBI_Careers/job/Indianapolis/Analytics-Engineer-Intern_R645) |
 | Rubrik | Software Engineer (UI) - Winter Intern ~ | Software | — | Bangalore | Nov 26, 2026 | [Apply](https://www.rubrik.com/company/careers/departments/job.8413157?gh_jid=8413157) |
 | Aera Technology | Associate Developer Support Engineer ~ | Software | 2+ Yrs<br>B.Tech/BS | Pune, India | Nov 25, 2026 | [Apply](https://jobs.lever.co/aeratechnology/df1fa5a4-db11-4bd1-95a7-79c08b3109d2) |
 | Federal Home Loan Bank of Indianapolis | Data Platform Engineer Intern ~ | Data & ML/AI | — | Indianapolis | Nov 24, 2026 | [Apply](https://fhlbi.wd1.myworkdayjobs.com/FHLBI_Careers/job/Indianapolis/Data-Platform-Engineer-Intern_R646) |
@@ -176,7 +176,7 @@ Internships posted per week, from each role's real published date - redrawn auto
 
 A small Python engine reads public company hiring feeds directly, keeps the roles that match the scope above, de-duplicates across sources, records each role's published date once (so it never shifts), and regenerates this page through GitHub Actions. It polls every company concurrently (async) with retry/backoff and per-host rate limits. The full source is in this repo.
 
-_Engine (last run): 6,029 companies across 24 ATS platforms · 89% fetch success · completed in 605.6s · median detection latency 720 min · real posted dates on 73% of open roles._
+_Engine (last run): 6,041 companies across 24 ATS platforms · 88% fetch success · completed in 424.4s · median detection latency 775 min · real posted dates on 73% of open roles._
 
 ## Platforms Scraped
 
