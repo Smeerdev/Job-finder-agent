@@ -4,7 +4,7 @@
 
 A self-updating engine that tracks tech roles and internships for 2026 graduates so you don't have to. Instead of refreshing a dozen career pages by hand, it reads company hiring feeds directly and keeps one live list, newest roles on top, refreshed automatically throughout the day.
 
-**38 open roles · 8 new this week · 6,041 companies tracked · updated Dec 15, 2026 at 12:31 UTC**
+**38 open roles · 7 new this week · 6,049 companies tracked · updated Dec 16, 2026 at 06:20 UTC**
 
 **⭐Star this repo⭐** to save it and get updates when new roles are added.
 
@@ -17,7 +17,7 @@ A self-updating engine that tracks tech roles and internships for 2026 graduates
 
 | Company | Role | Category | Pay & Specs | Location | Posted | Apply |
 |---|---|---|---|---|---|---|
-| Global Payments | Associate Software Engineer ~ 🆕 | Software | B.Tech/BS | PUNE, , INDIA | Dec 12, 2026 | [Apply](https://tsys.wd1.myworkdayjobs.com/TSYS/job/PUNE--INDIA/Associate-Software-Engineer_R0075299) |
+| Global Payments | Associate Software Engineer ~ | Software | B.Tech/BS | PUNE, , INDIA | Dec 12, 2026 | [Apply](https://tsys.wd1.myworkdayjobs.com/TSYS/job/PUNE--INDIA/Associate-Software-Engineer_R0075299) |
 | Ancestry | AI Discovery Co-Op - Agentic Personalization ~ | Data & ML/AI | B.Tech/BS | Remote | Dec 11, 2026 | [Apply](https://ancestry.wd501.myworkdayjobs.com/Careers/job/Remote/AI-Discovery-Co-Op---Agentic-Personalization_R003511) |
 | Bayesian Health | Data Science Intern ~ | Data & ML/AI | $30/hr<br>PhD | Remote | Dec 09, 2026 | [Apply](https://jobs.ashbyhq.com/bayesianhealth/4fc0701b-2fd3-4ee0-b39a-04c15e93b269) |
 | Aera Technology | Associate Data Scientist – Modeling, Analytics & Pipelines ~ | Data & ML/AI | B.Tech/BS | Pune, India | Dec 09, 2026 | [Apply](https://jobs.lever.co/aeratechnology/82c617f3-333b-4e91-b45c-f7990a2a8530) |
@@ -134,7 +134,7 @@ Stop refreshing career pages. Every date here is **real or verified** — no thi
 _49 companies on the [full radar](https://smeerdev.github.io/Job-finder-agent/#radar). **7** dated from our own live observations 🎯 (this grows every cycle). "~Aug" = hand-verified typical month, not a promise of the day; "rolling" = posts year-round; "waiting" = not seen in our tracked feeds yet, not a guarantee it isn't out somewhere else._
 
 <details>
-<summary><strong>Recently closed</strong> — 20 roles taken down in the last 14 days</summary>
+<summary><strong>Recently closed</strong> — 17 roles taken down in the last 14 days</summary>
 
 | Company | Role | Cycle | Closed |
 |---|---|---|---|
@@ -155,9 +155,6 @@ _49 companies on the [full radar](https://smeerdev.github.io/Job-finder-agent/#r
 | Informa Group | Software Engineer - Intern | 2026 Graduates | 2026-12-03 |
 | Ancestry | Machine Learning Engineer, Co-op | 2026 Graduates | 2026-12-02 |
 | Parexel | Intern Clinical Data Engineer | 2026 Graduates | 2026-12-02 |
-| Honeywell | Intern Bachelors Software Eng | 2026 Graduates | 2026-12-01 |
-| Honeywell | Intern Bachelors AI | 2026 Graduates | 2026-12-01 |
-| JPMorganChase | Data Scientist Associate - Payments Data & Analytics | 2026 Graduates | 2026-12-01 |
 
 </details>
 
@@ -176,7 +173,7 @@ Internships posted per week, from each role's real published date - redrawn auto
 
 A small Python engine reads public company hiring feeds directly, keeps the roles that match the scope above, de-duplicates across sources, records each role's published date once (so it never shifts), and regenerates this page through GitHub Actions. It polls every company concurrently (async) with retry/backoff and per-host rate limits. The full source is in this repo.
 
-_Engine (last run): 6,041 companies across 24 ATS platforms · 88% fetch success · completed in 424.4s · median detection latency 775 min · real posted dates on 73% of open roles._
+_Engine (last run): 6,049 companies across 24 ATS platforms · 92% fetch success · completed in 146.5s · median detection latency 775 min · real posted dates on 73% of open roles._
 
 ## Platforms Scraped
 
