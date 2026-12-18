@@ -4,7 +4,7 @@
 
 A self-updating engine that tracks tech roles and internships for 2026 graduates so you don't have to. Instead of refreshing a dozen career pages by hand, it reads company hiring feeds directly and keeps one live list, newest roles on top, refreshed automatically throughout the day.
 
-**37 open roles · 3 new this week · 6,071 companies tracked · updated Dec 18, 2026 at 14:43 UTC**
+**37 open roles · 4 new this week · 6,079 companies tracked · updated Dec 18, 2026 at 19:33 UTC**
 
 **⭐Star this repo⭐** to save it and get updates when new roles are added.
 
@@ -17,6 +17,7 @@ A self-updating engine that tracks tech roles and internships for 2026 graduates
 
 | Company | Role | Category | Pay & Specs | Location | Posted | Apply |
 |---|---|---|---|---|---|---|
+| Thgrp | Data Analyst Operations Intern ~ 🆕 | Data & ML/AI | $18/hr<br>B.Tech/BS | Remote | Dec 18, 2026 | [Apply](https://thgrp.wd12.myworkdayjobs.com/envita/job/Remote/Data-Analyst-Operations-Intern_R-1938) |
 | Global Payments | Associate Software Engineer ~ | Software | B.Tech/BS | PUNE, , INDIA | Dec 12, 2026 | [Apply](https://tsys.wd1.myworkdayjobs.com/TSYS/job/PUNE--INDIA/Associate-Software-Engineer_R0075299) |
 | Ancestry | AI Discovery Co-Op - Agentic Personalization ~ | Data & ML/AI | B.Tech/BS | Remote | Dec 11, 2026 | [Apply](https://ancestry.wd501.myworkdayjobs.com/Careers/job/Remote/AI-Discovery-Co-Op---Agentic-Personalization_R003511) |
 | Bayesian Health | Data Science Intern ~ | Data & ML/AI | $30/hr<br>PhD | Remote | Dec 09, 2026 | [Apply](https://jobs.ashbyhq.com/bayesianhealth/4fc0701b-2fd3-4ee0-b39a-04c15e93b269) |
@@ -39,7 +40,6 @@ A self-updating engine that tracks tech roles and internships for 2026 graduates
 | BlackRock | Product Specialist / Platform Engineer, Atlassian Confluence Cloud, Tech & Ops, Associate ~ | Software | B.Tech/BS | Bengaluru, India | Nov 04, 2026 | [Apply](https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/Bengaluru-India/Product-Specialist---Platform-Engineer--Atlassian-Confluence-Cloud--Tech---Ops--Associate_R267068-1) |
 | The Hartford | IND Associate Software Engineer -  Red Team Engineer ~ | Software | B.Tech/BS | India GCC-Puppalaguda Village | Oct 23, 2026 | [Apply](https://thehartford.wd5.myworkdayjobs.com/Careers_External/job/India-GCC-Puppalaguda-Village/IND-Associate-Software-Engineer----Red-Team-Engineer_R2627341) |
 | Quora | Software Engineer New Grad, Machine Learning Platform - Quora (Remote) | Data & ML/AI | 0-1 Yr<br>B.Tech/BS | Remote - Multiple Locations | Sep 25, 2026 | [Apply](https://jobs.ashbyhq.com/quora/cf34f80e-fe5c-454d-bc9a-4c59993ffda0) |
-| Ancestry | Data Science - AI Document Understanding, Co-op ~ | Data & ML/AI | B.Tech/BS | Remote | Sep 16, 2026 | [Apply](https://ancestry.wd501.myworkdayjobs.com/Careers/job/Remote/Data-Science---AI-Document-Understanding--Co-op_R003449) |
 | Oaktree Capital Management | Associate, Workday Financial Developer (L3) ~ | Software | — | Hyderabad | Aug 04, 2026 | [Apply](https://oaktree.wd1.myworkdayjobs.com/oaktree/job/Hyderabad/Associate--Workday-Financials-Developer--L2-_2026-236) |
 | ReliaQuest | Associate Software Engineer ~ | Software | 0-1 Yr | Pune India Office | Jul 15, 2026 | [Apply](https://reliaquest.wd5.myworkdayjobs.com/ReliaQuest_Careers/job/Pune-India-Office/Associate-Software-Engineer_R15032) |
 | Oaktree Capital Management | Associate - Workday reporting developer ~ | Software | B.Tech/BS | Hyderabad | Jun 30, 2026 | [Apply](https://oaktree.wd1.myworkdayjobs.com/oaktree/job/Hyderabad/Associate---Workday-reporting-developer_2026-337) |
@@ -137,6 +137,7 @@ _49 companies on the [full radar](https://smeerdev.github.io/Job-finder-agent/#r
 
 | Company | Role | Cycle | Closed |
 |---|---|---|---|
+| Ancestry | Data Science - AI Document Understanding, Co-op | 2026 Graduates | 2026-12-18 |
 | Rubrik | Software Engineer (UI) - Winter Intern | 2026 Graduates | 2026-12-17 |
 | CLO Virtual Fashion | Software Development Engineer – Intern | 2026 Graduates | 2026-12-16 |
 | Synechron | Overnight Infrastructure Operations Associate – Azure, VMware & Grafana Monitoring | 2026 Graduates | 2026-12-14 |
@@ -149,7 +150,6 @@ _49 companies on the [full radar](https://smeerdev.github.io/Job-finder-agent/#r
 | Marsh | Intern - AI Research and Development Analyst | 2026 Graduates | 2026-12-08 |
 | GE Aerospace | Artificial Intelligence Intern | 2026 Graduates | 2026-12-07 |
 | Lean TECHniques | Software Intern - Hybrid | 2026 Graduates | 2026-12-05 |
-| Nextech Systems | Associate Software Support Representative (Remote - US) | 2026 Graduates | 2026-12-04 |
 
 </details>
 
@@ -168,7 +168,7 @@ Internships posted per week, from each role's real published date - redrawn auto
 
 A small Python engine reads public company hiring feeds directly, keeps the roles that match the scope above, de-duplicates across sources, records each role's published date once (so it never shifts), and regenerates this page through GitHub Actions. It polls every company concurrently (async) with retry/backoff and per-host rate limits. The full source is in this repo.
 
-_Engine (last run): 6,071 companies across 24 ATS platforms · 90% fetch success · completed in 379.1s · median detection latency 775 min · real posted dates on 73% of open roles._
+_Engine (last run): 6,079 companies across 24 ATS platforms · 94% fetch success · completed in 400.5s · median detection latency 776 min · real posted dates on 73% of open roles._
 
 ## Platforms Scraped
 
