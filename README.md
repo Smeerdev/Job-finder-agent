@@ -4,7 +4,7 @@
 
 A self-updating engine that tracks tech roles and internships for 2026 graduates so you don't have to. Instead of refreshing a dozen career pages by hand, it reads company hiring feeds directly and keeps one live list, newest roles on top, refreshed automatically throughout the day.
 
-**37 open roles · 4 new this week · 6,079 companies tracked · updated Dec 18, 2026 at 23:19 UTC**
+**36 open roles · 4 new this week · 6,079 companies tracked · updated Dec 19, 2026 at 03:34 UTC**
 
 **⭐Star this repo⭐** to save it and get updates when new roles are added.
 
@@ -13,7 +13,7 @@ A self-updating engine that tracks tech roles and internships for 2026 graduates
 **🔔 New roles in your inbox:** [subscribe by email](https://smeerdev.github.io/Job-finder-agent/#subscribe) - one email a day, only when new internships actually appeared, one-click unsubscribe. (Prefer RSS-to-email? [Feedrabbit works too](https://feedrabbit.com/subscriptions/new?url=https%3A%2F%2Fraw.githubusercontent.com%2FSmeerdev%2FJob-finder-agent%2Fmain%2Fdocs%2Ffeed.xml).)
 ---
 
-## 2026 Graduates (International)  (37 open)
+## 2026 Graduates (International)  (36 open)
 
 | Company | Role | Category | Pay & Specs | Location | Posted | Apply |
 |---|---|---|---|---|---|---|
@@ -27,7 +27,6 @@ A self-updating engine that tracks tech roles and internships for 2026 graduates
 | Aera Technology | Associate Developer Support Engineer ~ | Software | 2+ Yrs<br>B.Tech/BS | Pune, India | Nov 25, 2026 | [Apply](https://jobs.lever.co/aeratechnology/df1fa5a4-db11-4bd1-95a7-79c08b3109d2) |
 | Federal Home Loan Bank of Indianapolis | Data Platform Engineer Intern ~ | Data & ML/AI | — | Indianapolis | Nov 24, 2026 | [Apply](https://fhlbi.wd1.myworkdayjobs.com/FHLBI_Careers/job/Indianapolis/Data-Platform-Engineer-Intern_R646) |
 | Jefferies | Associate - Cloud Engineer - Infra Platform Engineering ~ | Software | — | Pune, India | Nov 19, 2026 | [Apply](https://hdid.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/5115) |
-| Welo Global | Associate Software Localization Engineer ~ | Software | — | Gurgaon, India | Nov 18, 2026 | [Apply](https://jobs.lever.co/weloglobal/0316fd7c-6dcd-455a-8f6c-cc2fb986be95) |
 | Shield AI | Engineer II, Software - Autonomy Capabilities - New Grad - 6131 | Software | 2+ Yrs<br>B.Tech/BS | Remote | Nov 11, 2026 | [Apply](https://jobs.ashbyhq.com/shield/24de5a65-86ce-4269-ad26-0a3e85b42eec) |
 | Shield AI | Engineer II, Software - Perception (SD/DC/Bos) - New Grad - 6139 | Software | 2+ Yrs<br>B.Tech/BS | Remote | Nov 11, 2026 | [Apply](https://jobs.ashbyhq.com/shield/2aa92f37-7e2f-4c12-9f2c-1316e1a743a7) |
 | Shield AI | Engineer I, Software - Autonomy Capabilities - New Grad - 6129 | Software | B.Tech/BS | Remote | Nov 11, 2026 | [Apply](https://jobs.ashbyhq.com/shield/955d48ad-9380-4621-91f4-51f3f093ac10) |
@@ -55,7 +54,7 @@ A self-updating engine that tracks tech roles and internships for 2026 graduates
 | PagarBook | Full Stack Development Intern ~ | Software | — | Bangalore | — | [Apply](https://www.instahyre.com/job-439220-full-stack-development-intern-internship-at-pagarbook-bangalore/) |
 | Oneture Technologies | AI / ML Intern ~ | Data & ML/AI | — | Mumbai | — | [Apply](https://www.instahyre.com/job-390123-ai-ml-intern-at-oneture-technologies-mumbai/) |
 
-_~ = the title doesn't state a year; bucketed here from its posting date (33 of 37)._
+_~ = the title doesn't state a year; bucketed here from its posting date (32 of 36)._
 
 ## What this is
 
@@ -137,6 +136,7 @@ _49 companies on the [full radar](https://smeerdev.github.io/Job-finder-agent/#r
 
 | Company | Role | Cycle | Closed |
 |---|---|---|---|
+| Welo Global | Associate Software Localization Engineer | 2026 Graduates | 2026-12-19 |
 | Ancestry | Data Science - AI Document Understanding, Co-op | 2026 Graduates | 2026-12-18 |
 | Rubrik | Software Engineer (UI) - Winter Intern | 2026 Graduates | 2026-12-17 |
 | CLO Virtual Fashion | Software Development Engineer – Intern | 2026 Graduates | 2026-12-16 |
@@ -149,7 +149,6 @@ _49 companies on the [full radar](https://smeerdev.github.io/Job-finder-agent/#r
 | Ancestry | AI Discovery Co-Op - Agentic Personalization | 2026 Graduates | 2026-12-08 |
 | Marsh | Intern - AI Research and Development Analyst | 2026 Graduates | 2026-12-08 |
 | GE Aerospace | Artificial Intelligence Intern | 2026 Graduates | 2026-12-07 |
-| Lean TECHniques | Software Intern - Hybrid | 2026 Graduates | 2026-12-05 |
 
 </details>
 
@@ -168,7 +167,7 @@ Internships posted per week, from each role's real published date - redrawn auto
 
 A small Python engine reads public company hiring feeds directly, keeps the roles that match the scope above, de-duplicates across sources, records each role's published date once (so it never shifts), and regenerates this page through GitHub Actions. It polls every company concurrently (async) with retry/backoff and per-host rate limits. The full source is in this repo.
 
-_Engine (last run): 6,079 companies across 24 ATS platforms · 94% fetch success · completed in 137.2s · median detection latency 776 min · real posted dates on 73% of open roles._
+_Engine (last run): 6,079 companies across 24 ATS platforms · 95% fetch success · completed in 121.7s · median detection latency 776 min · real posted dates on 72% of open roles._
 
 ## Platforms Scraped
 
