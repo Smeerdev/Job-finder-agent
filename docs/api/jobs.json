@@ -1,8 +1,32 @@
 {
- "generated_at": "2026-12-21T01:48:48Z",
+ "generated_at": "2026-12-21T08:20:23Z",
  "source": "https://github.com/Smeerdev/Job-finder-agent",
- "count": 36,
+ "count": 37,
  "jobs": [
+  {
+   "id": "oracle:hdid.fa.us2.oraclecloud.com:5221",
+   "company": "Jefferies",
+   "title": "Associate - Production Support Engineer -Platform Engineering",
+   "season": "2026 Graduates",
+   "season_inferred": true,
+   "category": "Software",
+   "location": "Pune, India",
+   "url": "https://hdid.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/5221",
+   "posted_at": "2026-12-21",
+   "first_seen_at": "2026-12-21T08:20:23Z",
+   "salary": null,
+   "skills": [
+    "Python",
+    "Java",
+    "SQL",
+    "AWS",
+    "Azure",
+    "Kubernetes",
+    "Docker",
+    "Terraform"
+   ],
+   "source": "oracle"
+  },
   {
    "id": "workday:boeing:/job/IND---Bangalore-India/Associate-Software-Engineer---Data-Analytics_JR2026529970-1",
    "company": "The Boeing Company",
