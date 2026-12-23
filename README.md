@@ -4,7 +4,7 @@
 
 A self-updating engine that tracks tech roles and internships for 2026 graduates so you don't have to. Instead of refreshing a dozen career pages by hand, it reads company hiring feeds directly and keeps one live list, newest roles on top, refreshed automatically throughout the day.
 
-**39 open roles · 5 new this week · 6,104 companies tracked · updated Dec 23, 2026 at 08:18 UTC**
+**39 open roles · 5 new this week · 6,113 companies tracked · updated Dec 23, 2026 at 16:18 UTC**
 
 **⭐Star this repo⭐** to save it and get updates when new roles are added.
 
@@ -17,9 +17,9 @@ A self-updating engine that tracks tech roles and internships for 2026 graduates
 
 | Company | Role | Category | Pay & Specs | Location | Posted | Apply |
 |---|---|---|---|---|---|---|
+| Honeywell | Intern Bachelors AI ~ 🆕 | Data & ML/AI | — | Pune, Maharashtra, India | Dec 23, 2026 | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/164588) |
 | BNY | Associate, Full-Stack Engineer ~ 🆕 | Software | B.Tech/BS | Pune, MH, India | Dec 23, 2026 | [Apply](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/84743) |
-| Honeywell | Intern Masters Embedded Eng ~ 🆕 | Software | B.Tech/BS | Bengaluru, Karnataka, India | Dec 23, 2026 | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/163128) |
-| Jefferies | Associate - Production Support Engineer -Platform Engineering ~ 🆕 | Software | M.Tech/MS | Pune, India | Dec 21, 2026 | [Apply](https://hdid.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/5221) |
+| Jefferies | Associate - Production Support Engineer -Platform Engineering ~ | Software | M.Tech/MS | Pune, India | Dec 21, 2026 | [Apply](https://hdid.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/5221) |
 | The Boeing Company | Associate Software Engineer - Data Analytics ~ | Data & ML/AI | B.Tech/BS | IND - Bangalore, India | Dec 18, 2026 | [Apply](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/IND---Bangalore-India/Associate-Software-Engineer---Data-Analytics_JR2026529970-1) |
 | Thgrp | Data Analyst Operations Intern ~ | Data & ML/AI | $18/hr<br>B.Tech/BS | Remote | Dec 18, 2026 | [Apply](https://thgrp.wd12.myworkdayjobs.com/envita/job/Remote/Data-Analyst-Operations-Intern_R-1938) |
 | Global Payments | Associate Software Engineer ~ | Software | B.Tech/BS | PUNE, , INDIA | Dec 12, 2026 | [Apply](https://tsys.wd1.myworkdayjobs.com/TSYS/job/PUNE--INDIA/Associate-Software-Engineer_R0075299) |
@@ -135,10 +135,11 @@ Stop refreshing career pages. Every date here is **real or verified** — no thi
 _49 companies on the [full radar](https://smeerdev.github.io/Job-finder-agent/#radar). **7** dated from our own live observations 🎯 (this grows every cycle). "~Aug" = hand-verified typical month, not a promise of the day; "rolling" = posts year-round; "waiting" = not seen in our tracked feeds yet, not a guarantee it isn't out somewhere else._
 
 <details>
-<summary><strong>Recently closed</strong> — 11 roles taken down in the last 14 days</summary>
+<summary><strong>Recently closed</strong> — 12 roles taken down in the last 14 days</summary>
 
 | Company | Role | Cycle | Closed |
 |---|---|---|---|
+| Honeywell | Intern Masters Embedded Eng | 2026 Graduates | 2026-12-23 |
 | Jefferies | Associate - Cloud Engineer - Infra Platform Engineering | 2026 Graduates | 2026-12-20 |
 | Welo Global | Associate Software Localization Engineer | 2026 Graduates | 2026-12-19 |
 | Ancestry | Data Science - AI Document Understanding, Co-op | 2026 Graduates | 2026-12-18 |
@@ -168,7 +169,7 @@ Internships posted per week, from each role's real published date - redrawn auto
 
 A small Python engine reads public company hiring feeds directly, keeps the roles that match the scope above, de-duplicates across sources, records each role's published date once (so it never shifts), and regenerates this page through GitHub Actions. It polls every company concurrently (async) with retry/backoff and per-host rate limits. The full source is in this repo.
 
-_Engine (last run): 6,104 companies across 24 ATS platforms · 80% fetch success · completed in 369.3s · median detection latency 719 min · real posted dates on 74% of open roles._
+_Engine (last run): 6,113 companies across 24 ATS platforms · 95% fetch success · completed in 143.8s · median detection latency 723 min · real posted dates on 74% of open roles._
 
 ## Platforms Scraped
 
