@@ -1,8 +1,46 @@
 {
- "generated_at": "2026-12-23T01:57:50Z",
+ "generated_at": "2026-12-23T08:18:51Z",
  "source": "https://github.com/Smeerdev/Job-finder-agent",
- "count": 37,
+ "count": 39,
  "jobs": [
+  {
+   "id": "oracle:eofe.fa.us2.oraclecloud.com:84743",
+   "company": "BNY",
+   "title": "Associate, Full-Stack Engineer",
+   "season": "2026 Graduates",
+   "season_inferred": true,
+   "category": "Software",
+   "location": "Pune, MH, India",
+   "url": "https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/84743",
+   "posted_at": "2026-12-23",
+   "first_seen_at": "2026-12-23T08:18:51Z",
+   "salary": null,
+   "skills": [
+    "Java",
+    "C#",
+    "JavaScript",
+    "Node.js",
+    "Angular"
+   ],
+   "source": "oracle"
+  },
+  {
+   "id": "oracle:ibqbjb.fa.ocs.oraclecloud.com:163128",
+   "company": "Honeywell",
+   "title": "Intern Masters Embedded Eng",
+   "season": "2026 Graduates",
+   "season_inferred": true,
+   "category": "Software",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/163128",
+   "posted_at": "2026-12-23",
+   "first_seen_at": "2026-12-23T08:18:51Z",
+   "salary": null,
+   "skills": [
+    "C++"
+   ],
+   "source": "oracle"
+  },
   {
    "id": "oracle:hdid.fa.us2.oraclecloud.com:5221",
    "company": "Jefferies",

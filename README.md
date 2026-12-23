@@ -4,7 +4,7 @@
 
 A self-updating engine that tracks tech roles and internships for 2026 graduates so you don't have to. Instead of refreshing a dozen career pages by hand, it reads company hiring feeds directly and keeps one live list, newest roles on top, refreshed automatically throughout the day.
 
-**37 open roles · 3 new this week · 6,104 companies tracked · updated Dec 23, 2026 at 01:57 UTC**
+**39 open roles · 5 new this week · 6,104 companies tracked · updated Dec 23, 2026 at 08:18 UTC**
 
 **⭐Star this repo⭐** to save it and get updates when new roles are added.
 
@@ -13,10 +13,12 @@ A self-updating engine that tracks tech roles and internships for 2026 graduates
 **🔔 New roles in your inbox:** [subscribe by email](https://smeerdev.github.io/Job-finder-agent/#subscribe) - one email a day, only when new internships actually appeared, one-click unsubscribe. (Prefer RSS-to-email? [Feedrabbit works too](https://feedrabbit.com/subscriptions/new?url=https%3A%2F%2Fraw.githubusercontent.com%2FSmeerdev%2FJob-finder-agent%2Fmain%2Fdocs%2Ffeed.xml).)
 ---
 
-## 2026 Graduates (International)  (37 open)
+## 2026 Graduates (International)  (39 open)
 
 | Company | Role | Category | Pay & Specs | Location | Posted | Apply |
 |---|---|---|---|---|---|---|
+| BNY | Associate, Full-Stack Engineer ~ 🆕 | Software | B.Tech/BS | Pune, MH, India | Dec 23, 2026 | [Apply](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/84743) |
+| Honeywell | Intern Masters Embedded Eng ~ 🆕 | Software | B.Tech/BS | Bengaluru, Karnataka, India | Dec 23, 2026 | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/163128) |
 | Jefferies | Associate - Production Support Engineer -Platform Engineering ~ 🆕 | Software | M.Tech/MS | Pune, India | Dec 21, 2026 | [Apply](https://hdid.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/5221) |
 | The Boeing Company | Associate Software Engineer - Data Analytics ~ | Data & ML/AI | B.Tech/BS | IND - Bangalore, India | Dec 18, 2026 | [Apply](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/IND---Bangalore-India/Associate-Software-Engineer---Data-Analytics_JR2026529970-1) |
 | Thgrp | Data Analyst Operations Intern ~ | Data & ML/AI | $18/hr<br>B.Tech/BS | Remote | Dec 18, 2026 | [Apply](https://thgrp.wd12.myworkdayjobs.com/envita/job/Remote/Data-Analyst-Operations-Intern_R-1938) |
@@ -55,7 +57,7 @@ A self-updating engine that tracks tech roles and internships for 2026 graduates
 | PagarBook | Full Stack Development Intern ~ | Software | — | Bangalore | — | [Apply](https://www.instahyre.com/job-439220-full-stack-development-intern-internship-at-pagarbook-bangalore/) |
 | Oneture Technologies | AI / ML Intern ~ | Data & ML/AI | — | Mumbai | — | [Apply](https://www.instahyre.com/job-390123-ai-ml-intern-at-oneture-technologies-mumbai/) |
 
-_~ = the title doesn't state a year; bucketed here from its posting date (33 of 37)._
+_~ = the title doesn't state a year; bucketed here from its posting date (35 of 39)._
 
 ## What this is
 
@@ -166,7 +168,7 @@ Internships posted per week, from each role's real published date - redrawn auto
 
 A small Python engine reads public company hiring feeds directly, keeps the roles that match the scope above, de-duplicates across sources, records each role's published date once (so it never shifts), and regenerates this page through GitHub Actions. It polls every company concurrently (async) with retry/backoff and per-host rate limits. The full source is in this repo.
 
-_Engine (last run): 6,104 companies across 24 ATS platforms · 95% fetch success · completed in 125.9s · median detection latency 749 min · real posted dates on 73% of open roles._
+_Engine (last run): 6,104 companies across 24 ATS platforms · 80% fetch success · completed in 369.3s · median detection latency 719 min · real posted dates on 74% of open roles._
 
 ## Platforms Scraped
 
