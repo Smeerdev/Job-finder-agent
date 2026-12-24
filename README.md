@@ -4,7 +4,7 @@
 
 A self-updating engine that tracks tech roles and internships for 2026 graduates so you don't have to. Instead of refreshing a dozen career pages by hand, it reads company hiring feeds directly and keeps one live list, newest roles on top, refreshed automatically throughout the day.
 
-**40 open roles · 6 new this week · 6,113 companies tracked · updated Dec 24, 2026 at 02:12 UTC**
+**38 open roles · 4 new this week · 6,113 companies tracked · updated Dec 24, 2026 at 09:46 UTC**
 
 **⭐Star this repo⭐** to save it and get updates when new roles are added.
 
@@ -13,13 +13,11 @@ A self-updating engine that tracks tech roles and internships for 2026 graduates
 **🔔 New roles in your inbox:** [subscribe by email](https://smeerdev.github.io/Job-finder-agent/#subscribe) - one email a day, only when new internships actually appeared, one-click unsubscribe. (Prefer RSS-to-email? [Feedrabbit works too](https://feedrabbit.com/subscriptions/new?url=https%3A%2F%2Fraw.githubusercontent.com%2FSmeerdev%2FJob-finder-agent%2Fmain%2Fdocs%2Ffeed.xml).)
 ---
 
-## 2026 Graduates (International)  (40 open)
+## 2026 Graduates (International)  (38 open)
 
 | Company | Role | Category | Pay & Specs | Location | Posted | Apply |
 |---|---|---|---|---|---|---|
 | Brillio | Associate Data Engineer - R01575048 ~ 🆕 | Data & ML/AI | 2+ Yrs<br>B.Tech/BS | Bangalore, Karnataka, India | Dec 23, 2026 | [Apply](https://jobs.lever.co/brillio-2/bf650bfa-58d1-42f2-b7b6-256edbd9e295) |
-| Honeywell | Intern Bachelors AI ~ 🆕 | Data & ML/AI | — | Pune, Maharashtra, India | Dec 23, 2026 | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/164588) |
-| BNY | Associate, Full-Stack Engineer ~ 🆕 | Software | B.Tech/BS | Pune, MH, India | Dec 23, 2026 | [Apply](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/84743) |
 | Jefferies | Associate - Production Support Engineer -Platform Engineering ~ | Software | M.Tech/MS | Pune, India | Dec 21, 2026 | [Apply](https://hdid.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/5221) |
 | The Boeing Company | Associate Software Engineer - Data Analytics ~ | Data & ML/AI | B.Tech/BS | IND - Bangalore, India | Dec 18, 2026 | [Apply](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/IND---Bangalore-India/Associate-Software-Engineer---Data-Analytics_JR2026529970-1) |
 | Thgrp | Data Analyst Operations Intern ~ | Data & ML/AI | $18/hr<br>B.Tech/BS | Remote | Dec 18, 2026 | [Apply](https://thgrp.wd12.myworkdayjobs.com/envita/job/Remote/Data-Analyst-Operations-Intern_R-1938) |
@@ -58,7 +56,7 @@ A self-updating engine that tracks tech roles and internships for 2026 graduates
 | PagarBook | Full Stack Development Intern ~ | Software | — | Bangalore | — | [Apply](https://www.instahyre.com/job-439220-full-stack-development-intern-internship-at-pagarbook-bangalore/) |
 | Oneture Technologies | AI / ML Intern ~ | Data & ML/AI | — | Mumbai | — | [Apply](https://www.instahyre.com/job-390123-ai-ml-intern-at-oneture-technologies-mumbai/) |
 
-_~ = the title doesn't state a year; bucketed here from its posting date (36 of 40)._
+_~ = the title doesn't state a year; bucketed here from its posting date (34 of 38)._
 
 ## What this is
 
@@ -136,10 +134,12 @@ Stop refreshing career pages. Every date here is **real or verified** — no thi
 _49 companies on the [full radar](https://smeerdev.github.io/Job-finder-agent/#radar). **7** dated from our own live observations 🎯 (this grows every cycle). "~Aug" = hand-verified typical month, not a promise of the day; "rolling" = posts year-round; "waiting" = not seen in our tracked feeds yet, not a guarantee it isn't out somewhere else._
 
 <details>
-<summary><strong>Recently closed</strong> — 12 roles taken down in the last 14 days</summary>
+<summary><strong>Recently closed</strong> — 14 roles taken down in the last 14 days</summary>
 
 | Company | Role | Cycle | Closed |
 |---|---|---|---|
+| BNY | Associate, Full-Stack Engineer | 2026 Graduates | 2026-12-24 |
+| Honeywell | Intern Bachelors AI | 2026 Graduates | 2026-12-24 |
 | Honeywell | Intern Masters Embedded Eng | 2026 Graduates | 2026-12-23 |
 | Jefferies | Associate - Cloud Engineer - Infra Platform Engineering | 2026 Graduates | 2026-12-20 |
 | Welo Global | Associate Software Localization Engineer | 2026 Graduates | 2026-12-19 |
@@ -170,7 +170,7 @@ Internships posted per week, from each role's real published date - redrawn auto
 
 A small Python engine reads public company hiring feeds directly, keeps the roles that match the scope above, de-duplicates across sources, records each role's published date once (so it never shifts), and regenerates this page through GitHub Actions. It polls every company concurrently (async) with retry/backoff and per-host rate limits. The full source is in this repo.
 
-_Engine (last run): 6,113 companies across 24 ATS platforms · 94% fetch success · completed in 130.7s · median detection latency 719 min · real posted dates on 75% of open roles._
+_Engine (last run): 6,113 companies across 24 ATS platforms · 96% fetch success · completed in 113.0s · median detection latency 719 min · real posted dates on 73% of open roles._
 
 ## Platforms Scraped
 
