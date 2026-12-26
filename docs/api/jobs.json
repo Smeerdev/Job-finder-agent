@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T21:54:31Z",
+ "generated_at": "2026-12-26T02:04:07Z",
  "source": "https://github.com/Smeerdev/Job-finder-agent",
  "count": 38,
  "jobs": [
@@ -204,23 +204,6 @@
    "salary": null,
    "skills": null,
    "source": "workday"
-  },
-  {
-   "id": "lever:aeratechnology:df1fa5a4-db11-4bd1-95a7-79c08b3109d2",
-   "company": "Aera Technology",
-   "title": "Associate Developer Support Engineer",
-   "season": "2026 Graduates",
-   "season_inferred": true,
-   "category": "Software",
-   "location": "Pune, India",
-   "url": "https://jobs.lever.co/aeratechnology/df1fa5a4-db11-4bd1-95a7-79c08b3109d2",
-   "posted_at": "2026-11-25T04:55:18Z",
-   "first_seen_at": "2026-11-25T12:03:21Z",
-   "salary": null,
-   "skills": [
-    "SQL"
-   ],
-   "source": "lever"
   },
   {
    "id": "workday:fhlbi:/job/Indianapolis/Data-Platform-Engineer-Intern_R646",
@@ -444,6 +427,24 @@
     "AWS",
     "GCP",
     "Azure",
+    "Linux"
+   ],
+   "source": "workday"
+  },
+  {
+   "id": "workday:marvell:/job/Bangalore/Software-Engineer-Intern---Master-s-Degree_2603868",
+   "company": "Marvell",
+   "title": "Software Engineer Intern - Master's Degree",
+   "season": "2026 Graduates",
+   "season_inferred": true,
+   "category": "Software",
+   "location": "Bangalore",
+   "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Bangalore/Software-Engineer-Intern---Master-s-Degree_2603868",
+   "posted_at": "2026-10-22T00:00:00Z",
+   "first_seen_at": "2026-10-22T17:54:13Z",
+   "salary": null,
+   "skills": [
+    "Python",
     "Linux"
    ],
    "source": "workday"
