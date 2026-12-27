@@ -4,7 +4,7 @@
 
 A self-updating engine that tracks tech roles and internships for 2026 graduates so you don't have to. Instead of refreshing a dozen career pages by hand, it reads company hiring feeds directly and keeps one live list, newest roles on top, refreshed automatically throughout the day.
 
-**38 open roles · 3 new this week · 6,171 companies tracked · updated Dec 27, 2026 at 03:54 UTC**
+**38 open roles · 2 new this week · 6,171 companies tracked · updated Dec 27, 2026 at 10:56 UTC**
 
 **⭐Star this repo⭐** to save it and get updates when new roles are added.
 
@@ -26,7 +26,7 @@ A self-updating engine that tracks tech roles and internships for 2026 graduates
 | Bayesian Health | Data Science Intern ~ | Data & ML/AI | $30/hr<br>PhD | Remote | Dec 09, 2026 | [Apply](https://jobs.ashbyhq.com/bayesianhealth/4fc0701b-2fd3-4ee0-b39a-04c15e93b269) |
 | Aera Technology | Associate Data Scientist – Modeling, Analytics & Pipelines ~ | Data & ML/AI | B.Tech/BS | Pune, India | Dec 09, 2026 | [Apply](https://jobs.lever.co/aeratechnology/82c617f3-333b-4e91-b45c-f7990a2a8530) |
 | GitLab | Associate Backend Engineer ~ | Software | B.Tech/BS | Remote, United Kingdom | Dec 08, 2026 | [Apply](https://job-boards.greenhouse.io/gitlab/jobs/8955474002) |
-| Federal Home Loan Bank of Indianapolis | Analytics Engineer Intern ~ | Data & ML/AI | — | Indianapolis | Dec 01, 2026 | [Apply](https://fhlbi.wd1.myworkdayjobs.com/FHLBI_Careers/job/Indianapolis/Analytics-Engineer-Intern_R645) |
+| Federal Home Loan Bank of Indianapolis | Analytics Engineer Intern ~ | Data & ML/AI | B.Tech/BS | Indianapolis | Dec 01, 2026 | [Apply](https://fhlbi.wd1.myworkdayjobs.com/FHLBI_Careers/job/Indianapolis/Analytics-Engineer-Intern_R645) |
 | Federal Home Loan Bank of Indianapolis | Data Platform Engineer Intern ~ | Data & ML/AI | — | Indianapolis | Nov 24, 2026 | [Apply](https://fhlbi.wd1.myworkdayjobs.com/FHLBI_Careers/job/Indianapolis/Data-Platform-Engineer-Intern_R646) |
 | Shield AI | Engineer II, Software - Autonomy Capabilities - New Grad - 6131 | Software | 2+ Yrs<br>B.Tech/BS | Remote | Nov 11, 2026 | [Apply](https://jobs.ashbyhq.com/shield/24de5a65-86ce-4269-ad26-0a3e85b42eec) |
 | Shield AI | Engineer II, Software - Perception (SD/DC/Bos) - New Grad - 6139 | Software | 2+ Yrs<br>B.Tech/BS | Remote | Nov 11, 2026 | [Apply](https://jobs.ashbyhq.com/shield/2aa92f37-7e2f-4c12-9f2c-1316e1a743a7) |
@@ -134,7 +134,7 @@ Stop refreshing career pages. Every date here is **real or verified** — no thi
 _49 companies on the [full radar](https://smeerdev.github.io/Job-finder-agent/#radar). **7** dated from our own live observations 🎯 (this grows every cycle). "~Aug" = hand-verified typical month, not a promise of the day; "rolling" = posts year-round; "waiting" = not seen in our tracked feeds yet, not a guarantee it isn't out somewhere else._
 
 <details>
-<summary><strong>Recently closed</strong> — 11 roles taken down in the last 14 days</summary>
+<summary><strong>Recently closed</strong> — 10 roles taken down in the last 14 days</summary>
 
 | Company | Role | Cycle | Closed |
 |---|---|---|---|
@@ -148,7 +148,6 @@ _49 companies on the [full radar](https://smeerdev.github.io/Job-finder-agent/#r
 | Rubrik | Software Engineer (UI) - Winter Intern | 2026 Graduates | 2026-12-17 |
 | CLO Virtual Fashion | Software Development Engineer – Intern | 2026 Graduates | 2026-12-16 |
 | Synechron | Overnight Infrastructure Operations Associate – Azure, VMware & Grafana Monitoring | 2026 Graduates | 2026-12-14 |
-| Bask Health | AI Engineering Intern | 2026 Graduates | 2026-12-13 |
 
 </details>
 
@@ -167,7 +166,7 @@ Internships posted per week, from each role's real published date - redrawn auto
 
 A small Python engine reads public company hiring feeds directly, keeps the roles that match the scope above, de-duplicates across sources, records each role's published date once (so it never shifts), and regenerates this page through GitHub Actions. It polls every company concurrently (async) with retry/backoff and per-host rate limits. The full source is in this repo.
 
-_Engine (last run): 6,171 companies across 24 ATS platforms · 95% fetch success · completed in 121.6s · median detection latency 715 min · real posted dates on 73% of open roles._
+_Engine (last run): 6,171 companies across 24 ATS platforms · 95% fetch success · completed in 115.2s · median detection latency 715 min · real posted dates on 73% of open roles._
 
 ## Platforms Scraped
 
