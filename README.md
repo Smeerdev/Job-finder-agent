@@ -4,7 +4,7 @@
 
 A self-updating engine that tracks tech roles and internships for 2026 graduates so you don't have to. Instead of refreshing a dozen career pages by hand, it reads company hiring feeds directly and keeps one live list, newest roles on top, refreshed automatically throughout the day.
 
-**38 open roles · 2 new this week · 6,175 companies tracked · updated Dec 28, 2026 at 02:00 UTC**
+**37 open roles · 1 new this week · 6,175 companies tracked · updated Dec 28, 2026 at 09:15 UTC**
 
 **⭐Star this repo⭐** to save it and get updates when new roles are added.
 
@@ -13,7 +13,7 @@ A self-updating engine that tracks tech roles and internships for 2026 graduates
 **🔔 New roles in your inbox:** [subscribe by email](https://smeerdev.github.io/Job-finder-agent/#subscribe) - one email a day, only when new internships actually appeared, one-click unsubscribe. (Prefer RSS-to-email? [Feedrabbit works too](https://feedrabbit.com/subscriptions/new?url=https%3A%2F%2Fraw.githubusercontent.com%2FSmeerdev%2FJob-finder-agent%2Fmain%2Fdocs%2Ffeed.xml).)
 ---
 
-## 2026 Graduates (International)  (38 open)
+## 2026 Graduates (International)  (37 open)
 
 | Company | Role | Category | Pay & Specs | Location | Posted | Apply |
 |---|---|---|---|---|---|---|
@@ -24,7 +24,6 @@ A self-updating engine that tracks tech roles and internships for 2026 graduates
 | Global Payments | Associate Software Engineer ~ | Software | B.Tech/BS | PUNE, , INDIA | Dec 12, 2026 | [Apply](https://tsys.wd1.myworkdayjobs.com/TSYS/job/PUNE--INDIA/Associate-Software-Engineer_R0075299) |
 | Ancestry | AI Discovery Co-Op - Agentic Personalization ~ | Data & ML/AI | B.Tech/BS | Remote | Dec 11, 2026 | [Apply](https://ancestry.wd501.myworkdayjobs.com/Careers/job/Remote/AI-Discovery-Co-Op---Agentic-Personalization_R003511) |
 | Bayesian Health | Data Science Intern ~ | Data & ML/AI | $30/hr<br>PhD | Remote | Dec 09, 2026 | [Apply](https://jobs.ashbyhq.com/bayesianhealth/4fc0701b-2fd3-4ee0-b39a-04c15e93b269) |
-| Aera Technology | Associate Data Scientist – Modeling, Analytics & Pipelines ~ | Data & ML/AI | B.Tech/BS | Pune, India | Dec 09, 2026 | [Apply](https://jobs.lever.co/aeratechnology/82c617f3-333b-4e91-b45c-f7990a2a8530) |
 | GitLab | Associate Backend Engineer ~ | Software | B.Tech/BS | Remote, United Kingdom | Dec 08, 2026 | [Apply](https://job-boards.greenhouse.io/gitlab/jobs/8955474002) |
 | Federal Home Loan Bank of Indianapolis | Analytics Engineer Intern ~ | Data & ML/AI | B.Tech/BS | Indianapolis | Dec 01, 2026 | [Apply](https://fhlbi.wd1.myworkdayjobs.com/FHLBI_Careers/job/Indianapolis/Analytics-Engineer-Intern_R645) |
 | Federal Home Loan Bank of Indianapolis | Data Platform Engineer Intern ~ | Data & ML/AI | — | Indianapolis | Nov 24, 2026 | [Apply](https://fhlbi.wd1.myworkdayjobs.com/FHLBI_Careers/job/Indianapolis/Data-Platform-Engineer-Intern_R646) |
@@ -56,7 +55,7 @@ A self-updating engine that tracks tech roles and internships for 2026 graduates
 | PagarBook | Full Stack Development Intern ~ | Software | — | Bangalore | — | [Apply](https://www.instahyre.com/job-439220-full-stack-development-intern-internship-at-pagarbook-bangalore/) |
 | Oneture Technologies | AI / ML Intern ~ | Data & ML/AI | — | Mumbai | — | [Apply](https://www.instahyre.com/job-390123-ai-ml-intern-at-oneture-technologies-mumbai/) |
 
-_~ = the title doesn't state a year; bucketed here from its posting date (34 of 38)._
+_~ = the title doesn't state a year; bucketed here from its posting date (33 of 37)._
 
 ## What this is
 
@@ -134,10 +133,11 @@ Stop refreshing career pages. Every date here is **real or verified** — no thi
 _49 companies on the [full radar](https://smeerdev.github.io/Job-finder-agent/#radar). **7** dated from our own live observations 🎯 (this grows every cycle). "~Aug" = hand-verified typical month, not a promise of the day; "rolling" = posts year-round; "waiting" = not seen in our tracked feeds yet, not a guarantee it isn't out somewhere else._
 
 <details>
-<summary><strong>Recently closed</strong> — 10 roles taken down in the last 14 days</summary>
+<summary><strong>Recently closed</strong> — 11 roles taken down in the last 14 days</summary>
 
 | Company | Role | Cycle | Closed |
 |---|---|---|---|
+| Aera Technology | Associate Data Scientist – Modeling, Analytics & Pipelines | 2026 Graduates | 2026-12-28 |
 | Aera Technology | Associate Developer Support Engineer | 2026 Graduates | 2026-12-26 |
 | BNY | Associate, Full-Stack Engineer | 2026 Graduates | 2026-12-24 |
 | Honeywell | Intern Bachelors AI | 2026 Graduates | 2026-12-24 |
@@ -166,7 +166,7 @@ Internships posted per week, from each role's real published date - redrawn auto
 
 A small Python engine reads public company hiring feeds directly, keeps the roles that match the scope above, de-duplicates across sources, records each role's published date once (so it never shifts), and regenerates this page through GitHub Actions. It polls every company concurrently (async) with retry/backoff and per-host rate limits. The full source is in this repo.
 
-_Engine (last run): 6,175 companies across 24 ATS platforms · 91% fetch success · completed in 356.1s · median detection latency 715 min · real posted dates on 73% of open roles._
+_Engine (last run): 6,175 companies across 24 ATS platforms · 94% fetch success · completed in 141.8s · median detection latency 715 min · real posted dates on 73% of open roles._
 
 ## Platforms Scraped
 
