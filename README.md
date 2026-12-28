@@ -4,7 +4,7 @@
 
 A self-updating engine that tracks tech roles and internships for 2026 graduates so you don't have to. Instead of refreshing a dozen career pages by hand, it reads company hiring feeds directly and keeps one live list, newest roles on top, refreshed automatically throughout the day.
 
-**37 open roles · 1 new this week · 6,175 companies tracked · updated Dec 28, 2026 at 09:15 UTC**
+**36 open roles · 1 new this week · 6,176 companies tracked · updated Dec 28, 2026 at 20:35 UTC**
 
 **⭐Star this repo⭐** to save it and get updates when new roles are added.
 
@@ -13,14 +13,13 @@ A self-updating engine that tracks tech roles and internships for 2026 graduates
 **🔔 New roles in your inbox:** [subscribe by email](https://smeerdev.github.io/Job-finder-agent/#subscribe) - one email a day, only when new internships actually appeared, one-click unsubscribe. (Prefer RSS-to-email? [Feedrabbit works too](https://feedrabbit.com/subscriptions/new?url=https%3A%2F%2Fraw.githubusercontent.com%2FSmeerdev%2FJob-finder-agent%2Fmain%2Fdocs%2Ffeed.xml).)
 ---
 
-## 2026 Graduates (International)  (37 open)
+## 2026 Graduates (International)  (36 open)
 
 | Company | Role | Category | Pay & Specs | Location | Posted | Apply |
 |---|---|---|---|---|---|---|
 | Brillio | Associate Data Engineer - R01575048 ~ | Data & ML/AI | 2+ Yrs<br>B.Tech/BS | Bangalore, Karnataka, India | Dec 23, 2026 | [Apply](https://jobs.lever.co/brillio-2/bf650bfa-58d1-42f2-b7b6-256edbd9e295) |
 | Jefferies | Associate - Production Support Engineer -Platform Engineering ~ | Software | M.Tech/MS | Pune, India | Dec 21, 2026 | [Apply](https://hdid.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/5221) |
 | The Boeing Company | Associate Software Engineer - Data Analytics ~ | Data & ML/AI | B.Tech/BS | IND - Bangalore, India | Dec 18, 2026 | [Apply](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/IND---Bangalore-India/Associate-Software-Engineer---Data-Analytics_JR2026529970-1) |
-| Thgrp | Data Analyst Operations Intern ~ | Data & ML/AI | $18/hr<br>B.Tech/BS | Remote | Dec 18, 2026 | [Apply](https://thgrp.wd12.myworkdayjobs.com/envita/job/Remote/Data-Analyst-Operations-Intern_R-1938) |
 | Global Payments | Associate Software Engineer ~ | Software | B.Tech/BS | PUNE, , INDIA | Dec 12, 2026 | [Apply](https://tsys.wd1.myworkdayjobs.com/TSYS/job/PUNE--INDIA/Associate-Software-Engineer_R0075299) |
 | Ancestry | AI Discovery Co-Op - Agentic Personalization ~ | Data & ML/AI | B.Tech/BS | Remote | Dec 11, 2026 | [Apply](https://ancestry.wd501.myworkdayjobs.com/Careers/job/Remote/AI-Discovery-Co-Op---Agentic-Personalization_R003511) |
 | Bayesian Health | Data Science Intern ~ | Data & ML/AI | $30/hr<br>PhD | Remote | Dec 09, 2026 | [Apply](https://jobs.ashbyhq.com/bayesianhealth/4fc0701b-2fd3-4ee0-b39a-04c15e93b269) |
@@ -55,7 +54,7 @@ A self-updating engine that tracks tech roles and internships for 2026 graduates
 | PagarBook | Full Stack Development Intern ~ | Software | — | Bangalore | — | [Apply](https://www.instahyre.com/job-439220-full-stack-development-intern-internship-at-pagarbook-bangalore/) |
 | Oneture Technologies | AI / ML Intern ~ | Data & ML/AI | — | Mumbai | — | [Apply](https://www.instahyre.com/job-390123-ai-ml-intern-at-oneture-technologies-mumbai/) |
 
-_~ = the title doesn't state a year; bucketed here from its posting date (33 of 37)._
+_~ = the title doesn't state a year; bucketed here from its posting date (32 of 36)._
 
 ## What this is
 
@@ -137,6 +136,7 @@ _49 companies on the [full radar](https://smeerdev.github.io/Job-finder-agent/#r
 
 | Company | Role | Cycle | Closed |
 |---|---|---|---|
+| Thgrp | Data Analyst Operations Intern | 2026 Graduates | 2026-12-28 |
 | Aera Technology | Associate Data Scientist – Modeling, Analytics & Pipelines | 2026 Graduates | 2026-12-28 |
 | Aera Technology | Associate Developer Support Engineer | 2026 Graduates | 2026-12-26 |
 | BNY | Associate, Full-Stack Engineer | 2026 Graduates | 2026-12-24 |
@@ -147,7 +147,6 @@ _49 companies on the [full radar](https://smeerdev.github.io/Job-finder-agent/#r
 | Ancestry | Data Science - AI Document Understanding, Co-op | 2026 Graduates | 2026-12-18 |
 | Rubrik | Software Engineer (UI) - Winter Intern | 2026 Graduates | 2026-12-17 |
 | CLO Virtual Fashion | Software Development Engineer – Intern | 2026 Graduates | 2026-12-16 |
-| Synechron | Overnight Infrastructure Operations Associate – Azure, VMware & Grafana Monitoring | 2026 Graduates | 2026-12-14 |
 
 </details>
 
@@ -166,7 +165,7 @@ Internships posted per week, from each role's real published date - redrawn auto
 
 A small Python engine reads public company hiring feeds directly, keeps the roles that match the scope above, de-duplicates across sources, records each role's published date once (so it never shifts), and regenerates this page through GitHub Actions. It polls every company concurrently (async) with retry/backoff and per-host rate limits. The full source is in this repo.
 
-_Engine (last run): 6,175 companies across 24 ATS platforms · 94% fetch success · completed in 141.8s · median detection latency 715 min · real posted dates on 73% of open roles._
+_Engine (last run): 6,176 companies across 24 ATS platforms · 94% fetch success · completed in 163.2s · median detection latency 723 min · real posted dates on 72% of open roles._
 
 ## Platforms Scraped
 
