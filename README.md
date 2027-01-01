@@ -4,7 +4,7 @@
 
 A self-updating engine that tracks tech roles and internships for 2026 graduates so you don't have to. Instead of refreshing a dozen career pages by hand, it reads company hiring feeds directly and keeps one live list, newest roles on top, refreshed automatically throughout the day.
 
-**37 open roles · 1 new this week · 6,198 companies tracked · updated Dec 31, 2026 at 19:26 UTC**
+**37 open roles · 1 new this week · 6,198 companies tracked · updated Jan 01, 2027 at 01:09 UTC**
 
 **⭐Star this repo⭐** to save it and get updates when new roles are added.
 
@@ -164,7 +164,7 @@ Internships posted per week, from each role's real published date - redrawn auto
 
 A small Python engine reads public company hiring feeds directly, keeps the roles that match the scope above, de-duplicates across sources, records each role's published date once (so it never shifts), and regenerates this page through GitHub Actions. It polls every company concurrently (async) with retry/backoff and per-host rate limits. The full source is in this repo.
 
-_Engine (last run): 6,198 companies across 24 ATS platforms · 94% fetch success · completed in 128.2s · median detection latency 719 min · real posted dates on 73% of open roles._
+_Engine (last run): 6,198 companies across 24 ATS platforms · 94% fetch success · completed in 166.9s · median detection latency 719 min · real posted dates on 73% of open roles._
 
 ## Platforms Scraped
 
